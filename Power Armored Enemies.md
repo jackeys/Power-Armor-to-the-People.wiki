@@ -15,6 +15,7 @@ Level | Power Armor Set
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 * X-02 Creation Club must be turned on in the configuration, as this is only applicable if you are using the X02 Raider Power Armor mod that replaces the normal X-02 set with a raider version
 * If using either the Raider Overhaul or Raider Chop-Shop patch, these raiders will use the new paint jobs and upgrades as well
+* Excavator power armor adds a set with a raider attachment and mixed pieces of [compatible rusted power armor](Excavator%20Raider%20Compatible%20Pieces)
 
 # Gunners
 Gunners have access to an array of military power armor sets (including some from Enclave defectors). They maintain and can partially upgrade their power armor for increased defense, and legendary Gunners will often have exclusive power armor sets or paint jobs.
