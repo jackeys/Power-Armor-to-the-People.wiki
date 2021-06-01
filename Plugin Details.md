@@ -1,6 +1,8 @@
+Power Armor to the People is modular, only requiring a single core plugin but providing dozens of additional plugins to incorporate different power armor sets and features. This is a full list of all of the plugins the mod can install into your game. They are all ESL-flagged ESPs, meaning that they will not count against the standard ESP limit. 
+
 # Core
 
-## Power Armor to the People
+## Power Armor to the People.esp
 
 **Description:** Provides the core functionality for Power Armor to the People and legendary power armor
 
