@@ -7,3 +7,13 @@ This wiki contains detailed information about what the mod adds and how to find 
 * [Legendary Power Armor](Legendary%20Power%20Armor)
 * [Vendor Integration](Vendors)
 * [Abandoned Power Armor](Abandoned%20Power%20Armor)
+* [Supported Mods](Supported%20Mods)
+
+# Technical Details
+* [Installation](Installation)
+* [Configuration Reference](Configuration%20Reference)
+* [Plugins Included with the Mod](Plugin%20Details)
+
+[Credits](Credits)
+
+(CC BY-NC-SA 4.0)

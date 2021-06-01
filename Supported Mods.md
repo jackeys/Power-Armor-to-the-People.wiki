@@ -1,0 +1,41 @@
+# Power Armor Sets
+
+The following power armor sets are currently supported:
+
+* [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)
+* [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)
+* [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)
+* [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)
+* [T-65](https://www.nexusmods.com/fallout4/mods/49922) (Both ESP and ESL versions)
+* [T-51c](https://www.nexusmods.com/fallout4/mods/17941)
+* [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)
+* [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164) (Both ESP and ESL versions)
+* [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)
+* [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)
+* X-02 Power Armor (Creation Club) - Thanks to ImmortalAbsol!
+* Hellfire Power Armor (Creation Club) - Thanks to ImmortalAbsol!
+* Horse Power Armor (Creation Club) - Thanks to ImmortalAbsol!
+* Captain Cosmos Power Armor (Creation Club) - Thanks to ImmortalAbsol!
+
+# Additional Patches
+
+Patches are available for the following to add additional variety to power armored enemies:
+* [X-01 Tesla Upgrade Kit](https://www.nexusmods.com/fallout4/mods/27125) - Adds enemies wearing X-01 Tesla armor
+* [Raider Power Armor Chop Shop](https://www.nexusmods.com/fallout4/mods/13552) / [Raider Overhaul](https://www.nexusmods.com/fallout4/mods/9103) - Adds more variety to raider power armor (choose one)
+* [Institute Heavy Weapons](https://www.nexusmods.com/fallout4/mods/2441) - Adds an Institute Gatling Laser for power armored synths
+* [X-02 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/34949) and [X-03 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/33891) - Adds a Brotherhood of Steel paint job so the armor can be worn by the Brotherhood
+* [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978) - Gives the Brotherhood of Steel multiple types of power armor by rank, and enables newly added power armor sets from Power Armor to the People to be given to different ranks
+* [Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686) - Adds the power armor paint jobs from the Gunner Outfit Pack to enemies in Power Armor to the People
+* Gunners vs Minutemen (Creation Club) - Gives the three Gunner paint jobs provided by Gunners vs Minutemen to Gunners based on the lining level of their power armor
+* [X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918) - If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners
+
+Patches are available for [AWKCR](https://www.nexusmods.com/fallout4/mods/6091) as well, but that's for compatibility reasons - it does not add any additional features in relation to this mod.
+
+# Recommended Mods
+
+These mods naturally fit into what Power Armor to the People is trying to achieve and are highly recommended to be included alongside it. These are the mods I play with, and patches are included in the installer to support those that need them:
+* [Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234) - Among other things, it adds a rusty T-51 texture which raiders can use
+    * Note: If you are using AWKCR's Consistent Power Armor Overhaul replacer plugin, be sure to download the [rusty T-51 fix](https://www.nexusmods.com/fallout4/mods/50798?tab=files)
+* [Children of Atom Power Armor](https://www.nexusmods.com/fallout4/mods/47586) - Unique variants and can be worn by the Children of Atom
+* [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050) - Makes power armor rare in the world, contributing to the feeling that people have been scavenging it for the last 210 years
+    * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets

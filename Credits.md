@@ -1,0 +1,41 @@
+Since this mod has patches for so many other mods, it is really built on the shoulders of giants. Thank you to all of the mod authors who gave me permission to make patches for your work, and a special nod to AtomicTEM for uploading the No Stat Change version of Some Assembly Required at my request.
+
+If you enjoy playing with these mods, please endorse them!
+
+# Mods Directly Incorporated
+
+* FAB001 for [Institute Power Armor Availability Tweak](https://www.nexusmods.com/fallout4/mods/49243?tab=description), with the concepts of having Institute Power Armor available for sale and on guards within The Institute being brought into the Institute Power Armor patch
+* BitMage for [Buy Power Armor at the Institute](https://www.nexusmods.com/fallout4/mods/15731), which was brought into the Institute Power Armor patch
+* SweXavier05 for [SweXavier05's Power Armored Enemies](https://www.nexusmods.com/fallout4/mods/24635/), which is partially incorporated as the basis for power armored enemies and which served as a major inspiration
+* ferrari365 for [Legendary Power Armor Pieces](https://www.nexusmods.com/fallout4/mods/12834), which served as a major inspiration for how I now handle legendary power armor in this mod
+* Ablaze for [Gunner Power Armor Paint](https://www.nexusmods.com/fallout4/mods/29482), which is included to provide a default paint job for Gunner power armor 
+
+# Dependencies
+
+* Unoctium and DogtoothCG / Road to Liberty team for the [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017) and [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251) power armor sets
+* m150 for the [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)
+* newermind43 and Captain-Ultima for the [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804), [T-65](https://www.nexusmods.com/fallout4/mods/49922), [T-51c](https://www.nexusmods.com/fallout4/mods/17941), [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884), [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121), and [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263) sets
+* 3nikhey for [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)
+* ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)
+
+# Other Patches
+
+* ProgmanX for [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050?tab=description) and AtomicTEM for the [AWKCR / Merged DLC version](https://www.nexusmods.com/fallout4/mods/44235?tab=description)
+* Captain-Ultima for the [X-01 Tesla Upgrade Kit](https://www.nexusmods.com/fallout4/mods/27125)
+* MadMAX713, Joemitchell320, Thirdstorm, KKthebeast, and MunkySpunk for [Raider Overhaul](https://www.nexusmods.com/fallout4/mods/9103)
+* MadMAX713 for [Raider Power Armor Chop-Shop](https://www.nexusmods.com/fallout4/mods/13552)
+* Cosique for [Institute Heavy Weapons](https://www.nexusmods.com/fallout4/mods/2441)
+* Gambit77, Thirdstorm, and Valdacil for [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)
+* Bordraw for [Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234), which made rusty T-51 available to our beloved raiders
+* Assultdragon for [X-02 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/34949) and [X-03 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/33891)
+* DefaltTheFixer for [Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686)
+* Creodron for [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
+
+# Tools
+
+* Elminster for [xEdit](http://tes5edit.github.io), without which this mod would not have been possible
+* Wenderer for [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), which helped greatly in building the installer
+
+# Images
+
+I took all of the screenshots, but I did not create any of the assets in them. All of those assets were made by the authors you see credited above for their respective mods. The font used in the header images is [Overseer](https://www.dafont.com/overseer.font?text=Fallout&psize=l#null) by [Pixel Sagas](https://www.pixelsagas.com).
