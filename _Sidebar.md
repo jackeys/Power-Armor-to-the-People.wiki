@@ -10,3 +10,7 @@
 * [Configuration Reference](Configuration%20Reference)
 * [Plugins Included with the Mod](Plugin%20Details)
 * [Compatibility with Other Mods](Compatibility%20Reference)
+
+# Releases
+* [Release Notes](Release%20Notes)
+* [Backwards Compatibility](Backwards%20Compatibility)
