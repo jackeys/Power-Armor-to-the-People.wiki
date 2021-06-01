@@ -13,6 +13,7 @@ This wiki contains detailed information about what the mod adds and how to find 
 * [Installation](Installation)
 * [Configuration Reference](Configuration%20Reference)
 * [Plugins Included with the Mod](Plugin%20Details)
+* [Compatibility with Other Mods](Compatibility%20Reference)
 
 [Credits](Credits)
 
