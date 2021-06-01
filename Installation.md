@@ -4,7 +4,7 @@ Power Armor to the People has no hard requirements, and will work with only the 
 * [Mod Configuration Menu](https://www.nexusmods.com/fallout4/mods/21497) allows you to configure many aspects of Power Armor to the People in-game
 * [F4SE](https://www.nexusmods.com/fallout4/mods/42147) is required for power armored enemies to be able to wear legendary power armor
 
-Since the main goal of Power Armor to the People is to incorporate other power armor mods into the world, it is highly recommended that you download all of the supported power armor sets that appeal to you to get the full experience.
+Since the main goal of Power Armor to the People is to incorporate other power armor mods into the world, it is highly recommended that you download all of the [supported power armor sets](Supported%20Mods) that appeal to you to get the full experience.
 
 It is also recommended that you check the [Compatibility Reference](Compatibility%20Reference) to check if any mods that don't have a patch within Power Armor to the People may conflict.
 
