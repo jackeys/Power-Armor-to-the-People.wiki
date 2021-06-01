@@ -1,6 +1,4 @@
-# Spawn Levels and Locations
-
-## Legendary Power Armor
+# Legendary Power Armor
 The following levels are when each of the power armor sets begin to drop from legendary enemies:
 Level | Power Armor Set
 ----- | ---------------
@@ -14,10 +12,10 @@ Level | Power Armor Set
 
 * The levels indicated above show when the weakest lining for each piece of armor begins to drop. A stronger lining unlocks every 4 levels afterwards until all linings are available for that power armor set.
 
-### Drop Rates
+## Drop Rates
 By default, each legendary item has a 50% chance of being a weapon, a 40% chance of being armor, and a 10% chance of being power armor. If you are using Mod Configuration Menu, you can adjust the split between armor and power armor, but weapons will always make up 50% of the legendary drops.
 
-### Equipped Legendary Power Armor
+## Equipped Legendary Power Armor
 
 **This feature requires Fallout 4 Script Extender (F4SE).**
 
@@ -27,7 +25,7 @@ By default, normal power armored enemies have a 5% chance of having a legendary 
 
 Because of a bug with the Institute Power Armor, legendary versions cannot be equipped by enemies. Turning them into legendary items causes them to temporarily be unequipped, and when this happens, parts of the power armor turn invisible.
 
-### Legendary Power Armor at Vendors
+## Legendary Power Armor at Vendors
 Some power armor sets have a chance to be sold as legendary items from vendors. By default, there is a 15% chance that every 48 hours an eligible power armor piece will be made legendary at the corresponding vendor. If you are using Mod Configuration Menu, you can adjust this chance.
 
 Legendary items from the following power armor sets can be found for purchase:
@@ -39,13 +37,13 @@ Level | Power Armor Set
 
 See the Vendors section below for details about which vendors sell these power armor pieces.
 
-### Captain Cosmos Redemption Machine
+## Captain Cosmos Redemption Machine
 If you own the Captain Cosmos Creation Club content, the redemption machines have a chance to provide legendary CC-00 power armor and Cosmic Cannons. By default, there is a 10% chance of getting a legendary with each redemption. If you are using Mod Configuration Menu, you can adjust this chance.
 
-## Power Armored Enemies
+# Power Armored Enemies
 Each faction has different power armor sets that they can wear, with each faction having at least one unique set of power armor. There is typically a progression, based on enemy level, of stronger power armor sets.
 
-### Raiders
+## Raiders
 Raiders use scavenged sets of power armor. They typically have rusty sets of power armor with mixed pieces from different sets.
 
 Level | Power Armor Set
@@ -61,7 +59,7 @@ Level | Power Armor Set
 * X-02 Creation Club must be turned on in the configuration, as this is only applicable if you are using the X02 Raider Power Armor mod that replaces the normal X-02 set with a raider version
 * If using either the Raider Overhaul or Raider Chop-Shop patch, these raiders will use the new paint jobs and upgrades as well
 
-### Gunners
+## Gunners
 Gunners have access to power armor sets that were previously used by offshoots of the US military. They maintain and can partially upgrade their power armor for increased defense, and legendary Gunners will often have exclusive power armor sets or paint jobs.
 
 Level | Power Armor Set                                | Enemy Type
@@ -77,7 +75,7 @@ Level | Power Armor Set                                | Enemy Type
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 * If the setting to give X-02 Creation Club to raiders is used, it will not be available to Gunners - the X02 Raider Power Armor mod replaces the standard set with a Raider version
 
-### Brotherhood of Steel
+## Brotherhood of Steel
 The Brotherhood of Steel have made it their mission to reclaim and repair pre-war technology. They have also reclaimed technology created by the Enclave from the Capitol Wasteland. All power armor sets reclaimed by the Brotherhood of Steel are painted to allow for immediate recognition.
 
 Level | Power Armor Set                      | Rank
@@ -99,7 +97,7 @@ Level | Power Armor Set                      | Rank
 * Enclave X-02 is only available if using the X-02 All Factions Paintjob patch
 * Hellfire X-03 is only available if using the X-03 All Factions Paintjob patch
 
-### Institute
+## Institute
 With power armor in the hands of the raider factions on the surface, the Institute has developed their own power armor to ensure they can continue to accomplish their goals. Legendary synths who don this armor also carry synth relay grenades to overwhelm their enemies.
 
 Level | Power Armor Set       | Enemy Type
@@ -108,10 +106,10 @@ Level | Power Armor Set       | Enemy Type
 
 A few synth guards within The Institute also wear Institute Power Armor.
 
-### Vault 81
+## Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
 
-### Unique Enemies
+## Unique Enemies
 In addition to the standard enemies who can wear power armor, there are some unique enemies wearing special sets. These enemies can only be encountered once, and they usually only show up once the player has reached a certain level.
 
 Name          | Power Armor Set               | Location                         | Level They First Appear
@@ -120,7 +118,7 @@ Scavenger     | CC-00 (Creation Club)         | Hubris TV Studios               
 Feral Knight  | Commonwealth Knight (Midwest) | Glowing Sea Near Red Rocket Cave | 33
 Sojourner     | Chosen One Classic APA        | Libertalia                       | 50
 
-## Vendors
+# Vendors
 
 Some power armor sets are available at vendors. A vendor will typically only have a few pieces available at any given time - you will have to come back a few times to get a full set.
 
@@ -144,7 +142,7 @@ Classic Advanced Power Armor  | The Prydwyn - Proctor Teagan, Atom Cats Garage |
 * Enclave X-02 is only available at the Brotherhood of Steel if using the All Factions Paintjob patch that gives the Brotherhood painted sets for their Knights and Paladins
 * If using Some Assembly Required, the Atom Cats mostly carry T-45 instead of the items in the table above
 
-## Abandoned Power Armor
+# Abandoned Power Armor
 
 Location                                       | Power Armor Set       | Condition
 ---------------------------------------------- | ------------------    | -------------------
@@ -158,7 +156,7 @@ Vault 95                                       | Vault-Tec Power Armor | Leg Onl
 * There is a configuration setting to permanently restore the power armor placement from the original mods, in which case the above table does not apply. For power armor sets that were replaced with a unique enemy, this may mean the unique enemy will show up regardless of player level.
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
 
-### Leveled Enclave Set
+## Leveled Enclave Set
 
 A leveled Enclave set will include the highest level power armor set that is installed from this list:
 
@@ -170,7 +168,7 @@ Classic Advanced Power Armor | 42
 
 * If Enclave X-02 is unavailable, X-01 is used as a fallback
 
-# Availability Matrix
+ Availability Matrix
 
 Power Armor Set              | Legendary Drop | On Enemies                     | On Non-Hostile NPCs         | At Vendors                | Abandoned Locations
 ---------------------------- | -------------- | ------------------------------ | --------------------------- | ------------------------- | -------------------
