@@ -7,9 +7,9 @@
 
 # Technical Details
 * [Installation](Installation)
-* [Configuration Reference](Configuration%20Reference)
-* [Plugins Included with the Mod](Plugin%20Details)
+* [Configuration](Configuration%20Reference)
 * [Compatibility with Other Mods](Compatibility%20Reference)
+* [Plugins Included with the Mod](Plugin%20Details)
 
 # Releases
 * [Release Notes](Release%20Notes)
