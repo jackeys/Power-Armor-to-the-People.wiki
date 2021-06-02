@@ -35,6 +35,7 @@ If you enjoy playing with these mods, please endorse them!
 
 * Elminster for [xEdit](http://tes5edit.github.io), without which this mod would not have been possible
 * Wenderer for [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), which helped greatly in building the installer
+* Perchik71 for [F4 Creation Kit Fixes](https://www.nexusmods.com/fallout4/mods/51165), which allows these plugins to be edited in the Creation Kit
 
 # Images
 
