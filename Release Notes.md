@@ -55,6 +55,7 @@
    * For example, at level 21, you have a high chance of getting power armor that is available at level 21 and a low chance of getting power armor that is available at level 14
 * Power levels for each power armor set are now balanced including total defense, not just physical defense, resulting in some power armor sets moving to a different tier (e.g. X-03 is now in the same tier as X-01 instead of being top tier)
 * BoS Star Paladins now have a higher lining level for their Ultracite power armor so they are the highest armored enemies in the game
+* More synths are now able to wear Institute Power Armor
 
 ## Cosmetic Changes
 * Power armored raiders are now called Raider Juggernauts, since Dreadnought was already taken by Raider Overhaul
@@ -73,6 +74,10 @@
 ## Behind-the-Scenes
 * A new script injection framework has been added to allow for updates to how power armor is distributed internally, both for updates and through configuration
 * An upgrade manager has been added to help with script refreshes in future versions
+
+## Known Issues
+* The installer cannot auto-detect some Creation Club content
+* Normal enemies can occasionally have the names of power armored enemies without actually wearing power armor
 
 # 1.2.0
 ## New Power Armor Sets
