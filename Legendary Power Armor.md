@@ -27,7 +27,7 @@ By default, each legendary item has a 50% chance of being a weapon, a 40% chance
 
 **This feature requires Fallout 4 Script Extender (F4SE).**
 
-Each power armored enemy has a chance that one of the pieces of power armor they are wearing will be legendary. This will be one of the pieces they are normally wearing, so if you fight an enemy in X-02, a piece of that X-02 set would be legendary. See the below section on Power Armored Enemies to see which enemies can wear each set and at what level.
+Each power armored enemy has a chance that one of the pieces of power armor they are wearing will be legendary. This will be one of the pieces they are normally wearing, so if you fight an enemy in X-02, a piece of that X-02 set would be legendary. See the [Power Armored Enemies](Power%20Armored%20Enemies) page to see which enemies can wear each set and at what level.
 
 By default, normal power armored enemies have a 5% chance of having a legendary power armor piece equipped, and legendary power armored enemies have a 20% chance of having a legendary power armor piece equipped in addition to the normal legendary item they drop. If you are using Mod Configuration Menu, you can adjust these chances.
 
