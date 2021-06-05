@@ -6,10 +6,14 @@ The following power armor sets are currently supported:
 * [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)
 * [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)
 * [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)
-* [T-65](https://www.nexusmods.com/fallout4/mods/49922) (Both ESP and ESL versions)
+* [T-65](https://www.nexusmods.com/fallout4/mods/49922)
+    * ESP 2K Textures, ESL 2K Textures, and ESL 4K Textures are all supported - ESP 4K Textures is **NOT** supported
+    * ESL version is recommended if you are installing for the first time 
 * [T-51c](https://www.nexusmods.com/fallout4/mods/17941)
 * [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)
-* [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164) (Both ESP and ESL versions)
+* [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)
+    * Both ESP and ESL versions are supported
+    * ESL version is recommended if you are installing for the first time 
 * [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)
 * [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)
 * X-02 Power Armor (Creation Club) - Thanks to ImmortalAbsol!
