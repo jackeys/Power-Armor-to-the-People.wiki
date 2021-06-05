@@ -1,3 +1,7 @@
+# 2.0.1
+* Some Assembly Required's Institute Power Armor patch is no longer supported, as it causes crashes in conjunction with this mod, so the patch within Power Armor to the People now only modifies durability and armor rating to match the replacer mod
+* The installer will now show whether the ESL or ESP version of T-65 and Classic Advanced Power Armor has been auto-detected, and the choice can be manually changed
+
 # 2.0.0
 **Important Note:** The plugins provided by Power Armor to the People changed with version 2.0.0. Major changes were made that resulted in many plugins being merged and renamed, so upon upgrading, you will see a message indicating that content is missing when you load your saved game. The installer will provide replacement versions of the only plugins that need to remain in your load order if you are upgrading. It is always a good idea to back up your save before upgrading, but I have meticulously gone through the plugins and tested for dozens of hours on an upgraded saved game to ensure that this does not cause problems. For more information, see the [Backwards Compatibility page](Backwards%20Compatibility).
 
