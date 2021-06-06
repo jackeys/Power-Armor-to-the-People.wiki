@@ -8,7 +8,7 @@ Level | Power Armor Set
 11    | Raider Power Armor, Excavator Power Armor, T-45
 18    | T-51*
 25    | T-60*, Horse Power Armor (rare, individual pieces only)
-32    | X-01 (rare, individual pieces only), X-02 CC* (rare), X-03 (rare, individual pieces only)
+32    | X-01 (rare, individual pieces only), X-02 CC* (rare), X-03 (rare, individual pieces only), Overboss Power Armor*
 39    | T-65 (rare, individual pieces only - only arms and legs)
 
 * T-51 is not included by default, but is configurable - it is recommended if you are using Consistent Power Armor, which adds a rusty version
@@ -16,6 +16,7 @@ Level | Power Armor Set
 * X-02 Creation Club must be turned on in the configuration, as this is only applicable if you are using the X02 Raider Power Armor mod that replaces the normal X-02 set with a raider version
 * If using either the Raider Overhaul or Raider Chop-Shop patch, these raiders will use the new paint jobs and upgrades as well
 * Excavator power armor adds a set with a raider attachment and mixed pieces of [compatible rusted power armor](Excavator%20Raider%20Compatible%20Pieces)
+* Overboss Power Armor from Nuka-World is not included by default, keeping it as a unique set, but this can be configured using MCM
 
 # Gunners
 Gunners have access to an array of military power armor sets (including some from Enclave defectors). They maintain and can partially upgrade their power armor for increased defense, and legendary Gunners will often have exclusive power armor sets or paint jobs.

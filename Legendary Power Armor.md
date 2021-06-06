@@ -14,11 +14,12 @@ Level | Power Armor Set
 7     | T-45
 14    | T-51, T-51c
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution
-28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03
+28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*
 35    | T-65
 42    | Classic Advanced Power Armor, Ultracite
 
 * The levels indicated above show when the weakest lining for each piece of armor begins to drop. A stronger lining unlocks every 4 levels afterwards until all linings are available for that power armor set.
+* Overboss Power Armor from Nuka-World does not drop by default, keeping it a unique set, but this can be configured using MCM
 
 ## Drop Rates
 By default, each legendary item has a 50% chance of being a weapon, a 40% chance of being armor, and a 10% chance of being power armor. If you are using Mod Configuration Menu, you can adjust the split between armor and power armor, but weapons will always make up 50% of the legendary drops.
