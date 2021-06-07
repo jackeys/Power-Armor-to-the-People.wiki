@@ -43,4 +43,4 @@ These mods naturally fit into what Power Armor to the People is trying to achiev
 * [Children of Atom Power Armor](https://www.nexusmods.com/fallout4/mods/47586) - Unique variants and can be worn by the Children of Atom
 * [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050) - Makes power armor rare in the world, contributing to the feeling that people have been scavenging it for the last 210 years
     * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets
-    * **Do not use the Institute Power Armor patch for Some Assembly Required** - it replaces the original plugin and removes things that will cause your game to crash when used with Power Armor to the People
+    * If you do use the version that changes stats, and you use the Institute Power Armor patch, make sure to use version 1.0.1 or higher - version 1.0.0 causes a crash in conjunction with this mod
