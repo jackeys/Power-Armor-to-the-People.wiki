@@ -14,3 +14,9 @@
 # Releases
 * [Release Notes](Release%20Notes)
 * [Backwards Compatibility](Backwards%20Compatibility)
+
+---
+### For Mod Authors
+* [Modular Design](Developer%20Documentation/Modular%20Design)
+* [Configuration System](Developer%20Documentation/Configuration%20System)
+* [Patching Practices](Developer%20Documentation/Patching%20Practices)
