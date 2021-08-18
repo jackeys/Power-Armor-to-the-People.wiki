@@ -68,13 +68,13 @@ The following steps can be followed to make this trick work:
 
 As an example, here is how this method is applied to allow a user to configure how likely rare types of helmets are in mixed power armor sets for Raiders:
 
-![Gated Leveled List](../Images/Configurable%20Chance%20in%20Leveled%20List%20-%20Gated%20List.png)
+![Gated Leveled List](Images/Configurable%20Chance%20in%20Leveled%20List%20-%20Gated%20List.png)
 
 In this example, `PATTP_LL_Armor_Power_RawMetal_Helmets_Common` is the **default** entry, meaning that there is always a helmet that it can return even at level 1. `PATTP_LL_Armor_Power_RawMetal_Helmets_Rare_ChanceNone` is the **non-default** entry, meaning that it may or may not return something depending on user-configuration and player level.
 
 Because there is a user-configurable chance, and because patches for other power armor sets can add rare helmets, the non-default entry in this case is its own leveled list:
 
-![Non-Default Entry](../Images/Configurable%20Chance%20in%20Leveled%20List%20-%20Non-Default%20Entry.png)
+![Non-Default Entry](Images/Configurable%20Chance%20in%20Leveled%20List%20-%20Non-Default%20Entry.png)
 
 In this list, there are two reason why the non-default option could end up not returning a helmet:
 

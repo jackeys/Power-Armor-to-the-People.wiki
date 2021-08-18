@@ -12,7 +12,7 @@ The changes required to give power armor to enemies are included in the core, wi
 
 ## Excavator Power Armor Mixed Sets
 
-The Raider enhancement for Excavator Power Armor only works with [certain types of power armor without clipping](../Excavator%20Raider%20Compatible%20Pieces). To allow for sets of mixed power armor to be used by Raiders, the leveled lists for every piece that can go with the Raider version of the Excavator Power Armor are in the core module. Each patch then uses script injection (`PAttP:InjectItemIntoPAttPLeveledList`) to add items to these lists. If a user does not have the Excavator Power Armor patch installed, these lists won't get used, but this method means that none of the other patches have to care whether the Excavator Power Armor patch is installed or not.
+The Raider enhancement for Excavator Power Armor only works with [certain types of power armor without clipping](Excavator%20Raider%20Compatible%20Pieces). To allow for sets of mixed power armor to be used by Raiders, the leveled lists for every piece that can go with the Raider version of the Excavator Power Armor are in the core module. Each patch then uses script injection (`PAttP:InjectItemIntoPAttPLeveledList`) to add items to these lists. If a user does not have the Excavator Power Armor patch installed, these lists won't get used, but this method means that none of the other patches have to care whether the Excavator Power Armor patch is installed or not.
 
 # Vendors
 

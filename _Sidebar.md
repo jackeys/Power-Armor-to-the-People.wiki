@@ -17,6 +17,6 @@
 
 ---
 ### For Mod Authors
-* [Modular Design](Developer%20Documentation/Modular%20Design)
-* [Configuration System](Developer%20Documentation/Configuration%20System)
-* [Patching Practices](Developer%20Documentation/Patching%20Practices)
+* [Modular Design](Modular%20Design)
+* [Configuration System](Configuration%20System)
+* [Patching Practices](Patching%20Practices)
