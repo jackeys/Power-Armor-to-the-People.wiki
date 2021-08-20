@@ -18,10 +18,15 @@ Level | Power Armor Set
 35    | T-65
 42    | Classic Advanced Power Armor, Ultracite
 
-* The levels indicated above show when the weakest lining for each piece of armor begins to drop. A stronger lining unlocks every 4 levels afterwards until all linings are available for that power armor set.
+* Each power armor set is only available as a legendary drop for 14 levels, with a lower drop chance 7 levels above when it was introduced
+  * For example, T-45 starts showing up at level 7, becomes half as likely to drop at level 14 when T-51 begins dropping, and then is no longer available at level 21
+  * These levels are based on encounter zones, not player level, so legendary T-45 can still be found at a high level by going to a low level area
+* The levels indicated above show when the weakest lining for each piece of armor begins to drop. A stronger lining unlocks every 4 levels afterwards for as long as the power armor can drop
 
 ## Drop Rates
 By default, each legendary item has a 50% chance of being a weapon, a 40% chance of being armor, and a 10% chance of being power armor. If you are using Mod Configuration Menu, you can adjust the split between armor and power armor, but weapons will always make up 50% of the legendary drops.
+
+Drop rates for power armor pieces also vary compared to one another based on the level of the encounter zone. Every 7 levels, a new tier of power armor unlocks. When a new power armor set is able to drop, it will have a 66% chance of dropping for the next 7 levels, with the previous tier of power armor having a 33% chance of dropping. 14 levels beyond when a power armor set is able to drop, it has a 0% chance to drop as there are only ever two tiers of power armor that can drop at a time. The only exception to this is for encounter zones whose level is at least 7 above the final tier, which then guarantees that only top tier power armor will drop.
 
 # Equipped Legendary Power Armor
 

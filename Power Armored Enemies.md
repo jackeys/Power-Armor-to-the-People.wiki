@@ -1,4 +1,4 @@
-Each faction has different power armor sets that they can wear, with each faction having at least one unique set of power armor. There is typically a progression, based on enemy level, of stronger power armor sets.
+Each faction has different power armor sets that they can wear, with each faction having at least one unique set of power armor. There is typically a progression, based on enemy level, of stronger power armor sets. Not every enemy will wear power armor - spawn rates range from approximately 20% to 33%.
 
 # Raiders
 Raiders use scavenged sets of power armor. They typically have rusty sets of power armor with mixed pieces from different sets.
