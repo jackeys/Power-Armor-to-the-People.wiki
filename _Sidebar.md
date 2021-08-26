@@ -14,3 +14,10 @@
 # Releases
 * [Release Notes](Release%20Notes)
 * [Backwards Compatibility](Backwards%20Compatibility)
+
+---
+### For Mod Authors
+* [Modular Design](Modular%20Design)
+* [Configuration System](Configuration%20System)
+* [Patching Practices](Patching%20Practices)
+* [Testing Practices](Testing%20Practices)
