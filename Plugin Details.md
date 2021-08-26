@@ -113,6 +113,11 @@ Power Armor to the People is modular, only requiring a single core plugin but pr
 
 # Power Armor Sets
 
+## Power Armor to the People - i73fi Scavengers.esp
+**Description:** Compatibility patch to allow scanvegers from i73fi's Scavengers mod to wear power armor
+
+**Dependencies:** Scavengers, Far Harbor DLC
+
 ## Excavator Power Armor
 
 ### Power Armor to the People - Excavator Power Armor.esp
