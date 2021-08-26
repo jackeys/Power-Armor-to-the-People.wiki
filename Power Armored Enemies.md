@@ -1,21 +1,22 @@
 Each faction has different power armor sets that they can wear, with each faction having at least one unique set of power armor. There is typically a progression, based on enemy level, of stronger power armor sets. Not every enemy will wear power armor - spawn rates range from approximately 20% to 33%.
 
 # Raiders
-Raiders use scavenged sets of power armor. They typically have rusty sets of power armor with mixed pieces from different sets.
+Raiders use scavenged sets of mismatched power armor that they have modified for intimidation or as a crude attempt at increased protection.
 
 Level | Power Armor Set
 ----- | ---------------
 11    | Raider Power Armor, Excavator Power Armor, T-45
 18    | T-51*
-25    | T-60*, Horse Power Armor (rare, individual pieces only)
-32    | X-01 (rare, individual pieces only), X-02 CC* (rare), X-03 (rare, individual pieces only), Overboss Power Armor*
-39    | T-65 (rare, individual pieces only - only arms and legs)
+25    | T-60*, Horse Power Armor (very rare)
+32    | X-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor*
+39    | T-65 (rare)
 
-* T-51 is not included by default, but is configurable - it is recommended if you are using Consistent Power Armor, which adds a rusty version
+* Raiders always have a raider-style torso (Raider Power Armor, Overboss Power Armor, Excavator Power Armor with the raider enhancement, etc)
+* T-51 is not included by default, but is configurable - it is recommended if you are using Consistent Power Armor Overhaul, which adds a rusty version
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 * X-02 Creation Club must be turned on in the configuration, as this is only applicable if you are using the X02 Raider Power Armor mod that replaces the normal X-02 set with a raider version
 * If using either the Raider Overhaul or Raider Chop-Shop patch, these raiders will use the new paint jobs and upgrades as well
-* Excavator power armor adds a set with a raider attachment and mixed pieces of [compatible rusted power armor](Excavator%20Raider%20Compatible%20Pieces)
+* Excavator power armor adds several sets with a raider attachment and mixed pieces of [compatible power armor](Excavator%20Raider%20Compatible%20Pieces)
 * Overboss Power Armor from Nuka-World is not included by default, keeping it as a unique set, but this can be configured using MCM
 
 # Gunners
@@ -64,6 +65,20 @@ Level | Power Armor Set       | Enemy Type
 25    | Institute Power Armor | Synths
 
 A few synth guards within The Institute also wear Institute Power Armor.
+
+# Scavengers
+Some scavengers have rusty power armor sets that typically have mismatched or missing pieces.
+
+Level | Power Armor Set
+----- | ---------------
+11    | Excavator Power Armor, T-45
+18    | T-51*
+25    | T-60*
+32    | X-01 (rare, individual pieces only), X-03 (rare, individual pieces only)
+39    | T-65 (rare, individual pieces only - only arms and legs)
+
+* T-51 is not included by default, but is configurable - it is recommended if you are using Consistent Power Armor Overhaul, which adds a rusty version
+* T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
