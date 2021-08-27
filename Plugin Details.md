@@ -13,7 +13,7 @@ Power Armor to the People is modular, only requiring a single core plugin but pr
 ## Power Armor to the People - AWKCR.esp
 **Description:** Addresses compatibility issues between Power Armor to the People and AWKCR
 
-**Dependencies:** Power Armor to the People, AWKCR, Automatron DLC, Far Harbor DLC, Nuka-World DLC
+**Dependencies:** Power Armor to the People, Power Armor to the People - Nuka-World, AWKCR, Automatron DLC, Far Harbor DLC, Nuka-World DLC
 
 **Change List:**
 * Adds AWKCR's keywords to Gunner painted power armor sets
@@ -23,7 +23,7 @@ Power Armor to the People is modular, only requiring a single core plugin but pr
 ## Power Armor to the People - AWKCR-SAR.esp
 **Description:** Addresses compatibility issues between Power Armor to the People and AWKCR and carries forward armor changes from Some Assembly Required
 
-**Dependencies:** Power Armor to the People, AWKCR, Automatron DLC, Far Harbor DLC, Nuka-World DLC
+**Dependencies:** Power Armor to the People, Power Armor to the People - Nuka-World, AWKCR, Automatron DLC, Far Harbor DLC, Nuka-World DLC
 
 **Change List:**
 * Adds AWKCR's keywords to Gunner painted power armor sets
@@ -35,7 +35,7 @@ Power Armor to the People is modular, only requiring a single core plugin but pr
 ## Power Armor to the People - Some Assembly Required.esp
 **Description:** Carries forward armor rating, durability, and repair values from Some Assembly Required for painted power armor sets
 
-**Dependencies:** Power Armor to the People
+**Dependencies:** Power Armor to the People, Power Armor to the People - Nuka-World, Nuka-World DLC
 
 ## Power Armor to the People - R88 Patch.esp
 **Description:** Adds legendary power armor naming for R88's Simple Sorter
