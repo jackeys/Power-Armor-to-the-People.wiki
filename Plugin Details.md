@@ -118,6 +118,16 @@ Power Armor to the People is modular, only requiring a single core plugin but pr
 
 **Dependencies:** Scavengers, Far Harbor DLC
 
+## Power Armor to the People - Overboss No Chains.esp
+**Description:** Patches in the Overboss Power Armor - Constructible No Chain Mesh to make power armored enemies wearing Overboss power armor look better
+
+**Dependencies:** Power Armor to the People, Power Armor to the People - Nuka-World, Nuka-World DLC, Standard Overboss No Chain mod (also works with the No AWKCR version)
+
+## Power Armor to the People - Overboss No Chains MPAM.esp
+**Description:** Patches in the Overboss Power Armor - Constructible No Chain Mesh to make power armored enemies wearing Overboss power armor look better
+
+**Dependencies:** Power Armor to the People, Power Armor to the People - Nuka-World, Nuka-World DLC, MPAM Overboss No Chain mod
+
 ## Excavator Power Armor
 
 ### Power Armor to the People - Excavator Power Armor.esp

@@ -31,6 +31,7 @@ If you enjoy playing with these mods, please endorse them!
 * DefaltTheFixer for [Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686)
 * Creodron for [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
 * i73fi for [Scavengers](https://www.nexusmods.com/fallout4/mods/33098)
+* Thirdstorm for [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012)
 
 # Tools
 

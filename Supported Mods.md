@@ -33,6 +33,8 @@ Patches are available for the following to add additional variety to power armor
 * Gunners vs Minutemen (Creation Club) - Gives the three Gunner paint jobs provided by Gunners vs Minutemen to Gunners based on the lining level of their power armor
 * [X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918) - If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners
 * [Scavengers](https://www.nexusmods.com/fallout4/mods/33098) - Adds many more scavengers to the world, which all have a chance to wear mismatched rusty power armor
+* [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012) - Provides an option for Overboss power armor to not use the chain-link wrap, making some of the Raider sets look better if Overboss power armor is turned on in the configuration
+  * Both the standard and MPAM versions are supported, as well as the [No AWKCR patch](https://www.nexusmods.com/fallout4/mods/40752?tab=files)
 
 Patches are available for [AWKCR](https://www.nexusmods.com/fallout4/mods/6091) as well, but that's for compatibility reasons - it does not add any additional features in relation to this mod.
 
