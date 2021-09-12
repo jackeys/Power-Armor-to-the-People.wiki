@@ -1,4 +1,25 @@
-Each faction has different power armor sets that they can wear, with each faction having at least one unique set of power armor. There is typically a progression, based on enemy level, of stronger power armor sets. Not every enemy will wear power armor - spawn rates range from approximately 20% to 33%.
+Each faction has different power armor sets that they can wear, distinguished from one another with paint jobs, themes, or unique sets. 
+
+# Spawn Rates
+
+Not every enemy will wear power armor. Each type of enemy that Power Armor to the People supports has an independent spawn rate, which can be configured in MCM. By default, these spawn rates scale with level so that higher leveled areas / enemies are more likely to have power armor. This is a linear scale that usually starts at half the configured spawn rate in MCM. This scaling can be disabled in MCM.
+
+These are the default spawn rates:
+
+Enemy             | Spawn Rate | Level Scaling Range
+----------------- | ---------- | -------------------
+Raiders           | 15%-30%    | 11-39
+Raider Bosses     | 20%-40%    | 11-39
+Legendary Raiders | 25%-50%    | 21-39
+Gunners           | 15%-30%    | 18-39
+Gunner Bosses     | 25%-50%    | 18-39
+Legendary Gunners | 30%-60%    | 18-39
+Synths            | 15%-20%    | 25-39
+Synth Leaders     | 40%-50%    | 25-39
+Legendary Synths  | 53%-70%    | 28-40
+Scavengers        | 10%        | N/A
+
+**Note:** These only apply to enemies that Power Armor to the People knows about, which does not include every enemy in the base game or in other mods. Additionally, lower level enemies cannot spawn with power armor at all. As such, setting a spawn rate to 100% does not mean every enemy will have power armor.
 
 # Raiders
 Raiders use scavenged sets of mismatched power armor that they have modified for intimidation or as a crude attempt at increased protection.
