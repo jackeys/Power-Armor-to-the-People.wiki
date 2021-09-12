@@ -93,3 +93,9 @@ While this method does enable flexible configuration and modularity, it does hav
   * Each non-default entry adds complexity because of how it changes the actual probability of the next entry, which is dependent on the order in the list and difficult to translate back to a user if the values are configurable, and the `Level` is the only reliable way to guarantee the order of the list but has gameplay implications once you go beyond using 0 or 1
 * Non-default options must always return the `Max Count` or nothing at all
   * For example, if the non-default option returns a partial power armor set of 4 items, then 2 items will still be taken from the default and they could be for any armor slot
+
+## Using This Method for Configuring Power Armored Enemy Spawn Rates
+
+By using this method to create a gated leveled NPC and using that leveled NPC as a template for an NPC, the rate at which that NPC will become a power armored enemy can be manipulated. When using this method, the Actor that references the gated list for its templates should make sure that Inventory, Spell, and Base Data all reference the same list. If Inventory and Base Data do not use the same template, then the name of the enemy will not match whether they have power armor or not. Similarly, if the Spell template is not included, the power armored enemy won't be able to wear legendary power armor and may be missing additional perks.
+
+There are cases where it may not be important to align these other templates. For example, if an NPC should have a unique set of perks, they don't need to use a Spell template at all and the appropriate perks can be added right to the NPC. However, in this circumstance, those perks will apply whether the NPC ends up with power armor or not. Similarly, if an NPC should have the same name regardless of whether they wear power armor, the Base Data template does not need to be added.
