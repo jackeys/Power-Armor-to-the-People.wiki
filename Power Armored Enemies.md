@@ -1,25 +1,6 @@
-Each faction has different power armor sets that they can wear, distinguished from one another with paint jobs, themes, or unique sets. 
+Each faction has different power armor sets that they can wear, distinguished from one another with paint jobs, themes, or unique sets. Not every enemy will wear power armor. Each type of enemy that Power Armor to the People supports has an independent spawn rate, which can be configured in MCM. By default, these spawn rates scale with level so that higher leveled areas / enemies are more likely to have power armor. This is a linear scale that usually starts at half the configured spawn rate in MCM. This scaling can be disabled in MCM.
 
-# Spawn Rates
-
-Not every enemy will wear power armor. Each type of enemy that Power Armor to the People supports has an independent spawn rate, which can be configured in MCM. By default, these spawn rates scale with level so that higher leveled areas / enemies are more likely to have power armor. This is a linear scale that usually starts at half the configured spawn rate in MCM. This scaling can be disabled in MCM.
-
-These are the default spawn rates:
-
-Enemy             | Spawn Rate | Level Scaling Range
------------------ | ---------- | -------------------
-Raiders           | 15%-30%    | 11-39
-Raider Bosses     | 20%-40%    | 11-39
-Legendary Raiders | 25%-50%    | 21-39
-Gunners           | 15%-30%    | 18-39
-Gunner Bosses     | 25%-50%    | 18-39
-Legendary Gunners | 30%-60%    | 18-39
-Synths            | 15%-20%    | 25-39
-Synth Leaders     | 40%-50%    | 25-39
-Legendary Synths  | 53%-70%    | 28-40
-Scavengers        | 10%        | N/A
-
-**Note:** These only apply to enemies that Power Armor to the People knows about, which does not include every enemy in the base game or in other mods. Additionally, lower level enemies cannot spawn with power armor at all. As such, setting a spawn rate to 100% does not mean every enemy will have power armor.
+The features outlined on this page will only apply to enemies that Power Armor to the People knows about, which does not include every enemy in the base game or in other mods. Additionally, lower level enemies cannot spawn with power armor at all. As such, setting a spawn rate to 100% does not mean every enemy will have power armor.
 
 # Raiders
 Raiders use scavenged sets of mismatched power armor that they have modified for intimidation or as a crude attempt at increased protection.
@@ -40,6 +21,14 @@ Level | Power Armor Set
 * Excavator power armor adds several sets with a raider attachment and mixed pieces of [compatible power armor](Excavator%20Raider%20Compatible%20Pieces)
 * Overboss Power Armor from Nuka-World is not included by default, keeping it as a unique set, but this can be configured using MCM
 
+## Spawn Rates
+
+Enemy             | Spawn Rate | Level Scaling Range
+----------------- | ---------- | -------------------
+Raiders           | 15%-30%    | 11-39
+Raider Bosses     | 20%-40%    | 11-39
+Legendary Raiders | 25%-50%    | 21-39
+
 # Gunners
 Gunners have access to an array of military power armor sets (including some from Enclave defectors). They maintain and can partially upgrade their power armor for increased defense, and legendary Gunners and Gunner bosses will often have exclusive power armor sets or paint jobs.
 
@@ -48,13 +37,21 @@ Level | Power Armor Set                                | Enemy Type
 18    | T-45, T-51, T-51c                              | All Gunners
 25    | T-60*, Enclave X-02                            | All Gunners
 29    | Vault-Tec Power Armor                          | Gunners in/around Vaults 75 and 95
-32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03 | Legendary Gunners and Gunner Bosses
-39    | T-65                                           | Legendary Gunners and Gunner Bosses
-46    | Classic Advanced Power Armor                   | Legendary Gunners and Gunner Bosses
-50    | X-01 Tesla, Enclave X-02 Tesla                 | Legendary Gunners and Gunner Bosses
+32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03 | Legendary Gunners and Gunner Commanders
+39    | T-65                                           | Legendary Gunners and Gunner Commanders
+46    | Classic Advanced Power Armor                   | Legendary Gunners and Gunner Commanders
+50    | X-01 Tesla, Enclave X-02 Tesla                 | Legendary Gunners and Gunner Commanders
 
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 * If the setting to give X-02 Creation Club to raiders is used, it will not be available to Gunners - the X02 Raider Power Armor mod replaces the standard set with a Raider version
+
+## Spawn Rates
+
+Enemy             | Spawn Rate | Level Scaling Range
+----------------- | ---------- | -------------------
+Gunners           | 15%-30%    | 18-39
+Gunner Commanders | 25%-50%    | 18-39
+Legendary Gunners | 30%-60%    | 18-39
 
 # Brotherhood of Steel
 The Brotherhood of Steel have made it their mission to reclaim and repair pre-war technology. They have also reclaimed technology created by the Enclave from the Capitol Wasteland. All power armor sets reclaimed by the Brotherhood of Steel are painted to allow for immediate recognition.
@@ -79,13 +76,21 @@ Level | Power Armor Set                      | Rank
 * Hellfire X-03 is only available if using the X-03 All Factions Paintjob patch
 
 # Institute
-With power armor in the hands of the raider factions on the surface, the Institute has developed their own power armor to ensure they can continue to accomplish their goals. Legendary synths who don this armor also carry synth relay grenades to overwhelm their enemies.
+With power armor in the hands of the raider factions on the surface, the Institute has developed their own power armor to ensure they can continue to accomplish their goals. Legendary synths and synth leaders who don this armor also carry synth relay grenades to overwhelm their enemies.
 
 Level | Power Armor Set       | Enemy Type
 ----- | --------------------- | ----------
 25    | Institute Power Armor | Synths
 
 A few synth guards within The Institute also wear Institute Power Armor.
+
+## Spawn Rates
+
+Enemy             | Spawn Rate | Level Scaling Range
+----------------- | ---------- | -------------------
+Synths            | 15%-20%    | 25-39
+Synth Leaders     | 40%-50%    | 25-39
+Legendary Synths  | 53%-70%    | 28-40
 
 # Scavengers
 Some scavengers have rusty power armor sets that typically have mismatched or missing pieces.
@@ -100,6 +105,10 @@ Level | Power Armor Set
 
 * T-51 is not included by default, but is configurable - it is recommended if you are using Consistent Power Armor Overhaul, which adds a rusty version
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
+
+## Spawn Rates
+
+Scavengers have a 10% chance of spawning with power armor starting at level 11, which does not scale based on level.
 
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
