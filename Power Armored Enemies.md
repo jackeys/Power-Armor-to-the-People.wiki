@@ -66,10 +66,10 @@ Level | Power Armor Set                      | Rank
 29    | Midwest Power Armor Evolution        | Knight and higher*
 32    | X-01*, Hellfire (CC), Hellfire X-03* | Paladin and higher*
 39    | T-65                                 | Paladin and higher*
-57    | Ultracite Power Armor                | Paladin-Commander and higher
+46    | Ultracite Power Armor                | Paladin and higher*
 
 * Sets shown in italics are actually provided by the Brotherhood Power Armor Overhaul mod, if you are using that - they are included here for completeness
-* Without Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies, only Ultracite Power Armor applies to a specific rank
+* Without Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies, the power armor sets do not apply to specific ranks
 * By default, T-60 (or the ranked equivalent from Brotherhood Power Armor Overhaul) is much more likely than any of the newly added sets, but this can be adjusted if you are using Mod Configuration Menu
 * X-01 is not included by default, but is configurable - it is only recommended if you are using Brotherhood Power Armor Overhaul or AWKCR so the appropriate paint job is available
 * Enclave X-02 is only available if using the X-02 All Factions Paintjob patch
