@@ -100,8 +100,8 @@ Level | Power Armor Set
 11    | T-45                 
 18    | T-51*                
 25    | T-60*                
-32    | X-01*                 
-39    | T-65                  
+32    | X-01* (Rare)
+39    | T-65 (Rare)
 
 * T-51, T-60, X-01 are only available if Gunners vs Minutemen or Minutemen Paint Job is in use, since they otherwise do not have a Minutemen paint job
 
