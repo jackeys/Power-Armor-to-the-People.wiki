@@ -92,6 +92,19 @@ Synths            | 15%-20%    | 25-39
 Synth Leaders     | 40%-50%    | 25-39
 Legendary Synths  | 53%-70%    | 28-40
 
+# Minutemen
+As the Minutemen grow in size and power, they are able to reclaim a few power armor sets. They always paint them with their own colours, and many Minutemen who wear power armor won't wear a helmet to be less intimidating when interacting with their fellow countrymen.
+
+Level | Power Armor Set      
+----- | ---------------------
+11    | T-45                 
+
+## Spawn Rates
+
+Enemy             | Spawn Rate | Level Scaling Range
+----------------- | ---------- | -------------------
+Minutemen         | 5%-10%     | 11-39
+
 # Scavengers
 Some scavengers have rusty power armor sets that typically have mismatched or missing pieces.
 
