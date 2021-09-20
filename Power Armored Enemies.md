@@ -104,6 +104,7 @@ Level | Power Armor Set
 39    | T-65 (Rare)
 
 * T-51, T-60, X-01 are only available if Gunners vs Minutemen or Minutemen Paint Job is in use, since they otherwise do not have a Minutemen paint job
+* T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 
 ## Spawn Rates
 
