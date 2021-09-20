@@ -30,14 +30,12 @@ Patches are available for the following to add additional variety to power armor
 * [X-02 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/34949) and [X-03 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/33891) - Adds a Brotherhood of Steel paint job so the armor can be worn by the Brotherhood
 * [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978) - Gives the Brotherhood of Steel multiple types of power armor by rank, and enables newly added power armor sets from Power Armor to the People to be given to different ranks
 * [Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686) - Adds the power armor paint jobs from the Gunner Outfit Pack to enemies in Power Armor to the People
-* Gunners vs Minutemen (Creation Club) - Gives the three Gunner paint jobs provided by Gunners vs Minutemen to Gunners based on the lining level of their power armor
+* Gunners vs Minutemen (Creation Club) - Gives the three Gunner and Minutemen paint jobs to Gunners and Minutemen based on the lining level of their power armor
 * [X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918) - If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners
 * [Scavengers](https://www.nexusmods.com/fallout4/mods/33098) - Adds many more scavengers to the world, which all have a chance to wear mismatched rusty power armor
 * [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012) - Provides an option for Overboss power armor to not use the chain-link wrap, making some of the Raider sets look better if Overboss power armor is turned on in the configuration
   * Both the standard and MPAM versions are supported, as well as the [No AWKCR patch](https://www.nexusmods.com/fallout4/mods/40752?tab=files)
 * [Minutemen Paint Job](https://www.nexusmods.com/fallout4/mods/28029) - Adds Minutemen paint jobs for T-51, T-60, and X-01 so that the Minutemen can use those power armor sets
-
-Patches are available for [AWKCR](https://www.nexusmods.com/fallout4/mods/6091) as well, but that's for compatibility reasons - it does not add any additional features in relation to this mod.
 
 # Recommended Mods
 
@@ -48,3 +46,10 @@ These mods naturally fit into what Power Armor to the People is trying to achiev
 * [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050) - Makes power armor rare in the world, contributing to the feeling that people have been scavenging it for the last 210 years
     * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets
     * If you do use the version that changes stats, and you use the Institute Power Armor patch, make sure to use version 1.0.1 or higher - version 1.0.0 causes a crash in conjunction with this mod
+
+# Compatibility Patches
+
+Patches are available for the following to make them compatible, but they do not necessarily add any additional features:
+* [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)
+* [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
+* [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
