@@ -1,6 +1,7 @@
 Many of the changes made for Power Armor to the People are new records, not changes to the base game. This should make it compatible with most mods. The biggest compatibility concerns are the following:
-* Changes to the armor records for the power armor in the base game, such as changing durability / armor, or possibly even adding new paint jobs if they add a new combination to the armor for spawning the set
-* Changes to leveled lists for NPCs (Gunners, Synths, Brotherhood of Steel, and Raiders)
+* Changes to the armor records for X-01 in the base game or any of the power armor sets that are added through mods, such as changing durability / armor, or possibly even adding new paint jobs if they add a new combination to the armor for spawning the set
+  * Changes to other power armor sets in the base game may result in differences between the base game power armor worn by power armored enemies and those found in the world / at vendors, but they shouldn't directly conflict
+* Changes to NPCs (Gunners, Synths, Brotherhood of Steel, Raiders, and Minutemen)
 
 # Compatibility with Specific Mods
 The follow list includes mods that have been specifically checked against Power Armor to the People to see how compatible they are. If you do not see the mod on the list, that doesn't mean it isn't compatible, so feel free to try it out and report back.
@@ -10,9 +11,19 @@ The follow list includes mods that have been specifically checked against Power 
 
 * **Balance Issue:** Lore-Based Power Armor Changes (LBPAC) requires a patch for additional power armor sets to be consistent. These patches are not available for all of the same sets that Power Armor to the People supports, so it is recommended to only use sets that are supported by Lore-Based Power Armor Changes if you want to use them together.
 
-* **Incompatibility:** The power armor worn by the Gunners will not have the changes from LBPAC. Additionally, X-01 Tesla Power Armor conflicts with LBPAC, and should be avoided if using LBPAC. If you really want to use it, place it lower than LBPAC which will remove the LBPAC changes to X-01.
+* **Incompatibility:** The power armor worn by the Gunners and Minutemen, as well as Raider Overboss power armor found on standard enemies / as legendary drops, will not have the changes from LBPAC. Additionally, X-01 Tesla Power Armor conflicts with LBPAC, and should be avoided if using LBPAC. If you really want to use it, place it lower than LBPAC which will remove the LBPAC changes to X-01.
 
 ## Raider Power Armor Improved (Version V004)
 **Compatibility Overview:** Compatible
 
-* **Load Order:** Make sure it is lower down than the LegendaryPAPieces - AWKCR Patch if you use that, as well as the AWKCR Engine Glitch Fix
+* **Load Order:** Make sure it is lower down than the Power Armor to the People - Nuka-World patch, the LegendaryPAPieces - AWKCR Patch if you use that, and the AWKCR Engine Glitch Fix
+
+## Super Mutant Redux (Version 2.5)
+**Compatibility Overview:** Mostly compatible - legendary effects for armor can only apply to one or the other, but everything else is compatible
+
+* **Incompatibility:** Super Mutant Redux and Power Armor to the People both make changes to the form list for which items can get legendary armor effects. Whichever you place lower in your load order will be the one that gets legendary effects intended for armor unless a simple patch is made that merges the two form list changes.
+
+## Corpus Praesidium (Version 1.0.1)
+**Compatibility Overview:** Partially compatible - Synth Leaders can either have a chance to be power armored or have a chance to wear the new armor, but not both. Courser changes work without issue.
+
+* **Incompatibility:** Both mods change the synth leader NPC record, so whichever is lower will get to change the possible options for what synth leaders can wear. A more involved patch would be required to address this, making all three possible options while including Power Armor to the People's configurable spawn rate and level scaling.
