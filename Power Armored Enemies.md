@@ -25,8 +25,8 @@ Level | Power Armor Set
 
 Enemy             | Spawn Rate | Level Scaling Range
 ----------------- | ---------- | -------------------
-Raiders           | 15%-30%    | 11-39
-Raider Bosses     | 20%-40%    | 11-39
+Raiders           | 5%-10%     | 11-39
+Raider Bosses     | 15%-30%    | 11-39
 Legendary Raiders | 25%-50%    | 21-39
 
 # Gunners
@@ -49,7 +49,7 @@ Level | Power Armor Set                                | Enemy Type
 
 Enemy             | Spawn Rate | Level Scaling Range
 ----------------- | ---------- | -------------------
-Gunners           | 15%-30%    | 18-39
+Gunners           | 7.5%-15%   | 18-39
 Gunner Commanders | 25%-50%    | 18-39
 Legendary Gunners | 30%-60%    | 18-39
 
@@ -89,9 +89,9 @@ A few synth guards within The Institute also wear Institute Power Armor.
 
 Enemy             | Spawn Rate | Level Scaling Range
 ----------------- | ---------- | -------------------
-Synths            | 15%-20%    | 25-39
+Synths            | 7.5%-10%   | 25-39
 Synth Leaders     | 40%-50%    | 25-39
-Legendary Synths  | 53%-70%    | 28-40
+Legendary Synths  | 40%-50%    | 28-40
 
 # Minutemen
 As the Minutemen grow in size and power, they are able to reclaim a few power armor sets. They always paint them with their own colours, and many Minutemen who wear power armor won't wear a helmet to be less intimidating when interacting with their fellow countrymen.
@@ -129,7 +129,7 @@ Level | Power Armor Set
 
 ## Spawn Rates
 
-Scavengers have a 10% chance of spawning with power armor starting at level 11, which does not scale based on level.
+Scavengers have a 5% chance of spawning with power armor starting at level 11, which does not scale based on level.
 
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
