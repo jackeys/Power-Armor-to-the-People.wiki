@@ -14,9 +14,10 @@ The follow list includes mods that have been specifically checked against Power 
 * **Incompatibility:** The power armor worn by the Gunners and Minutemen, as well as Raider Overboss power armor found on standard enemies / as legendary drops, will not have the changes from LBPAC. Additionally, X-01 Tesla Power Armor conflicts with LBPAC, and should be avoided if using LBPAC. If you really want to use it, place it lower than LBPAC which will remove the LBPAC changes to X-01.
 
 ## Raider Power Armor Improved (Version V004)
-**Compatibility Overview:** Compatible
+**Compatibility Overview:** Compatible, with the exception of a couple of optional patches
 
-* **Load Order:** Make sure it is lower down than the Power Armor to the People - Nuka-World patch, the LegendaryPAPieces - AWKCR Patch if you use that, and the AWKCR Engine Glitch Fix
+* **Load Order:** Make sure it is lower down than the LegendaryPAPieces - AWKCR Patch if you use that, and the AWKCR Engine Glitch Fix
+* **Incompatibility:** The Raider Chop-Shop and Overboss No Chains patches for Power Armor to the People are not compatible with Raider Power Armor Improved
 
 ## Super Mutant Redux (Version 2.5)
 **Compatibility Overview:** Mostly compatible - legendary effects for armor can only apply to one or the other, but everything else is compatible
