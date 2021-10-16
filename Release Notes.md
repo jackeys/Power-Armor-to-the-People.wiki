@@ -12,7 +12,7 @@
 ## New Power Armor Wearers
 
 * Minutemen found patrolling the Commonwealth and those summoned by the flare gun can now wear power armor, depending on level
-* New patches has been added for We Are the Minutemen and Minutemen Paint Job have been added
+* New patches has been added for We Are the Minutemen and Minutemen Paint Job
 * Scavengers are now able to wear rusty sets of power armor
 * A new patch has been added for i73fi's Scavengers mod to provide power armor for the many more scavengers added by that mod
 * Gunner Commanders are now able to wear power armor, using the same advanced sets as legendary Gunners
