@@ -24,4 +24,13 @@ If you use the Stat Change version of Some Assembly Required as well as Raider O
 
 # Installing Mid-Playthrough
 
-Power Armor to the People is intended to work with a new game, with each set of power armor introduced at a certain level to provide a progression throughout the game, but this is not a requirement. Installing mid-playthrough should be safe, as this is how I have done much of my testing. The only consequence is that you may have gotten a power armor set added by one of the mods before Power Armor to the People would normally make it available. Other than that, it is recommended that you back up your saved game before adding new mods.
+Power Armor to the People is intended to work with a new game, with each set of power armor introduced at a certain level to provide a progression throughout the game, but this is not a requirement. Installing mid-playthrough should be safe, as this is how I have done much of my testing. There are a few things to keep in mind, though:
+
+* Some NPCs that have already been loaded by the game may not be wearing any clothes after an upgrade, some of which you may not see for some time
+  * You can go into an interior cell and either wait for a long time (more than a week), or you can also try these console commands to do it faster:
+    * `passtime 720` - Makes 30 days of game time elapse
+    * `pcb` - Purges cell buffers, getting rid of any loaded cells that were kept around
+* Elder Maxson's power armor will likely be whatever it was when you started your game, unaffected by any changes
+* You may have already gotten a power armor set that wouldn't normally be available until a later level
+
+It is recommended that you back up your saved game before adding new mods.
