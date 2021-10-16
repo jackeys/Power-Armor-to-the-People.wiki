@@ -53,3 +53,5 @@ Patches are available for the following to make them compatible, but they do not
 * [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)
 * [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
 * [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
+
+Many other mods are compatible by default. For more information, see the [Compatibility Reference](Compatibility%20Reference).
