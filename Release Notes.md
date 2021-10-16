@@ -1,3 +1,88 @@
+# 2.1.0
+
+## Highlights
+
+* Minutemen, Scavengers, and many more types of raiders, Gunners, and synths are able to wear power armor
+* Power armor spawn rates can now be configured using MCM
+* Enemies can optionally have indestructible power armor
+* Power armored enemies can optionally be given some unique weapons from Creation Club and more
+* Overboss power armor can optionally be given to raiders as a rare piece / set, and it can optionally be added as a legendary drop
+* Raider power armor sets got an overhaul to add more variety and give each set a more cohesive and intimidating appearance while maintaining the spirit of them being scrapped together
+
+## New Power Armor Wearers
+
+* Minutemen found patrolling the Commonwealth and those summoned by the flare gun can now wear power armor, depending on level
+* New patches has been added for We Are the Minutemen and Minutemen Paint Job have been added
+* Scavengers are now able to wear rusty sets of power armor
+* A new patch has been added for i73fi's Scavengers mod to provide power armor for the many more scavengers added by that mod
+* Gunner Commanders are now able to wear power armor, using the same advanced sets as legendary Gunners
+* Gunners, Synths, Minutemen, and generic raiders from Nuka-World can now be power armored enemies
+* Pack, Disciples, and Operators that would normally wear power armor in Nuka-World can now wear the full array of raider power armor sets added by Power Armor to the People
+
+## Configurable Spawn Rates
+
+* Using MCM, the percentage of enemies of each type that should instead be power armored enemies can be configured
+  * For most types of enemies, there is an individual configuration for normal, boss, and legendary enemies
+* There is a configurable toggle (default is on for all enemy types) to scale the spawn rate by level, starting at half the configured rate and linearly increasing until around level 40
+  * This can apply to all enemies eligible through this mod, only normal enemies, or normal and boss enemies
+* Many more NPCs of each enemy type are now capable of wearing power armor
+* Default spawn rates have been adjusted significantly because of this additional granularity, which should provide a more even and satisfying distribution of power armored enemies
+  * Spawn rates are now documented on the [Power Armored Enemies](Power%20Armored%20Enemies) page
+
+## New Features
+
+* Enemies can optionally have indestructible power armor (default is off)
+  * This can apply to all enemies added by this mod, only unique enemies added by this mod, or unique and legendary enemies
+* Configuration has been added to MCM to add a variety of weapons from Creation Club, the base game, and the Ultracite power armor mod that aren't normally available in leveled lists only to power armored enemies (default is off)
+  * These include the Tesla Cannon, Heavy Incinerator, Solar Cannon, Thunderbolt, Cosmic Cannon, Broadsider, Cryolator, Ultracite Laser, and Ultracite Gatling Laser
+
+## Overboss Power Armor
+
+* Overboss Power Armor can be configured in MCM to show up rarely on power armored raiders (off by default)
+* Overboss Power Armor can be configured in MCM to be available as a legendary drop (off by default)
+* Added patches for the standard and MPAM versions of Overboss Power Armor - Constructable No Chain Mesh
+  * When this patch is installed alongside Raider Overhaul / Raider Chop-Shop, painted Overboss torsos can be added as rare options for the appropriate mixed raider sets
+
+## Raider Power Armor
+
+Raider power armor has been changed significantly for thematic purposes, adding significantly more variety, making the sets look more coherent, and ensuring that each one looks like it was made by a raider that is trying to intimidate and improvise additional defenses while ultimately working only with scavenged power armor and scrap.
+
+* Raider power armor sets now always use a raider-style torso
+* The Forged now have a separate list of power armor sets to distinguish them
+  * If using Excavator power armor, they can use a Firefighter raider full set
+  * If using Raider Overhaul / Raider Chop-Shop, they will always use full Flames raider sets or Flames torsos in their mixed raider sets
+* A raw metal mixed raider set has been added at higher levels
+* A raw metal / grey Excavator raider set with mixed pieces has been added
+* A black / raw metal mixed raider set has been added at higher levels if using X02 Raider Power Armor
+* A black Excavator raider set with mixed pieces has been added
+* The rusty mixed raider set can use the Detritus (road sign) torso from Raider Overhaul / Raider Chop-Shop
+* The raw metal mixed raider set can use the Radstorm and Wasted torsos from Raider Overhaul / Raider Chop-Shop
+* The black mixed raider set can rarely use the Flames torso from Raider Overhaul / Raider Chop-shop
+* The Shark and Pink torsos from Raider Overhaul / Raider Chop-shop no longer appear in mixed raider sets, and will only be seen in full painted sets of raider power armor
+* The rusty mixed raider set no longer includes yellow Excavator pieces as an option - this is now only in the rusted Excavator raider set
+* The rusty mixed raider set no longer includes worn down T-65 as an option - this is now in the raw metal set
+* The rusty Excavator raider set with mixed pieces no longer includes worn down T-65 as an option - this is now in the raw metal / grey Excavator set
+* Horse power armor is now a rare piece that is only available in a rare rusty mixed raider set
+
+## Bug Fixes
+
+* Fixed an issue where Ultracite power armored Star Paladins did not appear in-game
+  * Ultracite is now just a power armor set that can be used by Paladins
+* Fixed an issue where the Brotherhood of Steel couldn't wear X-01 if X-01 Tesla Upgrade Kit was being used with CPAO but without AWKCR
+  * Two new patches were added for X-01 Tesla Upgrade Kit and CPAO, available in the installer
+  * If using Brotherhood Power Armor Overhaul, this also caused Elder Maxson's X-01 to be a rusty set
+* Improved detection of Creation Club content in the installer when updating Power Armor to the People
+* Fixed many (but not all) cases where an enemy would be named like a power armored enemy from this mod but wouldn't actually be wearing power armor
+
+## Other Changes
+
+* Elder Maxson will now wear a special BoS painted Classic Advanced Power Armor set if that mod is installed and a new game is started
+* Excavator power armor that is abandoned or used in rusty raider or scavenger sets now uses the dpillari texture by default, looking more worn down
+* Removed the individual settings to give T-60 power armor to different groups and replaced it with a single setting to make T-60 exclusive to the Brotherhood of Steel
+  * Note that this does not apply to the Atom Cats - you still need another mod like the Some Assembly Required CPAO patch to replace their T-60, since the base game does not include their paint job for any other set
+* Support for Some Assembly Required's Institute Power Armor patch has been added back in, removing the power armor set in Advanced Systems
+  * This requires version 1.0.1 or higher of Some Assembly Required's Institute Power Armor patch
+
 # 2.0.1
 * Some Assembly Required's Institute Power Armor patch is no longer supported, as it causes crashes in conjunction with this mod, so the patch within Power Armor to the People now only modifies durability and armor rating to match the replacer mod
 * The installer will now show whether the ESL or ESP version of T-65 and Classic Advanced Power Armor has been auto-detected, and the choice can be manually changed
