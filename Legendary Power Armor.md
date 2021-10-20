@@ -12,7 +12,7 @@ Level | Power Armor Set
 ----- | ---------------
 1     | Raider Power Armor, Excavator Power Armor
 7     | T-45
-14    | T-51, T-51c
+14    | T-51, T-51c, Hellcat
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution
 28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*
 35    | T-65
