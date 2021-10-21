@@ -8,11 +8,13 @@ Thicket Excavations                            | Excavator Power Armor | Partial
 Quincy Quarries                                | Excavator Power Armor | Partial             | None
 National Guard Training Yard - Armory          | T-51C                 | Partial or Full Set | Master Locksmith or Expert Hacking
 Bunker West of Glowing Sea Vertibird Wreckage* | Leveled Enclave Set   | Full Set            | Master Hacking
+Containment Storage Corridor in Sentinel Site* | Leveled Enclave Set   | Full Set            | Master Locksmith
 Vault 75                                       | Vault-Tec Power Armor | Arm Only            | None
 Vault 95                                       | Vault-Tec Power Armor | Leg Only            | None
 
 * There is a configuration setting to permanently restore the power armor placement from the original mods, in which case the above table does not apply. For power armor sets that were replaced with a unique enemy, this may mean the unique enemy will show up regardless of player level.
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
+* The containment storage corridor in Sentinel Site is added by the Enclave X-02 Black Devil mod, and is only available if that mod is installed
 
 # Leveled Enclave Set
 
@@ -22,6 +24,7 @@ Power Armor Set              | Level
 ---------------------------- | -----
 Enclave X-02                 | 21
 Hellfire X-03                | 28
+X-02 (Black Devil)           | 35
 Classic Advanced Power Armor | 42
 
 * If Enclave X-02 is unavailable, X-01 is used as a fallback
