@@ -32,15 +32,15 @@ Legendary Raiders | 25%-50%    | 21-39
 # Gunners
 Gunners have access to an array of military power armor sets (including some from Enclave defectors). They maintain and can partially upgrade their power armor for increased defense, and legendary Gunners and Gunner bosses will often have exclusive power armor sets or paint jobs.
 
-Level | Power Armor Set                                  | Enemy Type
------ | ------------------------------------------------ | ----------
-18    | T-45, T-51, T-51c, Hellcat                       | All Gunners
-25    | T-60*, Enclave X-02                              | All Gunners
-29    | Vault-Tec Power Armor                            | Gunners in/around Vaults 75 and 95
-32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03   | Legendary Gunners and Gunner Commanders
-39    | T-65                                             | Legendary Gunners and Gunner Commanders
-46    | Classic Advanced Power Armor, X-02 (Black Devil) | Legendary Gunners and Gunner Commanders
-50    | X-01 Tesla, Enclave X-02 Tesla                   | Legendary Gunners and Gunner Commanders
+Level | Power Armor Set                                          | Enemy Type
+----- | -------------------------------------------------------- | ----------
+18    | T-45, T-51, T-51c, Hellcat                               | All Gunners
+25    | T-60*, Enclave X-02                                      | All Gunners
+29    | Vault-Tec Power Armor                                    | Gunners in/around Vaults 75 and 95
+32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03           | Legendary Gunners and Gunner Commanders
+39    | T-65                                                     | Legendary Gunners and Gunner Commanders
+46    | Classic Advanced Power Armor, X-02 (Black Devil)         | Legendary Gunners and Gunner Commanders
+50    | X-01 Tesla, Enclave X-02 Tesla, X-02 Tesla (Black Devil) | Legendary Gunners and Gunner Commanders
 
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 * If the setting to give X-02 Creation Club to raiders is used, it will not be available to Gunners - the X02 Raider Power Armor mod replaces the standard set with a Raider version
@@ -56,17 +56,17 @@ Legendary Gunners | 30%-60%    | 18-39
 # Brotherhood of Steel
 The Brotherhood of Steel have made it their mission to reclaim and repair pre-war technology. They have also reclaimed technology created by the Enclave from the Capitol Wasteland. All power armor sets reclaimed by the Brotherhood of Steel are painted to allow for immediate recognition.
 
-Level | Power Armor Set                      | Rank
------ | ------------------------------------ | ------------
---    | _T-45_                               | Knight
---    | _T-51_                               | Knight Captain
---    | T-60                                 | Paladin and higher
---    | _X-01_, Classic Advanced Power Armor | Elder*
---    | Enclave X-02*                        | Knight and higher*
-29    | Midwest Power Armor Evolution        | Knight and higher*
-32    | X-01*, Hellfire (CC), Hellfire X-03* | Paladin and higher*
-39    | T-65                                 | Paladin and higher*
-46    | Ultracite Power Armor                | Paladin and higher*
+Level | Power Armor Set                           | Rank
+----- | ----------------------------------------- | ------------
+--    | _T-45_                                    | Knight
+--    | _T-51_                                    | Knight Captain
+--    | T-60                                      | Paladin and higher
+--    | _X-01_, Classic Advanced Power Armor      | Elder*
+--    | Enclave X-02*                             | Knight and higher*
+29    | Midwest Power Armor Evolution             | Knight and higher*
+32    | X-01*, Hellfire (CC), Hellfire X-03*      | Paladin and higher*
+39    | T-65                                      | Paladin and higher*
+46    | Ultracite Power Armor, X-02 (Black Devil) | Paladin and higher*
 
 * Sets shown in italics are actually provided by the Brotherhood Power Armor Overhaul mod, if you are using that - they are included here for completeness
 * Without Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies, the power armor sets do not apply to specific ranks
