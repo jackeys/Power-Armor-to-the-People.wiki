@@ -15,7 +15,7 @@ Level | Power Armor Set
 14    | T-51, T-51c, Hellcat
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution
 28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*
-35    | T-65
+35    | T-65, X-02 (Black Devil)
 42    | Classic Advanced Power Armor, Ultracite
 
 * Each power armor set is only available as a legendary drop for 14 levels, with a lower drop chance 7 levels above when it was introduced
