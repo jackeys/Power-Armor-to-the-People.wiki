@@ -6,6 +6,8 @@ The following power armor sets are currently supported:
 * [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)
 * [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)
 * [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)
+    * Both ESP and ESL versions are supported
+    * ESL version is recommended if you are installing for the first time 
 * [T-65](https://www.nexusmods.com/fallout4/mods/49922)
     * ESP 2K Textures, ESL 2K Textures, and ESL 4K Textures are all supported - ESP 4K Textures is **NOT** supported
     * ESL version is recommended if you are installing for the first time 
