@@ -134,6 +134,14 @@ Scavengers have a 5% chance of spawning with power armor starting at level 11, w
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
 
+# Settler Vigilantes
+
+A small number of settlers have decided to take it upon themselves to help protect the countryside of the Commonwealth. They can be found in random encounters along the roads in non-urban areas.
+
+Level | Power Armor Set
+----- | -----------------------------
+1     | Settler Vigilante Power Armor
+
 # Unique Enemies
 In addition to the standard enemies who can wear power armor, there are some unique enemies wearing special sets. These enemies can only be encountered once, and they usually only show up once the player has reached a certain level.
 
