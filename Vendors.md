@@ -22,3 +22,7 @@ Classic Advanced Power Armor  | The Prydwen - Proctor Teagan, Atom Cats Garage |
 * X-01 is only available at the Brotherhood of Steel if the setting to give the Brotherhood of Steel paladins X-01 is enabled
 * Enclave X-02 is only available at the Brotherhood of Steel if using the All Factions Paintjob patch that gives the Brotherhood painted sets for their Knights and Paladins
 * If using Some Assembly Required, the Atom Cats mostly carry T-45 instead of the items in the table above
+
+# Settler Vendor-O-Tronic 2000
+
+If you have Local Leader Rank 2 and the Settler Vigilante Power Armor mod installed, you can build a Settler Vendor-O-Tronic 2000 in your workshop under the Power -> Miscellaneous category. This vending machine is stocked by local settlers, selling Settler Vigilante power armor for 200 caps each. There is a chance for any of this power armor to be [legendary](Legendary%20Power%20Armor).
