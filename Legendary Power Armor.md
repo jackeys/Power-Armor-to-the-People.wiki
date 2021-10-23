@@ -53,3 +53,7 @@ See the [Vendors](Vendors) section for details about which vendors sell these po
 
 # Captain Cosmos Redemption Machine
 If you own the Captain Cosmos Creation Club content, the redemption machines have a chance to provide legendary CC-00 power armor and Cosmic Cannons. By default, there is a 10% chance of getting a legendary with each redemption. If you are using Mod Configuration Menu, you can adjust this chance.
+
+# Settler Vigilante Vendor-O-Tron 2000
+
+The Settler Vigilante mod adds a new settlement object under Power -> Miscellaneous that can dispense Settler Vigilante power armor. By default, there is a 2% chance of power armor purchased this way being legendary. If you are using Mod Configuration Menu, you can adjust this chance.
