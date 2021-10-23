@@ -20,6 +20,7 @@ The following power armor sets are currently supported:
 * [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)
 * [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)
 * [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)
+* [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)
 * X-02 Power Armor (Creation Club) - Thanks to ImmortalAbsol!
 * Hellfire Power Armor (Creation Club) - Thanks to ImmortalAbsol!
 * Horse Power Armor (Creation Club) - Thanks to ImmortalAbsol!
