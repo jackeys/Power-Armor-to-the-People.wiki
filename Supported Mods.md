@@ -3,7 +3,7 @@
 The following power armor sets are currently supported:
 
 * [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)
-* [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)
+* [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251) (ESP version only)
 * [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)
 * [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)
     * Both ESP and ESL versions are supported
