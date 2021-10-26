@@ -1,3 +1,12 @@
+# 2.2.0
+
+* Hellcat power armor is now supported, available for Gunners to wear, as a legendary drop, and rarely for sale at the Atom Cats Garage
+  * Version 1.1 of the Hellcat power armor mod is required
+* Enclave X-02 Black Devil power armor is now supported, available for Gunners and the Brotherhood of Steel to wear, as a legendary drop, and rarely for sale at the Atom Cats Garage and in the Prydwen
+* Settler Vigilante Power Armor is now supported, worn occasionally by Settler Vigilantes in random encounters in the countryside
+  * The vending machine is now able to dispense legendary Settler Vigilante power armor, and now has a perk requirement and increased cost per power armor piece
+* The ESL version of Ultracite power armor is now supported
+
 # 2.1.0
 
 ## Highlights
