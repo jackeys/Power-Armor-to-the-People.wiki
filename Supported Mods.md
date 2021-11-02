@@ -1,30 +1,31 @@
 # Power Armor Sets
 
-The following power armor sets are currently supported:
+## Mods
 
-* [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)
-* [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251) (ESP version only)
-* [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)
-* [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)
-    * Both ESP and ESL versions are supported
-    * ESL version is recommended if you are installing for the first time 
-* [T-65](https://www.nexusmods.com/fallout4/mods/49922)
-    * ESP 2K Textures, ESL 2K Textures, and ESL 4K Textures are all supported - ESP 4K Textures is **NOT** supported
-    * ESL version is recommended if you are installing for the first time 
-* [T-51c](https://www.nexusmods.com/fallout4/mods/17941)
-* [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)
-* [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)
-    * Both ESP and ESL versions are supported
-    * ESL version is recommended if you are installing for the first time 
-* [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)
-* [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)
-* [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128) (Version 1.1)
-* [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)
-* [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)
-* X-02 Power Armor (Creation Club) - Thanks to ImmortalAbsol!
-* Hellfire Power Armor (Creation Club) - Thanks to ImmortalAbsol!
-* Horse Power Armor (Creation Club) - Thanks to ImmortalAbsol!
-* Captain Cosmos Power Armor (Creation Club) - Thanks to ImmortalAbsol!
+Power Armor Set                                                                           | Known Compatible Versions                    | Known Incompatible Versions
+----------------------------------------------------------------------------------------- | -------------------------------------------- | ---------------------------
+[Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                             | 0.401 (ESP)                                  |
+[Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                            | 0.126, 0.2 (ESP)                             | ESL
+[Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                    | (Mod is unversioned)                         |
+[Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                    | 1.3.0 (ESP or ESL)                           |
+[T-65](https://www.nexusmods.com/fallout4/mods/49922)                                     | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures) | 1.0 (ESP 4K Textures)
+[T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                    | 1.1                                          |
+[Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                    | 3.3.0                                        |
+[Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)             | 1.6 (ESP or ESL)                             |
+[Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)            | 1.2                                          |
+[Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                    | 1.1                                          |
+[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1                                          | 1.0
+[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21                                         |
+[Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                          |
+
+## Creation Club
+
+* X-02 Power Armor
+* Hellfire Power Armor
+* Horse Power Armor
+* Captain Cosmos Power Armor
+
+Thanks to ImmortalAbsol for these ones!
 
 # Additional Patches
 
