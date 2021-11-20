@@ -28,3 +28,8 @@ The follow list includes mods that have been specifically checked against Power 
 **Compatibility Overview:** Partially compatible - Synth Leaders can either have a chance to be power armored or have a chance to wear the new armor, but not both. Courser changes work without issue.
 
 * **Incompatibility:** Both mods change the synth leader NPC record, so whichever is lower will get to change the possible options for what synth leaders can wear. A more involved patch would be required to address this, making all three possible options while including Power Armor to the People's configurable spawn rate and level scaling.
+
+## Deathclaw Armory
+**Compatibility Overview:** Compatible, but some power armor from enemies may not work for crafting Deathclaw power armor
+
+* The recipes to create Deathclaw power armor require the power armor from the base game, but some power armor sets, such as the painted power armor for Gunners and Minutemen and some of the Overboss sets, are actually a different set
