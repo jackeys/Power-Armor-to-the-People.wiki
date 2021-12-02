@@ -16,7 +16,78 @@ Vault 95                                       | Vault-Tec Power Armor | Leg Onl
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
 * The containment storage corridor in Sentinel Site is added by the Enclave X-02 Black Devil mod, and is only available if that mod is installed
 
-# Leveled Enclave Set
+# Abandonment Optional Changes
+
+With the optional Abandonment feature, the power armor placed in the original game gets changed, with most sets that are out in the open being removed. The following is a complete list of all of the abandoned sets that remain:
+
+Location                                                  | Power Armor Set                  | Condition                    | Requirements                           | Change
+--------------------------------------------------------- | -------------------------------- | ---------------------------- | -------------------------------------- | ------
+Federal Surveillance Center K-21B                         | Leveled Set                      | Partial                      | None                                   | Unchanged
+National Guard Training Yard - Armory                     | Leveled Set (T-51C if installed) | Partial or Full Set, no core | Master Locksmith or Expert Hacking     | Unchanged unless T-51C is installed
+The Dig (Goodneighbour Quest)                             | Leveled Set                      | Partial, no core             | Find it during the quest               | Unchanged
+Atom Cats Garage                                          | Atom Cats T-60                   | No Helmet                    | Steal it                               | Unchanged
+Roof of Concord Museum                                    | T-45                             | Partial, damaged, no core    | None                                   | Unchanged
+Glowing Sea Cave (follow the radio signal)                | Raider Random Set                | Partial or Full Set          | None                                   | Can be any power armor Raiders can wear
+Train car east of Tenpines Bluff                          | Leveled Set                      | Partial                      | Advanced Hacking                       | Unchanged
+Northwest of Wattz Consumer Electronics                   | Leveled Set                      | Partial                      | Advanced Hacking                       | Unchanged
+Train car south of Drumlin Diner                          | Leveled Set                      | Partial                      | Advanced Hacking                       | Unchanged
+Floating platform northeast of Old Church                 | Leveled Set                      | Full                         | Expert Hacking                         | Increased hacking requirement from Novice
+Floating platform west of Croup Manor                     | Leveled Set                      | Full, no core                | Expert Locksmith                       | Increased locksmith requirement from Advanced
+South Boston Military Checkpoint                          | Leveled Set                      | Full                         | Expert Hacking                         | Unchanged
+Southwest of Rotten Landfill, underwater*                 | Leveled Enclave Set              | Partial, no core             | None                                   | Changed from partial leveled set
+Roof of the 35 Court building                             | Leveled Enclave Set              | Full                         | None                                   | Changed from full leveled set
+Cargo container northwest of National Guard Training Yard | Leveled Set                      | Full                         | Expert Locksmith                       | Unchanged
+Fiddler's Green Estates                                   | Leveled Set                      | Partial                      | Master Locksmith or find key           | Unchanged
+Prydwen, behind Proctor Teagan                            | X-01                             | Helmet Only                  | Master Locksmith, steal it             | Unchanged
+Mass Pike Interchange                                     | Gunner Commander Set             | Full                         | None                                   | Changed from partial leveled set
+
+* The power armor set near the Rotten Landfill is missing if Midwest Power Armor Evolution is installed because that mod deletes it
+
+## Nuka-World
+
+When using the optional Abandonment feature, one power armor set out in the open is replaced by a military loot trunk. The following sets are available:
+
+Location                                       | Power Armor Set                  | Condition                    | Requirements                           | Change
+---------------------------------------------- | -------------------------------- | ---------------------------- | -------------------------------------- | ------
+Monitoring station east of the power plant     | Leveled Set                      | Full                         | Expert Hacking                         | Increased hacking requirement from Advanced
+Nuka-World Power Plant                         | Leveled Set                      | Full                         | Expert Hacking                         | Increased hacking requirement from Advanced
+Bradburton Overpass                            | Gunner Commander Set             | Full                         | None                                   | Changed to a Gunner set from a partial set
+Southwest of Safari Adventure                  | Leveled Set                      | Partial                      | Expert Locksmith                       | Unchanged
+Galaxy Zone                                    | Quantum X-01                     | Full                         | Complete Quest                         | Unchanged
+World of Refreshment                           | Nuka T-51                        | Full                         | None                                   | Unchanged
+
+## Automatron
+
+No changes are made to abandoned power armor in Automatron. For reference, this is the only power armor set available:
+
+Location                                       | Power Armor Set                  | Condition                    | Requirements                           | Change
+---------------------------------------------- | -------------------------------- | ---------------------------- | -------------------------------------- | ------
+Fort Hagen Satellite Array                     | Leveled Set                      | Full                         | Expert Locksmith                       | Unchanged
+
+## Far Harbor
+
+No changes are made to abandoned power armor in Far Harbor. For reference, these are the only power armor sets available:
+
+Location                                       | Power Armor Set                  | Condition                    | Requirements                           | Change
+---------------------------------------------- | -------------------------------- | ---------------------------- | -------------------------------------- | ------
+Vim! Pop Factory                               | Vim! T-51                        | Full                         | None                                   | Unchanged
+North of National Park visitor center          | Vim! Refresh T-51                | Full                         | None                                   | Unchanged
+
+# Power Armor Sets
+
+## Leveled Set
+
+Leveled sets are the default sets from the base game without mods, but may include some additions from other power armor mods if installed:
+
+Power Armor Set              | Level
+---------------------------- | -----
+T-45                         | 1
+T-51                         | 14
+T-60                         | 21
+X-01                         | 28
+T-65                         | 35 (partial), 40 (full)
+
+## Leveled Enclave Set
 
 A leveled Enclave set will include the highest level power armor set that is installed from this list:
 
@@ -28,3 +99,11 @@ X-02 (Black Devil)           | 35
 Classic Advanced Power Armor | 42
 
 * If Enclave X-02 is unavailable, X-01 is used as a fallback
+
+## Raider Random Set
+
+This can be any set of power armor worn by Raiders. See the Raider section of the [Power Armored Enemies page](Power%20Armored%20Enemies) for details.
+
+## Gunner Commander Set
+
+This can be any set of power armor worn by Gunner Commanders. See the Gunner section of the [Power Armored Enemies page](Power%20Armored%20Enemies) for details.
