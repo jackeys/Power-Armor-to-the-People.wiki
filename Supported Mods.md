@@ -56,6 +56,7 @@ Patches are available for the following to make them compatible, but they do not
 * [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)
 * [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
 * [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
+* [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)
 * [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)
     * If you use this, it is recommended that you don't use Power Armor to the People's Abandoned Power Armor Changes patch from the installer - they do similar things and will conflict
     * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets

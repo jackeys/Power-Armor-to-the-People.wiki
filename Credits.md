@@ -37,6 +37,7 @@ If you enjoy playing with these mods, please endorse them!
 * Thirdstorm for [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012)
 * MadTod for [Minutemen Paint Job](https://www.nexusmods.com/fallout4/mods/28029)
 * TheFirstEnD for [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
+* Scail for [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)
 
 # Tools
 
