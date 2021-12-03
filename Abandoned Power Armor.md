@@ -11,6 +11,8 @@ Bunker West of Glowing Sea Vertibird Wreckage* | Leveled Enclave Set   | Full Se
 Containment Storage Corridor in Sentinel Site* | Leveled Enclave Set   | Full Set            | Master Locksmith
 Vault 75                                       | Vault-Tec Power Armor | Arm Only            | None
 Vault 95                                       | Vault-Tec Power Armor | Leg Only            | None
+Mass Pike Interchange                          | Gunner Commander Set  | Full                | None
+Bradburton Overpass                            | Gunner Commander Set  | Full                | None
 
 * There is a configuration setting to permanently restore the power armor placement from the original mods, in which case the above table does not apply. For power armor sets that were replaced with a unique enemy, this may mean the unique enemy will show up regardless of player level.
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
@@ -39,19 +41,17 @@ Roof of the 35 Court building                             | Leveled Enclave Set 
 Cargo container northwest of National Guard Training Yard | Leveled Set                      | Full                         | Expert Locksmith                       | Unchanged
 Fiddler's Green Estates                                   | Leveled Set                      | Partial                      | Master Locksmith or find key           | Unchanged
 Prydwen, behind Proctor Teagan                            | X-01                             | Helmet Only                  | Master Locksmith, steal it             | Unchanged
-Mass Pike Interchange                                     | Gunner Commander Set             | Full                         | None                                   | Changed from partial leveled set
 
 * The power armor set near the Rotten Landfill is missing if Midwest Power Armor Evolution is installed because that mod deletes it
 
 ## Nuka-World
 
-When using the optional Abandonment feature, one power armor set out in the open is replaced by a military loot trunk. The following sets are available:
+When using the optional Abandonment feature, one power armor set out in the open has been removed. The following sets are available:
 
 Location                                       | Power Armor Set                  | Condition                    | Requirements                           | Change
 ---------------------------------------------- | -------------------------------- | ---------------------------- | -------------------------------------- | ------
 Monitoring station east of the power plant     | Leveled Set                      | Full                         | Expert Hacking                         | Increased hacking requirement from Advanced
 Nuka-World Power Plant                         | Leveled Set                      | Full                         | Expert Hacking                         | Increased hacking requirement from Advanced
-Bradburton Overpass                            | Gunner Commander Set             | Full                         | None                                   | Changed to a Gunner set from a partial set
 Southwest of Safari Adventure                  | Leveled Set                      | Partial                      | Expert Locksmith                       | Unchanged
 Galaxy Zone                                    | Quantum X-01                     | Full                         | Complete Quest                         | Unchanged
 World of Refreshment                           | Nuka T-51                        | Full                         | None                                   | Unchanged
