@@ -49,9 +49,6 @@ These mods naturally fit into what Power Armor to the People is trying to achiev
 * [Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234) - Among other things, it adds a rusty T-51 texture which raiders can use
     * Note: If you are using AWKCR's Consistent Power Armor Overhaul replacer plugin, be sure to download the [rusty T-51 fix](https://www.nexusmods.com/fallout4/mods/50798?tab=files)
 * [Children of Atom Power Armor](https://www.nexusmods.com/fallout4/mods/47586) - Unique variants and can be worn by the Children of Atom
-* [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050) - Makes power armor rare in the world, contributing to the feeling that people have been scavenging it for the last 210 years
-    * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets
-    * If you do use the version that changes stats, and you use the Institute Power Armor patch, make sure to use version 1.0.1 or higher - version 1.0.0 causes a crash in conjunction with this mod
 
 # Compatibility Patches
 
@@ -59,5 +56,9 @@ Patches are available for the following to make them compatible, but they do not
 * [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)
 * [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
 * [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
+* [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)
+    * If you use this, it is recommended that you don't use Power Armor to the People's Abandoned Power Armor Changes patch from the installer - they do similar things and will conflict
+    * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets
+    * If you use the Institute Power Armor patch for Some Assembly Required, which is only required for the version that changes stats, make sure to use version 1.0.1 or higher - version 1.0.0 causes a crash in conjunction with this mod
 
 Many other mods are compatible by default. For more information, see the [Compatibility Reference](Compatibility%20Reference).
