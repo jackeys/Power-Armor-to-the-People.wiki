@@ -18,9 +18,9 @@ Bradburton Overpass                            | Gunner Commander Set  | Full   
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
 * The containment storage corridor in Sentinel Site is added by the Enclave X-02 Black Devil mod, and is only available if that mod is installed
 
-# Abandonment Optional Changes
+# Optional Abandoned Power Armor Changes
 
-With the optional Abandonment feature, the power armor placed in the original game gets changed, with most sets that are out in the open being removed. The following is a complete list of all of the abandoned sets that remain:
+With the optional Abandoned Power Armor Changes patch, the power armor placed in the original game gets changed. Most sets that are out in the open are removed, but those behind locked doors remain and some are changed to Enclave leveled sets. The following is a complete list of all of the abandoned sets that remain:
 
 Location                                                  | Power Armor Set                  | Condition                    | Requirements                           | Change
 --------------------------------------------------------- | -------------------------------- | ---------------------------- | -------------------------------------- | ------
@@ -46,7 +46,7 @@ Prydwen, behind Proctor Teagan                            | X-01                
 
 ## Nuka-World
 
-When using the optional Abandonment feature, one power armor set out in the open has been removed. The following sets are available:
+When using the optional Abandoned Power Armor Changes patch, one power armor set out in the open is removed. The following sets are available:
 
 Location                                       | Power Armor Set                  | Condition                    | Requirements                           | Change
 ---------------------------------------------- | -------------------------------- | ---------------------------- | -------------------------------------- | ------
