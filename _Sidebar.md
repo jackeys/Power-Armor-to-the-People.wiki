@@ -3,6 +3,7 @@
 * [Legendary Power Armor](Legendary%20Power%20Armor)
 * [Vendor Integration](Vendors)
 * [Abandoned Power Armor](Abandoned%20Power%20Armor)
+* [Repair Requirements](Repair%20Requirements)
 * [Supported Mods](Supported%20Mods)
 
 # Technical Details
