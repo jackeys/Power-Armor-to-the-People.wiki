@@ -34,11 +34,11 @@ Patches are available for the following to add additional variety to power armor
 * [Raider Power Armor Chop Shop](https://www.nexusmods.com/fallout4/mods/13552) / [Raider Overhaul](https://www.nexusmods.com/fallout4/mods/9103) - Adds more variety to raider power armor (choose one)
 * [Institute Heavy Weapons](https://www.nexusmods.com/fallout4/mods/2441) - Adds an Institute Gatling Laser for power armored synths
 * [X-02 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/34949) and [X-03 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/33891) - Adds a Brotherhood of Steel paint job so the armor can be worn by the Brotherhood
-* [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978) - Gives the Brotherhood of Steel multiple types of power armor by rank, and enables newly added power armor sets from Power Armor to the People to be given to different ranks
+* [Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234) - Adds rusty T-51 for Raiders and Scavengers, BoS paint jobs for T-45, T-51, and X-01, and more
+  * Note: If you are using AWKCR's Consistent Power Armor Overhaul replacer plugin, be sure to download the [Consistent Power Armor Overhaul Replacer Fixes](https://www.nexusmods.com/fallout4/mods/50798?tab=files)
 * [Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686) - Adds the power armor paint jobs from the Gunner Outfit Pack to enemies in Power Armor to the People
 * Gunners vs Minutemen (Creation Club) - Gives the three Gunner and Minutemen paint jobs to Gunners and Minutemen based on the lining level of their power armor
 * [X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918) - If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners
-* [Scavengers](https://www.nexusmods.com/fallout4/mods/33098) - Adds many more scavengers to the world, which all have a chance to wear mismatched rusty power armor
 * [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012) - Provides an option for Overboss power armor to not use the chain-link wrap, making some of the Raider sets look better if Overboss power armor is turned on in the configuration
   * Both the standard and MPAM versions are supported, as well as the [No AWKCR patch](https://www.nexusmods.com/fallout4/mods/40752?tab=files)
 * [Minutemen Paint Job](https://www.nexusmods.com/fallout4/mods/28029) - Adds Minutemen paint jobs for T-51, T-60, and X-01 so that the Minutemen can use those power armor sets
@@ -46,9 +46,8 @@ Patches are available for the following to add additional variety to power armor
 # Recommended Mods
 
 These mods naturally fit into what Power Armor to the People is trying to achieve and are highly recommended to be included alongside it. These are the mods I play with, and patches are included in the installer to support those that need them:
-* [Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234) - Among other things, it adds a rusty T-51 texture which raiders can use
-    * Note: If you are using AWKCR's Consistent Power Armor Overhaul replacer plugin, be sure to download the [rusty T-51 fix](https://www.nexusmods.com/fallout4/mods/50798?tab=files)
 * [Children of Atom Power Armor](https://www.nexusmods.com/fallout4/mods/47586) - Unique variants and can be worn by the Children of Atom
+* [Scavengers](https://www.nexusmods.com/fallout4/mods/33098) - Adds many more scavengers to the world, which all have a chance to wear mismatched rusty power armor
 
 # Compatibility Patches
 
@@ -57,6 +56,7 @@ Patches are available for the following to make them compatible, but they do not
 * [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
 * [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
 * [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)
+* [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)
 * [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)
     * If you use this, it is recommended that you don't use Power Armor to the People's Abandoned Power Armor Changes patch from the installer - they do similar things and will conflict
     * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets

@@ -58,21 +58,20 @@ The Brotherhood of Steel have made it their mission to reclaim and repair pre-wa
 
 Level | Power Armor Set                           | Rank
 ----- | ----------------------------------------- | ------------
---    | _T-45_                                    | Knight
---    | _T-51_                                    | Knight Captain
---    | T-60                                      | Paladin and higher
---    | _X-01_, Classic Advanced Power Armor      | Elder*
+--    | T-45                                      | Knight*
+--    | T-51                                      | Knight Captain*
+--    | T-60                                      | Paladin and higher*
+--    | Classic Advanced Power Armor              | Elder
 --    | Enclave X-02*                             | Knight and higher*
 29    | Midwest Power Armor Evolution             | Knight and higher*
 32    | X-01*, Hellfire (CC), Hellfire X-03*      | Paladin and higher*
 39    | T-65                                      | Paladin and higher*
 46    | Ultracite Power Armor, X-02 (Black Devil) | Paladin and higher*
 
-* Sets shown in italics are actually provided by the Brotherhood Power Armor Overhaul mod, if you are using that - they are included here for completeness
-* Without Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies, the power armor sets do not apply to specific ranks
+* With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies
 * Elder Maxson will only use one of these power armor sets if a new game is started due to how his power armor works
 * By default, T-60 (or the ranked equivalent from Brotherhood Power Armor Overhaul) is much more likely than any of the newly added sets, but this can be adjusted if you are using Mod Configuration Menu
-* X-01 is not included by default, but is configurable - it is only recommended if you are using Brotherhood Power Armor Overhaul or AWKCR so the appropriate paint job is available
+* T-45, T-51, and X-01 are only available if using Consistent Power Armor Overhaul (recommended) or AWKCR, but they can manually be configured in MCM if desired
 * Enclave X-02 is only available if using the X-02 All Factions Paintjob patch
 * Hellfire X-03 is only available if using the X-03 All Factions Paintjob patch
 
