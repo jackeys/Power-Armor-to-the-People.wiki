@@ -6,6 +6,7 @@ Civilian applications of power armor are less sophisticated and do not require a
 
 * Excavator Power Armor
 * Construction Power Armor
+* Submersible Power Armor
 
 # Improvised Power Armor
 
@@ -21,14 +22,14 @@ Overboss Power Armor    | Armorer 3      | 25
 
 Standard power armor, such as those developed by the military before the war, require scientific knowledge in addition to skills as an armorer to repair because of their sophistication.
 
-Power Armor Set                                       | Perks Required        | First Level Repair is Possible
------------------------------------------------------ | --------------------- | ------------------------------
-T-45, T-49, Tribal Power Armour                       | Armorer 1, Science! 1 | 3
-T-51, T-51c, Hellcat, Settler Vigilante, Red Shift    | Armorer 2, Science! 1 | 13
-T-60, Institute, Combat Power Armor, CC-00            | Armorer 2, Science! 2 | 17
-Vault-Tec, Midwest                                    | Armorer 3, Science! 2 | 25
-T-65, Liberty Prime Power Armor                       | Armorer 3, Science! 3 | 28
-Ultracite Power Armor                                 | Armorer 4, Science! 4 | 41
+Power Armor Set                                               | Perks Required        | First Level Repair is Possible
+------------------------------------------------------------- | --------------------- | ------------------------------
+T-45, T-49, Tribal Power Armour, Children of Atom Power Armor | Armorer 1, Science! 1 | 3
+T-51, T-51c, Hellcat, Settler Vigilante, Red Shift            | Armorer 2, Science! 1 | 13
+T-60, Institute, Combat Power Armor, CC-00                    | Armorer 2, Science! 2 | 17
+Vault-Tec, Midwest, Spartan Battle Suit, TES-51               | Armorer 3, Science! 2 | 25
+T-65, Liberty Prime Power Armor                               | Armorer 3, Science! 3 | 28
+Ultracite Power Armor                                         | Armorer 4, Science! 4 | 41
 
 # Advanced Power Armor
 
