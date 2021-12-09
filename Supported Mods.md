@@ -1,22 +1,26 @@
+Power Armor to the People has a main goal of bringing together many power armor mods and making them feel like they fit into the world. To this end, there are compatibility patches provided for many mods. Below is a full list of these supported mods, along with the versions that have been tested. 
+
+A **known compatible version** is one that has been tested and is known to be completely working with Power Armor to the People. A **known incompatible version** is one that is known to cause problems, which may include crashing the game. If a version of a mod is not listed as either known to be compatible or incompatible, it does not mean it won't work, but it means that it hasn't been explicitly tested. In general, lower versions than what is known to be compatible are risky, and if you can safely update to a newer version of a supported mod without needing a new game or a clean save, it is probably compatible. Using other versions is at your own risk, however, so always make sure to back-up you saved game first.
+
 # Power Armor Sets
 
 ## Mods
 
-Power Armor Set                                                                           | Known Compatible Versions                    | Known Incompatible Versions
------------------------------------------------------------------------------------------ | -------------------------------------------- | ---------------------------
-[Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                             | 0.401 (ESP)                                  |
-[Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                            | 0.126, 0.2 (ESP)                             | ESL
-[Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                    | (Mod is unversioned)                         |
-[Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                    | 1.3.0 (ESP or ESL)                           |
-[T-65](https://www.nexusmods.com/fallout4/mods/49922)                                     | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures) | 1.0 (ESP 4K Textures)
-[T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                    | 1.1                                          |
-[Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                    | 3.3.0                                        |
-[Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)             | 1.6 (ESP or ESL)                             |
-[Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)            | 1.2                                          |
-[Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                    | 1.1                                          |
-[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1                                          | 1.0
-[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21                                         |
-[Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                          |
+Power Armor Set                                                                           | Known Compatible Versions                           | Known Incompatible Versions
+----------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------
+[Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                             | 0.401 (ESP)                                         |
+[Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                            | 0.126, 0.2 (ESP)                                    | ESL
+[Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                    | Original mod, Some Assembly Required Replacer 1.0.1 | Some Assembly Required Replacer 1.0, Institute Power Armor Redistributed Replacer
+[Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                    | 1.3.0 (ESP or ESL)                                  |
+[T-65](https://www.nexusmods.com/fallout4/mods/49922)                                     | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
+[T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                    | 1.1                                                 |
+[Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                    | 3.3.0                                               |
+[Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)             | 1.6 (ESP or ESL)                                    |
+[Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)            | 1.2                                                 |
+[Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                    | 1.1                                                 |
+[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1                                                 | 1.0
+[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21                                                |
+[Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                                 |
 
 ## Creation Club
 
@@ -27,21 +31,26 @@ Power Armor Set                                                                 
 
 Thanks to ImmortalAbsol for these ones!
 
-# Additional Patches
+# Content Patches
 
-Patches are available for the following to add additional variety to power armored enemies:
-* [X-01 Tesla Upgrade Kit](https://www.nexusmods.com/fallout4/mods/27125) - Adds enemies wearing X-01 Tesla armor
-* [Raider Power Armor Chop Shop](https://www.nexusmods.com/fallout4/mods/13552) / [Raider Overhaul](https://www.nexusmods.com/fallout4/mods/9103) - Adds more variety to raider power armor (choose one)
-* [Institute Heavy Weapons](https://www.nexusmods.com/fallout4/mods/2441) - Adds an Institute Gatling Laser for power armored synths
-* [X-02 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/34949) and [X-03 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/33891) - Adds a Brotherhood of Steel paint job so the armor can be worn by the Brotherhood
-* [Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234) - Adds rusty T-51 for Raiders and Scavengers, BoS paint jobs for T-45, T-51, and X-01, and more
-  * Note: If you are using AWKCR's Consistent Power Armor Overhaul replacer plugin, be sure to download the [Consistent Power Armor Overhaul Replacer Fixes](https://www.nexusmods.com/fallout4/mods/50798?tab=files)
-* [Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686) - Adds the power armor paint jobs from the Gunner Outfit Pack to enemies in Power Armor to the People
-* Gunners vs Minutemen (Creation Club) - Gives the three Gunner and Minutemen paint jobs to Gunners and Minutemen based on the lining level of their power armor
-* [X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918) - If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners
-* [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012) - Provides an option for Overboss power armor to not use the chain-link wrap, making some of the Raider sets look better if Overboss power armor is turned on in the configuration
-  * Both the standard and MPAM versions are supported, as well as the [No AWKCR patch](https://www.nexusmods.com/fallout4/mods/40752?tab=files)
-* [Minutemen Paint Job](https://www.nexusmods.com/fallout4/mods/28029) - Adds Minutemen paint jobs for T-51, T-60, and X-01 so that the Minutemen can use those power armor sets
+These patches add content to your game by integrating with some aspect of another mod. These mods are all recommended if you want the changes that are listed below.
+
+Mod                                                                                       | What Changes                                    | Known Compatible Versions                    | Known Incompatible Versions
+----------------------------------------------------------------------------------------- | ----------------------------------------------- | -------------------------------------------- | ---------------------------
+[X-01 Tesla Upgrade Kit](https://www.nexusmods.com/fallout4/mods/27125)                   | Adds enemies wearing X-01 Tesla armor           | 1.0                                          |
+[Raider Power Armor Chop Shop](https://www.nexusmods.com/fallout4/mods/13552)*            | Adds more variety to raider power armor         | 1.3                                          |
+[Raider Overhaul](https://www.nexusmods.com/fallout4/mods/9103)*                          | Adds more variety to raider power armor         | 12.4, [No AWKCR version 1.0](https://www.nexusmods.com/fallout4/mods/49250) |
+[Institute Heavy Weapons](https://www.nexusmods.com/fallout4/mods/2441)                   | Adds an Institute Gatling Laser for power armored synths | 2.1                                 | 
+[X-02 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/34949) | Adds paint jobs for Gunners and the Brotherhood of Steel, allows the Brotherhood of Steel to use X-02 | 1.3.0 | 
+[X-03 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/33891) | Adds paint jobs for Gunners and the Brotherhood of Steel, allows the Brotherhood of Steel to use X-03 | 1.3.0 | 
+[Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234)          | Adds rusty T-51 for Raiders and Scavengers, Brotherhood of Steel paint jobs for T-45, T-51, and X-01 so that they can use the power armor, and more | 1.1, AWKCR 8.6.0 Replacer if used with [Consistent Power Armor Overhaul Replacer Fixes](https://www.nexusmods.com/fallout4/mods/50798?tab=files) |
+[Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686)                       | Adds the power armor paint jobs from the Gunner Outfit Pack | 3.0                              |
+Gunners vs Minutemen (Creation Club)                                                      | Gives the three Gunner and Minutemen paint jobs to Gunners and Minutemen based on the lining level of their power armor, which also allows Minutemen to wear T-51, T-60, and X-01 | N/A | 
+[X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918)                   | If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners | 1.0 |
+[Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012) | Provides an option for Overboss power armor to not use the chain-link wrap, making some of the Raider sets look better if Overboss power armor is turned on in MCM | 1.8 (Standard or MPAM version), [No AWKCR version 1.0](https://www.nexusmods.com/fallout4/mods/40752) |
+[Minutemen Paint Job](https://www.nexusmods.com/fallout4/mods/28029)                      | Adds Minutemen paint jobs for T-51, T-60, and X-01 so that the Minutemen can use those power armor sets | 1.1 |
+
+* Raider Power Armor Chop Shop is a standalone mod that only includes the power armor changes from Raider Overhaul, which has much broader changes to raiders. Choose only one of these mods to install.
 
 # Recommended Mods
 
@@ -51,15 +60,22 @@ These mods naturally fit into what Power Armor to the People is trying to achiev
 
 # Compatibility Patches
 
-Patches are available for the following to make them compatible, but they do not necessarily add any additional features:
-* [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)
-* [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070)
-* [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
-* [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)
-* [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)
-* [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)
-    * If you use this, it is recommended that you don't use Power Armor to the People's Abandoned Power Armor Changes patch from the installer - they do similar things and will conflict
-    * The No Stat Change version is recommended, as most of the power armor sets that Power Armor to the People supports do not have a Some Assembly Required patch to maintain balance between the sets
-    * If you use the Institute Power Armor patch for Some Assembly Required, which is only required for the version that changes stats, make sure to use version 1.0.1 or higher - version 1.0.0 causes a crash in conjunction with this mod
+Patches are available for the following to make them compatible, but they do not add any additional features when used in conjunction with Power Armor to the People.
 
-Many other mods are compatible by default. For more information, see the [Compatibility Reference](Compatibility%20Reference).
+Mod                                                                                       | What Changes                                    | Known Compatible Versions                    | Known Incompatible Versions
+----------------------------------------------------------------------------------------- | ----------------------------------------------- | -------------------------------------------- | ---------------------------
+[AWKCR](https://www.nexusmods.com/fallout4/mods/6091)                                     | Makes sure that all of the keyword and naming changes are consistent with these changes | 8.6.0 |
+[Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070) | Allows the enemy types from both mods to spawn | 2.0                                  | 
+[We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)                      | Allows the NPCs from both mods to spawn         | 7.6                                          |
+[Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)  | Allows the enemy types from both mods to spawn  | 1.0.1                                        |
+[Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)| Distributes the newly added power armor to the Brotherhood of Steel based on rank | 1.0, AWKCR 8.6.0 Replacer |
+[Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)*                  | Keeps the armor protection and health of power armor consistent with these changes | 1.4, [Merged DLC versions](https://www.nexusmods.com/fallout4/mods/44235?tab=description) (Standard and No Stat Changes, with and without AWKCR) 1.0.0, 1.1.1, Atom Cats CPAO patch 1.0.0, Institute Power Armor Replacer 1.0.1 | Institute Power Armor Replacer 1.0.0
+
+## Some Assembly Required
+
+* Power Armor to the People has an [Abandoned Power Armor Changes](Abandoned%20Power%20Armor) feature that performs a similar function if you are just looking for power armor to be more scarce in the world. If you want to use Some Assembly Required instead, it is recommended that you don't select Abandoned Power Armor Changes patch from the Power Armor to the People installer.
+* Not all of the power armor sets currently patched in the Merged DLC version of Some Assembly Required have corresponding patches in Power Armor to the People and vice versa. The No Stat Change version is recommended to maintain balance between the sets.
+
+# No Patch Required
+
+Many other mods are compatible without any need for a patch. For more information, see the [Compatibility Reference](Compatibility%20Reference).
