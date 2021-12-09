@@ -1,6 +1,6 @@
 With the optional repair patcher, repair requirements for power armor can be modified based on the type and tier of the power armor. This provides a clearer distinction between the types of power armor, encourages some types of power armor over others depending on your character build, and better reflects that power armor is advanced technology.
 
-# Non-Military Power Armor
+# Civilian Power Armor
 
 Civilian applications of power armor are less sophisticated and do not require any specific skills to repair. These include:
 
