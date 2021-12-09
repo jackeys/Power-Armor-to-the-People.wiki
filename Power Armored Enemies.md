@@ -80,7 +80,7 @@ With power armor in the hands of the raider factions on the surface, the Institu
 
 Level | Power Armor Set       | Enemy Type
 ----- | --------------------- | ----------
-25    | Institute Power Armor | Synths
+13    | Institute Power Armor | Synths
 
 A few synth guards within The Institute also wear Institute Power Armor.
 
@@ -88,9 +88,9 @@ A few synth guards within The Institute also wear Institute Power Armor.
 
 Enemy             | Spawn Rate | Level Scaling Range
 ----------------- | ---------- | -------------------
-Synths            | 7.5%-10%   | 25-39
-Synth Leaders     | 40%-50%    | 25-39
-Legendary Synths  | 40%-50%    | 28-40
+Synths            | 5%-10%     | 13-39
+Synth Leaders     | 25%-50%    | 13-39
+Legendary Synths  | 25%-50%    | 18-40
 
 # Minutemen
 As the Minutemen grow in size and power, they are able to reclaim a few power armor sets. They always paint them with their own colours, and many Minutemen who wear power armor won't wear a helmet to be less intimidating when interacting with their fellow countrymen.
