@@ -22,14 +22,14 @@ Overboss Power Armor    | Armorer 3      | 25
 
 Standard power armor, such as those developed by the military before the war, require scientific knowledge in addition to skills as an armorer to repair because of their sophistication.
 
-Power Armor Set                                               | Perks Required        | First Level Repair is Possible
-------------------------------------------------------------- | --------------------- | ------------------------------
-T-45, T-49, Tribal Power Armour, Children of Atom Power Armor | Armorer 1, Science! 1 | 3
-T-51, T-51c, Hellcat, Settler Vigilante, Red Shift            | Armorer 2, Science! 1 | 13
-T-60, Institute, Combat Power Armor, CC-00                    | Armorer 2, Science! 2 | 17
-Vault-Tec, Midwest, Spartan Battle Suit, TES-51               | Armorer 3, Science! 2 | 25
-T-65, Liberty Prime Power Armor                               | Armorer 3, Science! 3 | 28
-Ultracite Power Armor                                         | Armorer 4, Science! 4 | 41
+Power Armor Set                                                                 | Perks Required        | First Level Repair is Possible
+------------------------------------------------------------------------------- | --------------------- | ------------------------------
+T-45, T-49, Tribal Power Armor, Children of Atom Power Armor, Medic Power Armor | Armorer 1, Science! 1 | 3
+T-51, T-51c, Hellcat, Settler Vigilante, Red Shift                              | Armorer 2, Science! 1 | 13
+T-60, Institute, Combat Power Armor, CC-00                                      | Armorer 2, Science! 2 | 17
+Vault-Tec, Midwest, Spartan Battle Suit, TES-51                                 | Armorer 3, Science! 2 | 25
+T-65, Liberty Prime Power Armor                                                 | Armorer 3, Science! 3 | 28
+Ultracite Power Armor                                                           | Armorer 4, Science! 4 | 41
 
 # Advanced Power Armor
 
@@ -56,7 +56,7 @@ Power Armor to the People includes [vendor integration](Vendors), so it is possi
 
 ## Looting
 
-Power Armor to the People gives [power armor to many enemies](Power%20Armored%20Enemies) that respawn, so replacement parts can be taken from them when encountered. Place your shots well so you don't destroy the power armor piece you're hoping to use as a replacement!
+Power Armor to the People gives [power armor to many enemies](Power%20Armored%20Enemies) that respawn, so replacement parts can be taken from them when encountered. Place your shots well so you don't destroy the power armor piece you're hoping to use as a replacement, or get creative to force your enemy out of their power armor and keep it intact!
 
 # Perk Level Reference
 
