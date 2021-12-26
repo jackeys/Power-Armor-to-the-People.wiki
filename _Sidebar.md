@@ -10,6 +10,7 @@
 * [Installation](Installation)
 * [Configuration](Configuration%20Reference)
 * [Compatibility with Other Mods](Compatibility%20Reference)
+* [Troubleshooting Guide](Troubleshooting%20Guide)
 * [Plugins Included with the Mod](Plugin%20Details)
 
 # Releases
