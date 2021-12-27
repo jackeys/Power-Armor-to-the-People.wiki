@@ -3,7 +3,19 @@ There is a rare chance for legendary power armor to spawn in one of these ways:
 * As an equipped item on a power armored enemy (requires [F4SE](https://www.nexusmods.com/fallout4/mods/42147))
 * For a few sets, for sale at a vendor or redemption machine
 
-All of the base game effects are supported (with the exception of fall damage reduction), as well as the Far Harbor effects (with the appropriate patch) and a few effects that are exclusive to power armor in the base game.
+# Legendary Effects
+
+All of the legendary effects that can apply to normal armor can also apply to power armor, with the exception of reducing fall damage. With the Far Harbor patch, those legendary effects are available, too.
+
+Additionally, the following legendary effects are exclusive to power armor:
+
+Name                  | Effect                                                  | Eligible Armor Pieces
+--------------------- | ------------------------------------------------------- | ---------------------
+Piezonucleic          | Radiation exposure increases Action Point refresh speed | All
+Juggernaut            | Quadruples durability                                   | All
+Low Weight            | Reduces carry weight by 90%                             | All
+Heavy Gunner's        | Reload heavy guns 20% faster                            | Arms only
+Efficient             | Fusion cores last 10% longer                            | All
 
 # Standard Legendary Drops
 
@@ -51,9 +63,9 @@ Level | Power Armor Set
 
 See the [Vendors](Vendors) section for details about which vendors sell these power armor pieces.
 
-# Captain Cosmos Redemption Machine
+## Captain Cosmos Redemption Machine
 If you own the Captain Cosmos Creation Club content, the redemption machines have a chance to provide legendary CC-00 power armor and Cosmic Cannons. By default, there is a 10% chance of getting a legendary with each redemption. If you are using Mod Configuration Menu, you can adjust this chance.
 
-# Settler Vigilante Vendor-O-Tron 2000
+## Settler Vigilante Vendor-O-Tron 2000
 
 The Settler Vigilante mod adds a new settlement object under Power -> Miscellaneous that can dispense Settler Vigilante power armor. By default, there is a 2% chance of power armor purchased this way being legendary. If you are using Mod Configuration Menu, you can adjust this chance.
