@@ -19,6 +19,9 @@ Efficient             | Fusion cores last 10% longer                            
 Amphibious            | Increases underwater movement speed by 30%              | Legs only
 Drop Trooper          | Impact landing does double damage                       | Legs only
 
+* Drop Trooper damage is multiplicative if both legs have the effect, so two legs will result in 4 times as much damage from impact landing
+* Drop Trooper damage increases by 50% if the player has the third rank of Pain Train
+
 # Standard Legendary Drops
 
 The following levels are when each of the power armor sets begin to drop from legendary enemies:
