@@ -16,6 +16,8 @@ Juggernaut            | Quadruples durability                                   
 Low Weight            | Reduces carry weight by 90%                             | All
 Heavy Gunner's        | Reload heavy guns 20% faster                            | Arms only
 Efficient             | Fusion cores last 10% longer                            | All
+Amphibious            | Increases underwater movement speed by 30%              | Legs only
+Drop Trooper          | Impact landing does double damage                       | Legs only
 
 # Standard Legendary Drops
 
