@@ -14,13 +14,14 @@ Name                  | Effect                                                  
 Piezonucleic          | Radiation exposure increases Action Point refresh speed       | All
 Juggernaut            | Quadruples durability                                         | All
 Efficient             | Fusion cores last 10% longer                                  | All
-Aerodynamic           | Reduces jetpack AP drain by 15% and weighs significantly less | All
+Aerodynamic*          | Reduces jetpack AP drain by 15% and weighs significantly less | All
 Heavy Gunner's        | Reload heavy guns 20% faster                                  | Arms only
 Amphibious            | Increases underwater movement speed by 30%                    | Legs only
 Drop Trooper          | Impact landing does double damage                             | Legs only
 
 * Drop Trooper damage is multiplicative if both legs have the effect, so two legs will result in 4 times as much damage from impact landing
 * Drop Trooper damage increases by 50% if the player has the third rank of Pain Train
+* The jetpack AP drain effect for Aerodynamic only works with F4SE installed
 
 # Standard Legendary Drops
 
