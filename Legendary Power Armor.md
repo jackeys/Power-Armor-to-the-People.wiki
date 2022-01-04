@@ -9,19 +9,20 @@ All of the legendary effects that can apply to normal armor can also apply to po
 
 Additionally, the following legendary effects are exclusive to power armor:
 
-Name                  | Effect                                                        | Eligible Armor Pieces
---------------------- | ------------------------------------------------------------- | ---------------------
-Piezonucleic          | Radiation exposure increases Action Point refresh speed       | All
-Juggernaut            | Quadruples durability                                         | All
-Efficient             | Fusion cores last 10% longer                                  | All
-Aerodynamic*          | Reduces jetpack AP drain by 15% and weighs significantly less | All
-Heavy Gunner's        | Reload heavy guns 20% faster                                  | Arms only
-Amphibious            | Increases underwater movement speed by 30%                    | Legs only
-Drop Trooper          | Impact landing does double damage                             | Legs only
+Name                  | Effect                                                                                  | Eligible Armor Pieces
+--------------------- | --------------------------------------------------------------------------------------- | ---------------------
+Juggernaut            | Quadruples durability                                                                   | All
+Efficient             | Fusion cores last 10% longer                                                            | All
+Aerodynamic*          | Reduces jet pack AP drain by 15% and weighs significantly less                          | All
+Hardening             | Grants increasing energy and damage resistance the closer it is to breaking (up to +45) | All
+Heavy Gunner's        | Reload heavy guns 20% faster                                                            | Arms only
+Amphibious            | Increases underwater movement speed by 30%                                              | Legs only
+Drop Trooper          | Impact landing does double damage                                                       | Legs only
 
 * Drop Trooper damage is multiplicative if both legs have the effect, so two legs will result in 4 times as much damage from impact landing
 * Drop Trooper damage increases by 50% if the player has the third rank of Pain Train
-* The jetpack AP drain effect for Aerodynamic only works with F4SE installed
+* The jet pack AP drain effect for Aerodynamic only works with F4SE installed
+* Hardening grants +15 DR/ER at 75% armor health, +30 DR/ER at 50% armor health, and +45 at 25% armor health
 
 # Standard Legendary Drops
 
