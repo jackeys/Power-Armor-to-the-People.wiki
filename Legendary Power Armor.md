@@ -14,6 +14,7 @@ Name                  | Effect                                                  
 Juggernaut            | Quadruples durability                                                                   | All
 Efficient             | Fusion cores last 10% longer                                                            | All
 Aerodynamic*          | Reduces jet pack AP drain by 15% and weighs significantly less                          | All
+Custom                | Can be upgraded with an additional miscellaneous mod                                    | All
 Hardening             | Grants increasing energy and damage resistance the closer it is to breaking (up to +45) | All
 Heavy Gunner's        | Reload heavy guns 20% faster                                                            | Arms only
 Amphibious            | Increases underwater movement speed by 30%                                              | Legs only
@@ -22,6 +23,9 @@ Drop Trooper          | Impact landing does double damage                       
 * Drop Trooper damage is multiplicative if both legs have the effect, so two legs will result in 4 times as much damage from impact landing
 * Drop Trooper damage increases by 50% if the player has the third rank of Pain Train
 * The jet pack AP drain effect for Aerodynamic only works with F4SE installed
+* Only miscellaneous mods that do not alter the appearance of power armor can be installed in the Custom mod slot
+  * For example, the jet pack can not be installed in the Custom mod slot
+* The Custom mod slot cannot hold miscellaneous mods that exist for only a single set of power armor, but its mods can be moved from one Custom power armor to another
 * Hardening grants +15 DR/ER at 75% armor health, +30 DR/ER at 50% armor health, and +45 at 25% armor health
 
 # Standard Legendary Drops
