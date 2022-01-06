@@ -11,7 +11,7 @@ Additionally, the following legendary effects are exclusive to power armor:
 
 Name                  | Effect                                                                                  | Eligible Armor Pieces
 --------------------- | --------------------------------------------------------------------------------------- | ---------------------
-Juggernaut            | Quadruples durability                                                                   | All
+Almost Unbreakable    | Quadruples durability                                                                   | All
 Efficient             | Fusion cores last 10% longer                                                            | All
 Aerodynamic*          | Reduces jet pack AP drain by 15% and weighs significantly less                          | All
 Custom                | Can be upgraded with an additional miscellaneous mod                                    | All
