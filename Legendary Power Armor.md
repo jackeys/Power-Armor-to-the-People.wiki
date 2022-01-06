@@ -5,12 +5,12 @@ There is a rare chance for legendary power armor to spawn in one of these ways:
 
 # Legendary Effects
 
-All of the legendary effects that can apply to normal armor can also apply to power armor, with the exception of reducing fall damage. With the Far Harbor patch, those legendary effects are available, too.
+All of the legendary effects that can apply to normal armor can also apply to power armor, with the exception of reducing fall damage. With the Far Harbor patch, those legendary effects are available, too Additionally, there are new legendary effects that are exclusive to power armor. All of these legendary effects can be toggled using Mod Configuration Menu.
 
-Additionally, the following legendary effects are exclusive to power armor:
+The following legendary effects are only available for power armor:
 
-Name                  | Effect                                                                                  | Eligible Armor Pieces
---------------------- | --------------------------------------------------------------------------------------- | ---------------------
+Name                  | Effect                                                                                  | Eligible Power Armor Pieces
+--------------------- | --------------------------------------------------------------------------------------- | ---------------------------
 Almost Unbreakable    | Quadruples durability                                                                   | All
 Efficient             | Fusion cores last 10% longer                                                            | All
 Aerodynamic*          | Reduces jet pack AP drain by 15% and weighs significantly less                          | All
