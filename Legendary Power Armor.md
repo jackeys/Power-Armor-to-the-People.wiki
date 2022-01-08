@@ -11,12 +11,13 @@ The following legendary effects are only available for power armor:
 
 Name                  | Effect                                                                                  | Eligible Power Armor Pieces
 --------------------- | --------------------------------------------------------------------------------------- | ---------------------------
-Almost Unbreakable    | Quadruples durability                                                                   | All
-Efficient             | Fusion cores last 10% longer                                                            | All
 Aerodynamic*          | Reduces jet pack AP drain by 15% and weighs significantly less                          | All
+Almost Unbreakable    | Quadruples durability                                                                   | All
 Custom                | Can be upgraded with an additional miscellaneous mod                                    | All
+Efficient             | Fusion cores last 10% longer                                                            | All
 Hardening             | Grants increasing energy and damage resistance the closer it is to breaking (up to +45) | All
 Heavy Gunner's        | Reload heavy guns 20% faster                                                            | Arms only
+Overpowering          | Power attacks and gun bashing do 25% more damage                                        | Arms only
 Amphibious            | Increases underwater movement speed by 30%                                              | Legs only
 Drop Trooper          | Impact landing does double damage                                                       | Legs only
 
