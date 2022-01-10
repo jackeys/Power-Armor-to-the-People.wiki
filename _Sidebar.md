@@ -2,6 +2,7 @@
 * [Power Armored Enemies](Power%20Armored%20Enemies)
 * [Legendary Power Armor](Legendary%20Power%20Armor)
 * [Vendor Integration](Vendors)
+* [Unique Power Armor](Unique%20Power%20Armor)
 * [Abandoned Power Armor](Abandoned%20Power%20Armor)
 * [Repair Requirements](Repair%20Requirements)
 * [Supported Mods](Supported%20Mods)
