@@ -7,6 +7,7 @@ The following unique power armor sets are available:
 Name                         | Type of Power Armor          | Armor Slot | Effect                                                                                     | Where to Obtain
 ---------------------------- | ---------------------------- | ---------- | ------------------------------------------------------------------------------------------ | ---------------
 _Visionary's T-60c Helmet_   | T-60                         | Helm       | Bonus to Action Point refresh speed                                                        | Reward for completing A Loose End quest
+Overseer's Vantage           | Vault-Tec Power Armor (T-45) | Helm       | Deal 20% more damage while indoors                                                         | Purchase in Vault 81 after completing Hole in the Wall
 _Piezonucleic Power Armor_*  | T-45 or T-51                 | Torso      | Radiation exposure increases Action Point refresh speed                                    | Cambridge Polymer Labs
 Rocketeer*                   | T-51c (T-51)                 | Torso      | Fly higher and faster when using a jet pack                                                | Purchase from Atom Cats Garage
 Director's Mantle            | Institute Power Armor (X-01) | Torso+Helm | There is a 1% chance that a synth will be teleported to aid you whenever you are hit     | Purchase from Requisitions within the Institute after completing Nuclear Family (must side with the Institute)
