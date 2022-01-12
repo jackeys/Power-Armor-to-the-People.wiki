@@ -1,14 +1,21 @@
-Throughout the Commonwealth, there are a few unique pieces of power armor. Their effects can't be found anywhere else, and often cater to a specific playstyle.
+Throughout the Commonwealth, there are a few unique pieces of power armor. Their effects can't be found anywhere else, and often cater to a specific play style. Some even require specific perks to function, providing specific bonuses to those perks.
 
-Name                         | Type of Power Armor   | Armor Slot | Effect                                                                                     | Where to Obtain
----------------------------- | --------------------- | ---------- | ------------------------------------------------------------------------------------------ | ---------------
-_Visionary's T-60c Helmet_   | T-60                  | Helm       | Bonus to Action Point refresh speed                                                        | Reward for completing A Loose End quest
-_Piezonucleic Power Armor_*  | T-45 or T-51          | Torso      | Radiation exposure increases Action Point refresh speed                                    | Cambridge Polymer Labs
-Rocketeer*                   | T-51c                 | Torso      | Fly higher and faster when using a jet pack                                                | Purchase from Atom Cats Garage
-_Exemplar's T-60c_           | T-60                  | Torso      | 10% reduction in Action Point costs in V.A.T.S.                                            | Reward for completing Duty of Dishonor quest by persuading Clarke to turn himself in
-_Honor_                      | T-60                  | Left Leg   | Bonus to Action Point refresh speed                                                        | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
-_Vengeance_                  | T-60                  | Right Leg  | Reflects 10% of melee damage back on attacker                                              | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
+Since Power Armor to the People is modular and not everyone will have all of the power armor sets, there is a configuration setting in MCM to add all unique power armor items even if the power armor set they normally correspond to is not installed. If this is enabled, a replacement set (noted in parentheses in the table below) will be used so that the unique item is still available. However, if enabled, **installing the power armor set the unique effect was meant for will not place the unique item again** - it will remain only available as the replacement item. If not enabled, installing other power armor sets (along with the corresponding Power Armor to the People patch) will place the new unique items.
+
+The following unique power armor sets are available:
+
+Name                         | Type of Power Armor        | Armor Slot | Effect                                                                                     | Where to Obtain
+---------------------------- | -------------------------- | ---------- | ------------------------------------------------------------------------------------------ | ---------------
+_Visionary's T-60c Helmet_   | T-60                       | Helm       | Bonus to Action Point refresh speed                                                        | Reward for completing A Loose End quest
+_Piezonucleic Power Armor_*  | T-45 or T-51               | Torso      | Radiation exposure increases Action Point refresh speed                                    | Cambridge Polymer Labs
+Rocketeer*                   | T-51c (T-51)               | Torso      | Fly higher and faster when using a jet pack                                                | Purchase from Atom Cats Garage
+Electromagnetic Recycler     | Midwest Power Armor (T-60) | Torso      | 1% chance of preventing damage from an attack, and a 3% chance of adding ballistic ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
+Energy Condenser             | Ultracite (T-60)           | Torso      | Fusion core does not drain for 5 seconds after taking energy damage, and there is a 3% chance of adding energy ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
+_Exemplar's T-60c_           | T-60                       | Torso      | 10% reduction in Action Point costs in V.A.T.S.                                            | Reward for completing Duty or Dishonor quest by persuading Clarke to turn himself in
+_Honor_                      | T-60                       | Left Leg   | Bonus to Action Point refresh speed                                                        | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
+_Vengeance_                  | T-60                       | Right Leg  | Reflects 10% of melee damage back on attacker                                              | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 
 * Entries marked in _italics_ are from the base game, and are included for convenience
+* Power armor types in parentheses are replacements that are only used if the mod for the standard type of power armor is not installed and the appropriate configuration is set in MCM
 * Piezonucleic Power Armor in the base game does not actually do what the item description says - this has been fixed, increasing AP regen by 50% more than the Powered legendary effect but only when exposed to radiation
 * Rocketeer requires F4SE to decrease jetpack AP drain and increase jetpack thrust
