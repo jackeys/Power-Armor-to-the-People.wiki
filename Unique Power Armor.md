@@ -15,6 +15,7 @@ Director's Mantle            | Institute Power Armor (X-01) | Torso+Helm | There
 Electromagnetic Recycler     | Midwest Power Armor (T-60)   | Torso      | 1% chance of preventing damage from an attack, and a 3% chance of adding ballistic ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
 Energy Condenser             | Ultracite (T-60)             | Torso      | Fusion core does not drain for 5 seconds after taking energy damage, and there is a 3% chance of adding energy ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 _Exemplar's T-60c_           | T-60                         | Torso      | 10% reduction in Action Point costs in V.A.T.S.                                            | Reward for completing Duty or Dishonor quest by persuading Clarke to turn himself in
+The Juggernaut               | Hellcat Power Armor (T-51)   | Left Leg   | Hitting an enemy with Pain Train restores 20 Action Points and increases speed by 10% for 10 seconds            | Electrical Hobbyist's Club, in the cellar
 _Honor_                      | T-60                         | Left Leg   | Bonus to Action Point refresh speed                                                        | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
 _Vengeance_                  | T-60                         | Right Leg  | Reflects 10% of melee damage back on attacker                                              | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 
@@ -22,3 +23,4 @@ _Vengeance_                  | T-60                         | Right Leg  | Refle
 * Power armor types in parentheses are replacements that are only used if the mod for the standard type of power armor is not installed and the appropriate configuration is set in MCM
 * Piezonucleic Power Armor in the base game does not actually do what the item description says - this has been fixed, increasing AP regen by 50% more than the Powered legendary effect but only when exposed to radiation
 * Rocketeer requires F4SE to decrease jetpack AP drain and increase jetpack thrust
+* The Juggernaut won't increase movement speed above 100% faster than normal
