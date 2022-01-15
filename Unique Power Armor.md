@@ -20,6 +20,7 @@ Battering Ram                | Classic Advanced (X-01)      | Left Arm   | Doubl
 The Juggernaut               | Hellcat Power Armor (T-51)   | Left Leg   | Hitting an enemy with Pain Train restores 20 Action Points and increases speed by 10% for 10 seconds            | Electrical Hobbyist's Club, in the cellar
 _Honor_                      | T-60                         | Left Leg   | Bonus to Action Point refresh speed                                                        | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
 _Vengeance_                  | T-60                         | Right Leg  | Reflects 10% of melee damage back on attacker                                              | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
+Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Increases movement speed by 20% when outnumbered                                           | Federal Supply Cache 84NE, in the locked storage room (Expert hacking required)
 
 * Entries marked in _italics_ are from the base game, and are included for convenience
 * Power armor types in parentheses are replacements that are only used if the mod for the standard type of power armor is not installed and the appropriate configuration is set in MCM
@@ -27,3 +28,4 @@ _Vengeance_                  | T-60                         | Right Leg  | Refle
 * Rocketeer requires F4SE to decrease jetpack AP drain and increase jetpack thrust
 * Lucky Deflector multiplies the Ricochet chance by 1.5 (e.g. 7.5% chance with perk rank 1, 10.5% chance with perk rank 2)
 * The Juggernaut won't increase movement speed above 100% faster than normal
+* If you have more than one X-02 power armor mod installed, Fleetfoot will be whichever is lower in your load order
