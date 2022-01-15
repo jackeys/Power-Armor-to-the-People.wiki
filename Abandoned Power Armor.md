@@ -36,7 +36,7 @@ Train car south of Drumlin Diner                          | Leveled Set         
 Floating platform northeast of Old Church                 | Leveled Set                      | Full                         | Expert Hacking                         | Increased hacking requirement from Novice
 Floating platform west of Croup Manor                     | Leveled Set                      | Full, no core                | Expert Locksmith                       | Increased locksmith requirement from Advanced
 South Boston Military Checkpoint                          | Leveled Set                      | Full                         | Expert Hacking                         | Unchanged
-Southwest of Rotten Landfill, underwater*                 | Leveled Enclave Set              | Partial, no core             | None                                   | Changed from partial leveled set
+Southeast of Rotten Landfill, underwater*                 | Leveled Enclave Set              | Partial, no core             | None                                   | Changed from partial leveled set
 Roof of the 35 Court building                             | Leveled Enclave Set              | Full                         | None                                   | Changed from full leveled set
 Cargo container northwest of National Guard Training Yard | Leveled Set                      | Full                         | Expert Locksmith                       | Unchanged
 Fiddler's Green Estates                                   | Leveled Set                      | Partial                      | Master Locksmith or find key           | Unchanged
