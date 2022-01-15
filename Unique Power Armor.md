@@ -21,6 +21,7 @@ _Tessa's Fist_               | Raider Power Armor           | Right Arm  | Quadr
 Flesh Augur                  | Excavator (Raider)           | Right Arm  | Unarmed attacks ignore 30% of target's armor                                               | Thicket Excavations, on the steamer trunk
 The Juggernaut               | Hellcat Power Armor (T-51)   | Left Leg   | Hitting an enemy with Pain Train restores 20 Action Points and increases speed by 10% for 10 seconds            | Electrical Hobbyist's Club, in the cellar
 _Honor_                      | T-60                         | Left Leg   | Bonus to Action Point refresh speed                                                        | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
+Rad Eater                    | T-45                         | Right Leg  | Radiation exposure makes fusion cores last 50% longer                                      | Purchase in the Crater of Atom
 _Vengeance_                  | T-60                         | Right Leg  | Reflects 10% of melee damage back on attacker                                              | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Increases movement speed by 20% when outnumbered                                           | Federal Supply Cache 84NE, in the locked storage room (Expert hacking required)
 
