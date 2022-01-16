@@ -21,6 +21,7 @@ _Tessa's Fist_               | Raider Power Armor           | Right Arm  | Quadr
 Flesh Augur                  | Excavator (Raider)           | Right Arm  | Unarmed attacks ignore 30% of target's armor                                               | Thicket Excavations, on the steamer trunk
 The Juggernaut               | Hellcat Power Armor (T-51)   | Left Leg   | Hitting an enemy with Pain Train restores 20 Action Points and increases speed by 10% for 10 seconds            | Electrical Hobbyist's Club, in the cellar
 _Honor_                      | T-60                         | Left Leg   | Bonus to Action Point refresh speed                                                        | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
+Heavy Metal*                 | Hellfire/X-03 (X-01)         | Left Leg   | Increases carry capacity by 15 for each heavy gun in your inventory, up to a maximum of 5  | Listening Post Bravo
 Rad Eater                    | T-45                         | Right Leg  | Radiation exposure makes fusion cores last 50% longer                                      | Purchase in the Crater of Atom
 _Vengeance_                  | T-60                         | Right Leg  | Reflects 10% of melee damage back on attacker                                              | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Increases movement speed by 20% when outnumbered                                           | Federal Supply Cache 84NE, in the locked storage room (Expert hacking required)
@@ -31,4 +32,6 @@ Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Incre
 * Rocketeer requires F4SE to decrease jetpack AP drain and increase jetpack thrust
 * Lucky Deflector multiplies the Ricochet chance by 1.5 (e.g. 7.5% chance with perk rank 1, 10.5% chance with perk rank 2)
 * The Juggernaut won't increase movement speed above 100% faster than normal
+* Heavy Metal will also compensate for half the weight of the first 5 mini-nukes and 10 missiles in Survival Mode by default - this can be configured using MCM if you use a mod that disables ammo weight in Survival Mode
 * If you have more than one X-02 power armor mod installed, Fleetfoot will be whichever is lower in your load order
+* If you have more than one Hellfire power armor mod installed, Heavy Metal will be whichever is lower in your load order
