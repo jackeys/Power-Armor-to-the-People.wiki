@@ -12,8 +12,8 @@ The following legendary effects are only available for power armor:
 Name                  | Effect                                                                                  | Eligible Power Armor Pieces
 --------------------- | --------------------------------------------------------------------------------------- | ---------------------------
 Aerodynamic*          | Reduces jet pack AP drain by 15% and weighs significantly less                          | All
-Almost Unbreakable    | Quadruples durability                                                                   | All
 Custom                | Can be upgraded with an additional miscellaneous mod                                    | All
+Durable               | Quadruples durability                                                                   | All
 Efficient             | Fusion cores last 10% longer                                                            | All
 Hardening             | Grants increasing energy and damage resistance the closer it is to breaking (up to +45) | All
 Reflecting            | 5% chance to deal 100 damage to ranged attackers                                        | All
@@ -30,6 +30,10 @@ Drop Trooper          | Impact landing does double damage                       
 * The Custom mod slot cannot hold miscellaneous mods that exist for only a single set of power armor, but its mods can be moved from one Custom power armor to another
 * Hardening grants +15 DR/ER at 75% armor health, +30 DR/ER at 50% armor health, and +45 at 25% armor health
 * Stacking multiple Reflecting pieces increases the chance of dealing damage
+
+## Unique Power Armor
+
+In addition to the exclusive legendary effects above, there are many [unique power armor](Unique%20Power%20Armor) pieces available. Using the Mod Configuration Menu, these unique effects can be individually toggled to be included as an available legendary effect exclusive to power armor.
 
 # Standard Legendary Drops
 

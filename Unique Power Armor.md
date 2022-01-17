@@ -2,7 +2,7 @@ Throughout the Commonwealth, there are a few unique pieces of power armor. Their
 
 Since Power Armor to the People is modular and not everyone will have all of the power armor sets, there is a configuration setting in MCM to add all unique power armor items even if the power armor set they normally correspond to is not installed. If this is enabled, a replacement set (noted in parentheses in the table below) will be used so that the unique item is still available. However, if enabled, **installing the power armor set the unique effect was meant for will not place the unique item again** - it will remain only available as the replacement item. If not enabled, installing other power armor sets (along with the corresponding Power Armor to the People patch) will place the new unique items.
 
-The following unique power armor sets are available:
+The following unique power armor pieces are available:
 
 Name                         | Type of Power Armor          | Armor Slot | Effect                                                                                     | Where to Obtain
 ---------------------------- | ---------------------------- | ---------- | ------------------------------------------------------------------------------------------ | ---------------
@@ -37,3 +37,7 @@ Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Incre
 * Heavy Metal will also compensate for half the weight of the first 5 mini-nukes and 10 missiles in Survival Mode by default - this can be configured using MCM if you use a mod that disables ammo weight in Survival Mode
 * If you have more than one X-02 power armor mod installed, Fleetfoot will be whichever is lower in your load order
 * If you have more than one Hellfire power armor mod installed, Heavy Metal will be whichever is lower in your load order
+
+# Unique Effects for Legendary Power Armor
+
+In Mod Configuration Menu, there is a configuration option to allow these unique effects to be added to the list of possible [legendary power armor](Legendary%20Power%20Armor) effects. Each effect can be toggled individually. This is intended to allow the unique effects to apply to any type of power armor so you can get all of the unique effects for your favourite power armor set, but these settings should be used at your own discretion. Using them means that you may get a powerful effect early in the game, so you may want to consider when you add a particular effect in. For arms and legs, the effect is allowed for either left or right to allow for any combination, but using two of the same effect is not advised as one of them could either do nothing, or the effect could be too strong.
