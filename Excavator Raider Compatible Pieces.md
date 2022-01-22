@@ -18,6 +18,7 @@ The Excavator Raider upgrade for the torso has very specific additions to each p
 * T-45
 * T-51
 * T-60
+* X-01
 * X-02 CC
 * X-03
 * T-65
