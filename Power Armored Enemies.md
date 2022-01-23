@@ -2,6 +2,8 @@ Each faction has different power armor sets that they can wear, distinguished fr
 
 The features outlined on this page will only apply to enemies that Power Armor to the People knows about, which does not include every enemy in the base game or in other mods. Additionally, lower level enemies cannot spawn with power armor at all. As such, setting a spawn rate to 100% does not mean every enemy will have power armor.
 
+Most of the power armor sets can be toggled in MCM if you want to remove a power armor set from a particular faction.
+
 # Raiders
 Raiders use scavenged sets of mismatched power armor that they have modified for intimidation or as a crude attempt at increased protection.
 
@@ -71,7 +73,7 @@ Level | Power Armor Set                           | Rank
 * With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies
 * Elder Maxson will only use one of these power armor sets if a new game is started due to how his power armor works
 * By default, T-60 (or the ranked equivalent from Brotherhood Power Armor Overhaul) is much more likely than any of the newly added sets, but this can be adjusted if you are using Mod Configuration Menu
-* T-45, T-51, and X-01 are only available if using Consistent Power Armor Overhaul (recommended) or AWKCR, but they can manually be configured in MCM if desired
+* T-45, T-51, and X-01 are only available if using Consistent Power Armor Overhaul (recommended) or AWKCR
 * Enclave X-02 is only available if using the X-02 All Factions Paintjob patch
 * Hellfire X-03 is only available if using the X-03 All Factions Paintjob patch
 
