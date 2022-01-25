@@ -40,12 +40,13 @@ Level | Power Armor Set                                          | Enemy Type
 25    | T-60*, Enclave X-02                                      | All Gunners
 29    | Vault-Tec Power Armor                                    | Gunners in/around Vaults 75 and 95
 32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03           | Legendary Gunners and Gunner Commanders
-39    | T-65                                                     | Legendary Gunners and Gunner Commanders
+39    | T-65, Tesla T-60*                                        | Legendary Gunners and Gunner Commanders
 46    | Classic Advanced Power Armor, X-02 (Black Devil)         | Legendary Gunners and Gunner Commanders
 50    | X-01 Tesla, Enclave X-02 Tesla, X-02 Tesla (Black Devil) | Legendary Gunners and Gunner Commanders
 
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 * If the setting to give X-02 Creation Club to raiders is used, it will not be available to Gunners - the X02 Raider Power Armor mod replaces the standard set with a Raider version
+* Tesla T-60 requires the Automatron DLC, and is disabled by default
 
 ## Spawn Rates
 
@@ -63,6 +64,7 @@ Level | Power Armor Set                           | Rank
 --    | T-45                                      | Knight*
 --    | T-51                                      | Knight Captain*
 --    | T-60                                      | Paladin and higher*
+--    | Tesla T-60*                               | Paladin and higher*
 --    | Classic Advanced Power Armor              | Elder
 --    | Enclave X-02*                             | Knight and higher*
 29    | Midwest Power Armor Evolution             | Knight and higher*
@@ -73,6 +75,7 @@ Level | Power Armor Set                           | Rank
 * With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies
 * Elder Maxson will only use one of these power armor sets if a new game is started due to how his power armor works
 * By default, T-60 (or the ranked equivalent from Brotherhood Power Armor Overhaul) is much more likely than any of the newly added sets, but this can be adjusted if you are using Mod Configuration Menu
+* Tesla T-60 requires the Automatron DLC, and is disabled by default
 * T-45, T-51, and X-01 are only available if using Consistent Power Armor Overhaul (recommended) or AWKCR
 * Enclave X-02 is only available if using the X-02 All Factions Paintjob patch
 * Hellfire X-03 is only available if using the X-03 All Factions Paintjob patch
