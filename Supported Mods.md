@@ -21,6 +21,7 @@ Power Armor Set                                                                 
 [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1                                                 | 1.0
 [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21                                                |
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                                 |
+[Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                    | 1.0                                                 |
 
 ## Creation Club
 
