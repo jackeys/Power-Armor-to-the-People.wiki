@@ -50,6 +50,7 @@ Gunners vs Minutemen (Creation Club)                                            
 [X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918)                   | If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners | 1.0 |
 [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012) | Provides an option for Overboss power armor to not use the chain-link wrap, making some of the Raider sets look better if Overboss power armor is turned on in MCM | 1.8 (Standard or MPAM version), [No AWKCR version 1.0](https://www.nexusmods.com/fallout4/mods/40752) |
 [Minutemen Paint Job](https://www.nexusmods.com/fallout4/mods/28029)                      | Adds Minutemen paint jobs for T-51, T-60, and X-01 so that the Minutemen can use those power armor sets | 1.1 |
+[Mogomra's Power Armor Mods](https://www.nexusmods.com/fallout4/mods/26052)               | Allows Mogomra's mods to be attached to [Custom legendary power armor](Legendary%20Power%20Armor) | 1.4                     |
 
 * Raider Power Armor Chop Shop is a standalone mod that only includes the power armor changes from Raider Overhaul, which has much broader changes to raiders. Choose only one of these mods to install.
 
