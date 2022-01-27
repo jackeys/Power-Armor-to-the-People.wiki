@@ -11,6 +11,7 @@ Bunker West of Glowing Sea Vertibird Wreckage* | Leveled Enclave Set   | Full Se
 Containment Storage Corridor in Sentinel Site* | Leveled Enclave Set   | Full Set            | Master Locksmith
 Vault 75                                       | Vault-Tec Power Armor | Arm Only            | None
 Vault 95                                       | Vault-Tec Power Armor | Leg Only            | None
+Below Yangtze                                  | Red Shift Power Armor | Partial, No Frame   | None
 Mass Pike Interchange                          | Gunner Commander Set  | Full                | None
 Bradburton Overpass                            | Gunner Commander Set  | Full                | None
 
