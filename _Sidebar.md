@@ -6,6 +6,7 @@
 * [Abandoned Power Armor](Abandoned%20Power%20Armor)
 * [Repair Requirements](Repair%20Requirements)
 * [Supported Mods](Supported%20Mods)
+* [Map of Power Armor Locations](Map)
 
 # Technical Details
 * [Installation](Installation)

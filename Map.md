@@ -1,0 +1,5 @@
+This map depicts where all of the [unique power armor](Unique%20Power%20Armor), unique [power armored enemies](Power%20Armored%20Enemies), and [abandoned power armor](Abandoned%20Power%20Armor) are. It assumes that all features and patches are installed. Consult the individual pages for each category to get more detailed information.
+
+[![Power Armor Locations](Images/Power%20Armor%20Location%20Map.png)](Images/Power%20Armor%20Location%20Map.png)
+
+The base map was taken from the [Nukapedia Fallout wiki](https://fallout.fandom.com/wiki/Fallout_4_map). Copyright for the base image belongs to Bethesda Softworks, the creators of Fallout 4. All trademarks and registered trademarks present in the image are proprietary to Bethesda Softworks. Modification of this image to depict changes added by a free mod is believed to be fair use.

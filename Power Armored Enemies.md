@@ -155,3 +155,5 @@ Scavenger          | CC-00 (Creation Club)         | Hubris TV Studios          
 Feral Specialist   | Red Shift                     | Yangtze                          | 1
 Feral Knight       | Commonwealth Knight (Midwest) | Glowing Sea Near Red Rocket Cave | 33
 Sojourner          | Chosen One Classic APA        | Libertalia                       | 50
+
+All of these unique enemy locations, as well as the unique power armored enemies added by Automatron and Creation Club content, can be viewed on the [Power Armor Location Map](Map).

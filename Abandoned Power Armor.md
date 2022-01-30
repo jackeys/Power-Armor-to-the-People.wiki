@@ -19,6 +19,8 @@ Bradburton Overpass                            | Gunner Commander Set  | Full   
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
 * The containment storage corridor in Sentinel Site is added by the Enclave X-02 Black Devil mod, and is only available if that mod is installed
 
+All of these power armor locations, as well as the optional changes mentioned below, can be viewed on the [Power Armor Location Map](Map).
+
 # Optional Abandoned Power Armor Changes
 
 With the optional Abandoned Power Armor Changes patch, the power armor placed in the original game gets changed. Most sets that are out in the open are removed, but those behind locked doors remain and some are changed to Enclave leveled sets. The following is a complete list of all of the abandoned sets that remain:

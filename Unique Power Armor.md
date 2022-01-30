@@ -2,7 +2,7 @@ Throughout the Commonwealth, there are a few unique pieces of power armor. Their
 
 Since Power Armor to the People is modular and not everyone will have all of the power armor sets, there is a configuration setting in MCM to add all unique power armor items even if the power armor set they normally correspond to is not installed. If this is enabled, a replacement set (noted in parentheses in the table below) will be used so that the unique item is still available. However, if enabled, **installing the power armor set the unique effect was meant for will not place the unique item again** - it will remain only available as the replacement item. If not enabled, installing other power armor sets (along with the corresponding Power Armor to the People patch) will place the new unique items.
 
-The following unique power armor pieces are available:
+The following unique power armor pieces are available. All of these unique power armor locations can be viewed on the [Power Armor Location Map](Map).
 
 Name                         | Type of Power Armor          | Armor Slot | Effect                                                                                     | Where to Obtain
 ---------------------------- | ---------------------------- | ---------- | ------------------------------------------------------------------------------------------ | ---------------
