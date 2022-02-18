@@ -14,6 +14,7 @@
 * [Compatibility with Other Mods](Compatibility%20Reference)
 * [Troubleshooting Guide](Troubleshooting%20Guide)
 * [Plugins Included with the Mod](Plugin%20Details)
+* [Making Room for Legendary Effects](Making%20Room%20for%20Legendary%20Effects)
 
 # Releases
 * [Release Notes](Release%20Notes)
