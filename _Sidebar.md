@@ -26,3 +26,4 @@
 * [Configuration System](Configuration%20System)
 * [Patching Practices](Patching%20Practices)
 * [Testing Practices](Testing%20Practices)
+* [Integrating Other Mods](Integrating%20Other%20Mods)
