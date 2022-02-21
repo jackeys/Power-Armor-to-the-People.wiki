@@ -26,6 +26,10 @@ Legendary power armor drops are split into tiers based on the zone level to make
 
 Legendary naming rules exist both for the base game and for Far Harbor's new effects, but the patches for each of the power armor sets do not require Far Harbor. This is achieved by creating new keywords for all of Far Harbor's legendary effects within the core module, which are then used for legendary naming rules in all of the patches. The Far Harbor patch then adds these keywords in addition to the default ones to the legendary mods from Far Harbor, which allows these names to be applied.
 
+This approach does not work well with other mods that add legendary effects, however, as it would require changes to Power Armor to the People and every power armor patch whenever a new mod should be supported. Instead, each power armor patch can register using a script (`PAttP:LegendaryNamingRuleListener`) to find out when an external mod has added new naming rules so they can be merged into the naming rules for that particular power armor set. This mechanism is also used internally for all of the new legendary effects for ease of updating them.
+
+For more details on how an external mod can use this mechanism, see [Integrating Other Mods](Integrating%20Other%20Mods).
+
 # Power Armor Paint Jobs
 
 Gunners have painted power armor that can be augmented with additional patches. This is achieved using mod collections (`OMOD` with the `Mod Collection` flag) and using that as the paint mod on the power armor instead of a specific paint. This prevents conflicts from multiple patches trying to alter the armor records.

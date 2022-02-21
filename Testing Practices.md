@@ -39,7 +39,7 @@ With F4SE, power armored enemies are able to wear legendary power armor. For tes
 
 It is recommended that you use the commands `tai` and `tdetect` before spawning enemies to disable AI and detection for the enemies. This will prevent them from moving around and attacking you or each other.
 
-First, determine the type of enemy you want to spawn. If you are trying to check the power armor variations for an enemy, you can spawn the power armored version directly by searching for its name in the console (e.g. for raiders, `help juggernaut 4`), and then note down the Form ID. If you are trying to test the spawn rate of power armored enemies vs standard enemies, look in xEdit for the Form ID of the particular Actor (NPC) or Leveled NPC that you want to test the spawn rate of (e.g. for standard Raiders, look for `LCharRaider`, which has a Form ID of `22E48`).
+First, determine the type of enemy you want to spawn. If you are trying to check the power armor variations for an enemy, you can spawn the power armored version directly by searching for its name in the console (e.g. for raiders, `help juggernaut 4 npc_`), and then note down the Form ID. If you are trying to test the spawn rate of power armored enemies vs standard enemies, look in xEdit for the Form ID of the particular Actor (NPC) or Leveled NPC that you want to test the spawn rate of (e.g. for standard Raiders, look for `LCharRaider`, which has a Form ID of `22E48`).
 
 With the Form ID, you can now spawn enemies using this console command: `placeatme form_id`, replacing `form_id` with the real form ID discovered above. A number can also be placed at the end to spawn multiple enemies at once. For example, `placeatme 22e48 10` would spawn 10 raiders that may or may not be wearing power armor.
 
@@ -59,3 +59,9 @@ Settlements                  | 1              | 1
 National Guard Training Yard | 25-34          | 25
 Gunner Plaza                 | 35-99          | 35
 Big John's Salvage           | 30-99          | 99
+
+# Testing Legendary and Unique Effects
+
+Legendary effects are provided by object mods whose names match the name of the effect as noted on the [legendary power armor](Legendary%20Power%20Armor) page. Likewise, unique effects match the name of the unique piece on the [unique power armor](Unique%20Power%20Armor) page, omitting the word "Power Armor" if it's present. In both cases, the easiest way to get an item with the effect is to `placeatme` or drop a piece of power armor on the ground and then select it in the console. Enter the command `help "effect name" 4 omod`, replacing `effect name` with the name for the specific effect. Note the form ID provided in the console, and enter the command `amod form_id`, replacing `form_id` with the form ID found when using the `help` command. The power armor on the ground should now have the legendary or unique effect.
+
+If you are at the physical location where a piece of unique power armor is supposed to spawn, you can also force it to spawn again by entering the console command `cqf PAttP_UniqueItemManager ForceSpawn "effect name"`, replacing `effect name` with the name from the [unique power armor](Unique%20Power%20Armor) page. Note that this will ignore all conditions, including whether the unique item has already been spawned. If the item is not just for sale at a vendor and it has already spawned, it's best to remove the old item before using this command.

@@ -24,6 +24,6 @@
 ### For Mod Authors
 * [Modular Design](Modular%20Design)
 * [Configuration System](Configuration%20System)
+* [Integrating Other Mods](Integrating%20Other%20Mods)
 * [Patching Practices](Patching%20Practices)
 * [Testing Practices](Testing%20Practices)
-* [Integrating Other Mods](Integrating%20Other%20Mods)
