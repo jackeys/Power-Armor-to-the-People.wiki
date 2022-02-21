@@ -22,7 +22,7 @@ To make your naming changes show up across all of the power armor sets supported
 
 That's it. The systems within Power Armor to the People will make sure that these changes now get merged into the naming rules for every set of supported power armor.
 
-Using this approach also allows for naming rules to be merged solely by script, so no specific patch is needed. Here is an example Quest (which should run on start-up) that merges the naming rules if Power Armor to the People is present:
+Using this approach also allows for naming rules to be merged solely by script, so no specific patch is needed. Here is an example Quest (which should run on start-up) that merges the naming rules if Power Armor to the People is present and looks for it each time the game loads if not:
 
 ```papyrus
 Scriptname MergeNamingRulesIntoPAttP extends Quest const
@@ -31,22 +31,34 @@ InstanceNamingRules Property RulesToMerge Auto Const Mandatory
 {The instance naming rules that should be merged into every power armor mod's naming rules}
 
 Event OnQuestInit()
-  MergeNamingRulesForPAttP()
-EndEvent
-
-Function MergeNamingRulesForPAttP()
-  ; Get PATTP_dn_PowerArmor_Additions without needing `Power Armor to the People.esp` as a master
-	InstanceNamingRules PAttPNamingRules = Game.GetFormFromFile(0x0000088F, "Power Armor to the People.esp") as InstanceNamingRules
-
-  ; If Power Armor to the People isn't present, PAttPNamingRules will be None, so let's make sure it's there
-	if PAttPNamingRules
-    ; Merge our rules in first
-		PAttPNamingRules.MergeWith(RulesToMerge)
-    ; Get PATTP_TriggerLegendaryNamingRulesMerge without needing `Power Armor to the People.esp` as a master
-		Quest PAttPTriggerMergeQuest = Game.GetFormFromFile(0x00000B6B, "Power Armor to the People.esp") as Quest
-    ; Start the quest to tell Power Armor to the People to merge the rules to every other power armor set
-		PAttPTriggerMergeQuest.Start()
+  ; Try to merge the naming rules now, but if that doesn't work, we will check for Power Armor to the People when the player loads the game
+	if !MergeNamingRulesForPAttP()
+		debug.trace(self + " could not find Power Armor to the People - registering for game load event until we can")
+		RegisterForRemoteEvent(Game.GetPlayer(), "OnPlayerLoadGame")
 	endIf
 EndFunction
+
+bool Function MergeNamingRulesForPAttP()
+  ; Get the naming rules we need to merge into and the quest we need to start without needing Power Armor to the People as a master
+	InstanceNamingRules PAttPNamingRules = Game.GetFormFromFile(0x0000088F, "Power Armor to the People.esp") as InstanceNamingRules
+	Quest PAttPTriggerMergeQuest = Game.GetFormFromFile(0x00000B6B, "Power Armor to the People.esp") as Quest
+
+  ; If we found both of these, Power Armor to the People is loaded and a high enough version to support merging naming rules
+	if PAttPNamingRules && PAttPTriggerMergeQuest
+		debug.trace(self + " injecting armor naming rules into Power Armor to the People")
+		PAttPNamingRules.MergeWith(RulesToMerge)
+		PAttPTriggerMergeQuest.Start()
+		return true
+	endIf
+
+	return false
+EndFunction
+
+Event Actor.OnPlayerLoadGame(Actor akSender)
+  if MergeNamingRulesForPAttP()
+		debug.trace(self + " unregistering for game load event")
+		UnregisterForRemoteEvent(Game.GetPlayer(), "OnPlayerLoadGame")
+	endIf
+EndEvent
 ```
 
