@@ -23,4 +23,4 @@ Many of the features can be configured using [Mod Configuration Menu](https://ww
 # Other Configuration
 * Toggles to make some Creation Club weapons, such as the Tesla Cannon, and heavy weapons added by mods, such as the Ultracite Gatling, available to power armored enemies
 * Action Point drain and thrust of the jet pack, independently for both power armor jet packs and standalone jet packs (those that don't require power armor, as added by mods like Secret Service Armor and CROSS Jetpack)
-  * A toggle is also available to stop Power Armor to the People from modifying the jet pack settings unless a [legendary](Legendary%20Power%20Armor) or [unique](Unique%20Power%20Armor) effect alters them
+  * A toggle is also available to stop Power Armor to the People from modifying the jet pack settings unless a [legendary](Legendary%20Power%20Armor) or [unique](Unique%20Power%20Armor) effect alters them, but this is less reliable - with this setting turned off, it is possible for the jet pack values to be incorrect until the game is restarted if you load two saves back-to-back that have different modifiers to the jet pack settings without restarting the game
