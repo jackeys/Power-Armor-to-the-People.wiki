@@ -3,6 +3,20 @@ Many of the changes made for Power Armor to the People are new records, not chan
   * Changes to other power armor sets in the base game may result in differences between the base game power armor worn by power armored enemies and those found in the world / at vendors, but they shouldn't directly conflict
 * Changes to NPCs (Gunners, Synths, Brotherhood of Steel, Raiders, and Minutemen)
 
+# Jet Pack Mods
+
+Some of Power Armor to the People's [legendary](Legendary%20Power%20Armor) and [unique](Unique%20Power%20Armor) effects change properties of the jet pack. It is compatible with other mods that change the jet pack so long as they do not use scripts and F4SE to modify the game settings while you are playing (none that I know of do).
+
+## Power Armor Jet Packs
+
+Mods that change the game settings for the jet pack are compatible, but using Power Armor to the People's default settings is recommended as it makes the legendary and unique items more rewarding. As such, while mods like Better Jetpacks are technically compatible, they are not recommended. Configuration is available to tweak the default settings within Power Armor to the People if small adjustments are desired.
+
+## Standalone Jet Packs
+
+There are a number of mods that add jet packs that can be worn without power armor, such as Secret Service Armor and CROSS Jetpack. These should all be compatible with Power Armor to the People without a need for a patch, with an added benefit: the Action Point drain and thrust can be configured independent of power armor jet packs, allowing for the two to function differently.
+
+Many of these standalone jet pack mods change the game settings, which affects power armor jet packs as well. If one is present when Power Armor to the People is installed, you will be prompted in the game to import the settings with an option to set those as the default for standalone jet packs only. Otherwise, Power Armor to the People provides a default that makes standalone jet packs drain 90% less Action Points than power armor jet packs. This is [configurable](Configuration%20Reference).
+
 # Compatibility with Specific Mods
 The follow list includes mods that have been specifically checked against Power Armor to the People to see how compatible they are. If you do not see the mod on the list, that doesn't mean it isn't compatible, so feel free to try it out and report back.
 
