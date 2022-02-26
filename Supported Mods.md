@@ -9,7 +9,7 @@ A **known compatible version** is one that has been tested and is known to be co
 Power Armor Set                                                                           | Known Compatible Versions                           | Known Incompatible Versions
 ----------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------
 [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                             | 0.401 (ESP)                                         |
-[Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                            | 0.126, 0.2 (ESP)                                    | ESL
+[Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                            | 0.126, 0.2 (ESP), 0.21 (ESP)                        | ESL
 [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                    | Original mod, Some Assembly Required Replacer 1.0.1 | Some Assembly Required Replacer 1.0, Institute Power Armor Redistributed Replacer
 [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                    | 1.3.0 (ESP or ESL)                                  |
 [T-65](https://www.nexusmods.com/fallout4/mods/49922)                                     | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
@@ -76,7 +76,7 @@ Mod                                                                             
 
 ## Some Assembly Required
 
-* Power Armor to the People has an [Abandoned Power Armor Changes](Abandoned%20Power%20Armor) feature that performs a similar function if you are just looking for power armor to be more scarce in the world. If you want to use Some Assembly Required instead, it is recommended that you don't select Abandoned Power Armor Changes patch from the Power Armor to the People installer.
+* Power Armor to the People has features that change [abandoned power armor](Abandoned%20Power%20Armor) and can add [perk requirements for repairing power armor](Repair%20Requirements) that perform similar functions, but there are no changes to durability or armor rating. If you want to use Some Assembly Required instead, it is recommended that you don't select the Abandoned Power Armor Changes patch from the Power Armor to the People installer.
 * Not all of the power armor sets currently patched in the Merged DLC version of Some Assembly Required have corresponding patches in Power Armor to the People and vice versa. The No Stat Change version is recommended to maintain balance between the sets.
 
 # No Patch Required

@@ -2,7 +2,7 @@
 Power Armor to the People has no hard requirements, and will work with only the base game. However, some features require other mods:
 
 * [Mod Configuration Menu](https://www.nexusmods.com/fallout4/mods/21497) allows you to configure many aspects of Power Armor to the People in-game
-* [F4SE](https://www.nexusmods.com/fallout4/mods/42147) is required for power armored enemies to be able to wear legendary power armor
+* [F4SE](https://www.nexusmods.com/fallout4/mods/42147) is required for power armored enemies to be able to wear legendary power armor, and for the legendary effects that change jet pack AP drain and thrust
 
 Since the main goal of Power Armor to the People is to incorporate other power armor mods into the world, it is highly recommended that you download all of the [supported power armor sets](Supported%20Mods) that appeal to you to get the full experience.
 
@@ -14,6 +14,7 @@ It is also recommended that you check the [Compatibility Reference](Compatibilit
 3. Use your preferred FOMOD-compatible mod manager, such as Vortex, to install Power Armor to the People
 4. The installer will automatically detect most of your mods, but double-check the Creation Club ones since they don't always work
 5. Make sure your plugins are properly sorted so that all of the patches are lower than their masters - see Load Order below for more details
+6. If you want to [require perks to repair power armor](Repair%20Requirements), install [Power Armor Repair Takes Skill (PARTS)](https://www.nexusmods.com/fallout4/mods/58409) by following the instructions on the mod page
 
 For a reference of what plugins can be installed, what they do, and when the installer will select them, see [Plugin Details](Plugin%20Details). Note that this list is quite long and it is not necessary to understand all of it, but it is a useful reference if you are trying to figure out what a plugin in your load order does.
 
