@@ -1,3 +1,80 @@
+# 2.3.0
+
+## Highlights
+
+* Red Shift Power Armor and Tesla T-60 from Automatron are now supported
+* Unique power armor pieces with brand new effects have been added throughout the world
+* New legendary effects, exclusively for power armor, have been added
+* An optional feature has been added to remove most abandoned power armor out in the world but still keep the hidden and locked away sets, with some sets now changed to Enclave power armor
+* There is now configuration to determine which factions have each set of power armor
+* In addition to some legendary and unique effects that change jet pack thrust and Action Point drain, the default jet pack thrust and Action Point drain can now be configured with separate configuration values for power armor jet packs and standalone jet packs worn outside of power armor
+* There is now an optional FO4Edit patcher to add [perk requirements for repairing power armor](Repair%20Requirements) for all installed power armor mods, with different perk progression depending on the type of power armor
+
+## New Power Armor Sets
+
+* Added support for NewerMind43's Red Shift Power Armor, with a unique enemy and a unique power armor piece
+  * One of the abandoned sets has been completely removed, and the other is now just a partial set
+* Tesla T-60 (Automatron) can now optionally be given to Gunners and the Brotherhood of Steel
+
+## Unique Power Armor
+
+* Added 15 pieces of [unique power armor](Unique%20Power%20Armor) to the game, available to be found at vendors or through exploration
+* Added configuration to allow all unique power armor to be placed using replacement power armor from the base game if the power armor mod it was intended for is not installed
+* Added configuration to allow any of the unique effects to be available for legendary power armor drops
+* Changed the base game's Piezonucleic effect to actually do what the description says: increase AP refresh speed when exposed to radiation
+
+## Legendary Effects Exclusively for Power Armor
+
+* Added 9 [legendary effects](Legendary%20Power%20Armor) that are only available for power armor
+* Removed Piezonucleic as a standard legendary effect, instead treating it as unique power armor
+* Removed Lightweight as a standard legendary effect, instead replacing it with the Aerodynamic effect that also decreases jet pack AP drain (F4SE required)
+* Added configuration to toggle which legendary effects can be dropped, including options to no longer use the legendary effects that apply to normal armor
+* Renamed legendary effect that quadruples durability from Juggernaut to Durable to avoid confusion with the Juggernaut unique power armor
+* If there is not enough room in the game's legendary rules array, there are now two options to make more space: clearing placeholder Nuka-World legendary grenade rules or expanding the size of all arrays in game scripts using LL_FourPlay (requires F4SE and must be chosen in the installer)
+  * Prompts will be shown in-game if these are required
+
+## New Features
+
+* The distribution of power armor to each of the factions is now configurable, allowing you to choose which factions receive each power armor set (assuming the power armor mod and any mods necessary to give them the appropriate paint job is installed)
+* Added an optional feature plugin to change abandoned power armor, removing most of the power armor out in the open by keeping those behind locked doors
+  * This also changes a few of the abandoned sets to be Enclave power armor, if any of those power armor mods are installed
+* The Brotherhood of Steel can now wear T-45, T-51, and X-01 without the need for Brotherhood Power Armor Overhaul - only Consistent Power Armor Overhaul or AWKCR is required for the paint jobs
+  * A compatibility patch is still available for users of Brotherhood Power Armor Overhaul, as this mod is still necessary if you want different power armor / paint jobs for the different BoS ranks
+* Jet pack default settings can be configured in MCM, with different settings for power armor jet packs vs standalone jet packs worn outside of power armor (requires a mod that adds one of these jet packs, but no patches are needed)
+  * If you are using a mod that changes these settings for the jet pack, a prompt will be displayed asking if and how you want to use those changes with Power Armor to the People
+* There is now an optional FO4Edit patcher to add [perk requirements for repairing power armor](Repair%20Requirements) for all installed power armor mods, with different perk progression depending on the type of power armor
+  * This has its own mod page since its installation process is very different
+
+## New Compatibility Patches
+
+* Added a patch for Corpus Praesidium so that Synth Leaders can wear either Institute Power Armor or the armor added by Corpus Praesidium
+* Added a patch for America Rising to prevent issues with the Enclave wearing power armor with the wrong paint job
+* Added a patch to allow random encounters from both America Rising and the patch for Settler Vigilante Power Armor to occur
+* Added a patch for Mogomra's Power Armor Mods to make them available to power armor with the Custom legendary effect
+
+## New Weapon Mod Integrations
+
+* Added configuration to allow power armored Gunners and the Brotherhood of Steel to use the Tesla Heavy Autocannon
+* Added configuration to allow power armored Raiders, Gunners, and the Brotherhood of Steel to use the guns from Miniguns Rebirth
+* Added configuration to allow power armored Raiders, Gunners, and the Brotherhood of Steel to use the guns from Machineguns Rebirth
+* Added configuration to allow power armored Raiders to use the Arc Welder
+* Added configuration to allow power armored Raiders to use the Heavy Select Shotgun
+* Added configuration to allow power armored Gunners and the Brotherhood of Steel to use the Mk41 Gyrojet HMG
+* Added configuration to allow power armored Gunners in Tesla power armor to use the Enclave Plasma Rifle
+
+## Balance Tweaks
+
+* Institute Power Armor is now available to synths starting at level 13, increasing the number of locations where power armored synths can possibly be seen
+  * Synths tend to spawn at lower levels than the encounter zone they are in, so power armored synths were quite rare before - rarity is better controlled using the configuration in MCM
+* Gunners in Tesla power armor will now always have an energy weapon
+
+## Bug Fixes
+
+* The AWKCR patch no longer changes repair requirements (mistakenly carried over from Some Assembly Required)
+* Corrected patches that displayed errors in FO4Edit 4.0.4
+* Midwest Power Armor Evolution fetch quests no longer trigger and immediately complete if you go to where the power armor would have been
+* When installing the mod, NMM should no longer say that Introduction cannot be used with currently installed mods
+
 # 2.2.0
 
 * Hellcat power armor is now supported, available for Gunners to wear, as a legendary drop, and rarely for sale at the Atom Cats Garage
@@ -21,7 +98,7 @@
 ## New Power Armor Wearers
 
 * Minutemen found patrolling the Commonwealth and those summoned by the flare gun can now wear power armor, depending on level
-* New patches has been added for We Are the Minutemen and Minutemen Paint Job
+* New patches have been added for We Are the Minutemen and Minutemen Paint Job
 * Scavengers are now able to wear rusty sets of power armor
 * A new patch has been added for i73fi's Scavengers mod to provide power armor for the many more scavengers added by that mod
 * Gunner Commanders are now able to wear power armor, using the same advanced sets as legendary Gunners
