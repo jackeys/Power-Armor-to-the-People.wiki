@@ -1,3 +1,8 @@
+# 2.3.1
+
+* Fix an issue where Creation Club Hellfire was only configurable on the Faction Distribution page in MCM if X-03 All Factions Paintjob was installed
+* Fix an issue where T-51 for Raiders was only configurable on the Faction Distribution page in MCM if Consistent Power Armor Overhaul was installed
+
 # 2.3.0
 
 ## Highlights
