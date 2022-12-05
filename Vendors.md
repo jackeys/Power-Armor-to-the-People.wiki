@@ -11,7 +11,9 @@ Midwest Power Armor Evolution | The Prydwen - Proctor Teagan                   |
 Vault-Tec Power Armor         | Vault 81 - The Depot                           | Level 25                      | Rare - *Can be legendary*
 X-01                          | The Prydwen - Proctor Teagan*                  | Promoted to Paladin, Level 28 | Uncommon
 Hellfire X-03                 | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
+Enclave Power Armor           | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Hellfire X-03                 | Atom Cats Garage                               | Level 28                      | Rare
+Enclave Power Armor           | Atom Cats Garage                               | Level 28                      | Rare
 T-65                          | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 35 | Uncommon
 T-65                          | Atom Cats Garage                               | Level 35                      | Rare
 X-02 (Black Devil)            | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 35 | Uncommon
