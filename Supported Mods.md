@@ -18,7 +18,7 @@ Power Armor Set                                                                 
 [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)             | 1.6 (ESP or ESL)                                    |
 [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)            | 1.2                                                 |
 [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                    | 1.1                                                 |
-[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1                                                 | 1.0
+[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1                                                 | 1.0, 1.2
 [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21                                                |
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                                 |
 [Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                    | 1.0                                                 |
@@ -70,7 +70,7 @@ Mod                                                                             
 ----------------------------------------------------------------------------------------- | ----------------------------------------------- | -------------------------------------------- | ---------------------------
 [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)                                     | Makes sure that all of the keyword and naming changes are consistent with these changes | 8.6.0 |
 [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070) | Allows the enemy types from both mods to spawn | 2.0                                  | 
-[We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)                      | Allows the NPCs from both mods to spawn         | 7.6                                          |
+[We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)                      | Allows the NPCs from both mods to spawn         | 7.6, 7.7                                     |
 [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)  | Allows the enemy types from both mods to spawn  | 1.0.1                                        |
 [America Rising - A Tale of the Enclave](https://www.nexusmods.com/fallout4/mods/23923)   | Fixes issues with Enclave power armor getting the wrong paint jobs, makes sure Settler Vigilante and America Rising random encounters can co-exist | 1.1.2 |
 [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)| Distributes the newly added power armor to the Brotherhood of Steel based on rank | 1.0, AWKCR 8.6.0 Replacer |
