@@ -21,6 +21,7 @@ If you enjoy playing with these mods, please endorse them!
 * 3nikhey for [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)
 * C1ph3rr for [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)
 * EdibleGrenade12 for [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)
+* neeher for [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)
 * ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)
 
 # Other Patches
