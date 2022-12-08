@@ -7,6 +7,8 @@ T-51c                         | Atom Cats Garage                               |
 Hellcat                       | Atom Cats Garage                               | Level 14                      | Uncommon
 Enclave X-02                  | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
 Enclave X-02                  | Atom Cats Garage                               | Level 21                      | Rare
+SE-01                         | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
+SE-01                         | Atom Cats Garage                               | Level 21                      | Rare
 Midwest Power Armor Evolution | The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 25  | Uncommon
 Vault-Tec Power Armor         | Vault 81 - The Depot                           | Level 25                      | Rare - *Can be legendary*
 X-01                          | The Prydwen - Proctor Teagan*                  | Promoted to Paladin, Level 28 | Uncommon
