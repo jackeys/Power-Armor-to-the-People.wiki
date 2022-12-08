@@ -22,6 +22,7 @@ Power Armor Set                                                                 
 [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21                                                |
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                                 |
 [Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                    | 1.0                                                 |
+[Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                      | 1.0                                                 |
 
 ## Creation Club
 

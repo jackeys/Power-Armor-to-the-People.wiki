@@ -5,7 +5,7 @@ There is a rare chance for legendary power armor to spawn in one of these ways:
 
 # Legendary Effects
 
-All of the legendary effects that can apply to normal armor can also apply to power armor, with the exception of reducing fall damage. With the Far Harbor patch, those legendary effects are available, too Additionally, there are new legendary effects that are exclusive to power armor. All of these legendary effects can be toggled using Mod Configuration Menu.
+All of the legendary effects that can apply to normal armor can also apply to power armor, with the exception of reducing fall damage. With the Far Harbor patch, those legendary effects are available, too. Additionally, there are new legendary effects that are exclusive to power armor. All of these legendary effects can be toggled using Mod Configuration Menu.
 
 The following legendary effects are only available for power armor:
 
@@ -41,7 +41,7 @@ The following levels are when each of the power armor sets begin to drop from le
 Level | Power Armor Set
 ----- | ---------------
 1     | Raider Power Armor, Excavator Power Armor
-7     | T-45
+7     | T-45, Tribal Power Armor
 14    | T-51, T-51c, Hellcat
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution
 28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*

@@ -9,7 +9,7 @@ Raiders use scavenged sets of mismatched power armor that they have modified for
 
 Level | Power Armor Set
 ----- | ---------------
-11    | Raider Power Armor, Excavator Power Armor, T-45
+11    | Raider Power Armor, Excavator Power Armor, T-45, Tribal Power Armor
 18    | T-51*
 25    | T-60*, Horse Power Armor (very rare)
 32    | X-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor*

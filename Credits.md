@@ -20,6 +20,7 @@ If you enjoy playing with these mods, please endorse them!
 * newermind43 and Captain-Ultima for the [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804), [T-65](https://www.nexusmods.com/fallout4/mods/49922), [T-51c](https://www.nexusmods.com/fallout4/mods/17941), [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884), [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121), [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263), [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128), [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830), and [Red Shift](https://www.nexusmods.com/fallout4/mods/46589) sets
 * 3nikhey for [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)
 * C1ph3rr for [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)
+* EdibleGrenade12 for [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)
 * ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)
 
 # Other Patches
