@@ -23,6 +23,7 @@ Power Armor Set                                                                 
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                                 |
 [Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                    | 1.0                                                 |
 [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                      | 1.0                                                 |
+[Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                      | 1.0                                                 |
 
 ## Creation Club
 
