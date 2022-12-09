@@ -1,3 +1,22 @@
+# 2.4.0
+
+## New Power Armor Sets
+
+* Added support for NewerMind43's Enclave Power Armor
+  * Available to Gunners and BoS by default
+  * Unique version, True American, has been added in the Enclave Hideout added by the mod
+* Added support for EdibleGrenade12's Tribal Power Armor
+  * Available to Raiders by default
+  * Unique version, Ashur's Arm, is worn by Rivet from the mod
+* Added support for neeher's SE-01 Power Armor
+  * Available to Gunners and BoS by default
+  * Unique version, Unfinished SE-01 Prototype, has been added to the basement added by the mod
+
+## Bug Fixes
+
+* Added legendary naming rules for Tesla T-60 to the AWKCR patches
+* The Horse power armor patch should be auto-detected in the installer when upgrading to a new version
+
 # 2.3.1
 
 * Fixed an issue where Creation Club Hellfire was only configurable on the Faction Distribution page in MCM if X-03 All Factions Paintjob was installed
