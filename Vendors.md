@@ -7,6 +7,8 @@ T-51c                         | Atom Cats Garage                               |
 Hellcat                       | Atom Cats Garage                               | Level 14                      | Uncommon
 Enclave X-02                  | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
 Enclave X-02                  | Atom Cats Garage                               | Level 21                      | Rare
+Horse Power Armor             | The Collector - Traveling                      | Level 21                      | Uncommon - *Can be legendary*
+Red Shift Power Armor         | The Collector - Traveling                      | Level 21                      | Uncommon - *Can be legendary*
 SE-01                         | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
 SE-01                         | Atom Cats Garage                               | Level 21                      | Rare
 Midwest Power Armor Evolution | The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 25  | Uncommon

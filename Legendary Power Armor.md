@@ -74,12 +74,13 @@ Some power armor sets have a chance to be sold as legendary items from vendors. 
 
 Legendary items from the following power armor sets can be found for purchase:
 
-Level | Power Armor Set
------ | ---------------
-1     | Institute Power Armor
-25    | Vault-Tec Power Armor
+Level | Power Armor Set                              | Vendor Location
+----- | -------------------------------------------- | ---------------
+1     | Institute Power Armor                        | The Institute - Requisitions
+21    | Red Shift Power Armor, Horse Power Armor     | The Collector - Traveling
+25    | Vault-Tec Power Armor                        | Vault 81 - The Depot
 
-See the [Vendors](Vendors) section for details about which vendors sell these power armor pieces.
+See the [Vendors](Vendors) section for more details.
 
 ## Captain Cosmos Redemption Machine
 If you own the Captain Cosmos Creation Club content, the redemption machines have a chance to provide legendary CC-00 power armor and Cosmic Cannons. By default, there is a 10% chance of getting a legendary with each redemption. If you are using Mod Configuration Menu, you can adjust this chance.
