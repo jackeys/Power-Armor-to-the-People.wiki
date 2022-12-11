@@ -7,7 +7,7 @@ T-51c                         | Atom Cats Garage                               |
 Hellcat                       | Atom Cats Garage                               | Level 14                      | Uncommon
 Enclave X-02                  | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
 Enclave X-02                  | Atom Cats Garage                               | Level 21                      | Rare
-Horse Power Armor             | The Collector - Traveling                      | Level 21                      | Uncommon - *Can be legendary*
+Horse Power Armor*            | The Collector - Traveling                      | Level 21                      | Uncommon - *Can be legendary*
 Red Shift Power Armor         | The Collector - Traveling                      | Level 21                      | Uncommon - *Can be legendary*
 SE-01                         | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
 SE-01                         | Atom Cats Garage                               | Level 21                      | Rare
@@ -29,6 +29,7 @@ Classic Advanced Power Armor  | The Prydwen - Proctor Teagan, Atom Cats Garage |
 * The power armor available from the Brotherhood of Steel is affected by settings in MCM
 * Enclave X-02 is only available at the Brotherhood of Steel if using the All Factions Paintjob patch that gives the Brotherhood painted sets for their Knights and Paladins
 * If using Some Assembly Required, the Atom Cats mostly carry T-45 instead of the items in the table above
+* Horse Power Armor is not available from The Collector by default, but this can be enabled in MCM
 
 # Settler Vendor-O-Tronic 2000
 
