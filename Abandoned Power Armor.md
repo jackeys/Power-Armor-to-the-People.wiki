@@ -9,6 +9,7 @@ Quincy Quarries                                | Excavator Power Armor | Partial
 National Guard Training Yard - Armory          | T-51C                 | Partial or Full Set              | Master Locksmith, Expert Hacking, or finding terminal
 Bunker West of Glowing Sea Vertibird Wreckage* | Leveled Enclave Set   | Full Set                         | Master Hacking
 Containment Storage Corridor in Sentinel Site* | Leveled Enclave Set   | Full Set                         | Master Locksmith
+Bomb Room in Sentinel Site                     | Liberty Power Armor   | Full Set                         | Master Hacking, side with Brotherhood of Steel
 Enclave Hideout near Boston Airport*           | Leveled Enclave Set   | Two partial sets and spare parts | Master Locksmith
 Vault 75                                       | Vault-Tec Power Armor | Arm Only                         | None
 Vault 95                                       | Vault-Tec Power Armor | Leg Only                         | None
