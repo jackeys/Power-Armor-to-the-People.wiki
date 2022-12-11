@@ -79,6 +79,7 @@ Level | Power Armor Set                              | Vendor Location
 1     | Institute Power Armor                        | The Institute - Requisitions
 21    | Red Shift Power Armor, Horse Power Armor     | The Collector - Traveling
 25    | Vault-Tec Power Armor                        | Vault 81 - The Depot
+35    | Liberty Power Armor                          | The Collector - Traveling
 
 See the [Vendors](Vendors) section for more details.
 
