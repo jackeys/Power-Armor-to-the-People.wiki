@@ -17,6 +17,7 @@ Director's Mantle            | Institute Power Armor (X-01) | Torso+Helm | There
 Electromagnetic Recycler     | Midwest Power Armor (T-60)   | Torso      | 1% chance of preventing damage from an attack, and a 3% chance of adding ballistic ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
 Energy Condenser             | Ultracite (T-60)             | Torso      | Fusion core does not drain for 5 seconds after taking energy damage, and there is a 3% chance of adding energy ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 _Exemplar's T-60c_           | T-60                         | Torso      | 10% reduction in Action Point costs in V.A.T.S.                                            | Reward for completing Duty or Dishonor quest by persuading Clarke to turn himself in
+Persistent Patriot           | Liberty (T-51)               | Torso      | Increases damage dealt by up to 5% for each piece of equipped power armor, the closer each is to breaking | Purchase from [The Collector](Vendors)
 Ashur's Arm*                 | Tribal Power Armour (T-45)   | Left Arm   | +1 Luck, +1 Charisma, +15 AP                                                               | On Rivet, a Pitt raider on an overpass north of Poseidon Reservoir
 Lucky Deflector              | T-65 (T-51)                  | Left Arm   | If you have the Ricochet perk, increases the chance of a ricochet                          | In an Expert locked box at the Vertibird Wreckage (Glowing Sea)
 Battering Ram                | Classic Advanced (X-01)      | Left Arm   | Doubles Pain Train damage and stagger                                                      | In a Master locked box near the Murkwater vertibird crash
@@ -45,3 +46,21 @@ Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Incre
 # Unique Effects for Legendary Power Armor
 
 In Mod Configuration Menu, there is a configuration option to allow these unique effects to be added to the list of possible [legendary power armor](Legendary%20Power%20Armor) effects. Each effect can be toggled individually. This is intended to allow the unique effects to apply to any type of power armor so you can get all of the unique effects for your favourite power armor set, but these settings should be used at your own discretion. Using them means that you may get a powerful effect early in the game, so you may want to consider when you add a particular effect in. For arms and legs, the effect is allowed for either left or right to allow for any combination, but using two of the same effect is not advised as one of them could either do nothing, or the effect could be too strong.
+
+# Specific Effect Details
+
+## Persistent Patriot
+
+For each worn piece of power armor, the following damage increase applies:
+
+Power Armor Condition | Damage Increase
+--------------------- | ---------------
+100%                  | 0%
+75%                   | 1%
+50%                   | 3%
+25%                   | 5%
+0%                    | 0%
+
+The total damage increase is the sum of these increases for each piece of worn power armor. For example, if every piece of power armor is below 25% but none are broken, the total increase in attack damage will be 30%.
+
+Note that 25% is when the power armor HUD shows the condition as red. When this is shown, the maximum damage increase is available.
