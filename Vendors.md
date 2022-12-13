@@ -31,6 +31,14 @@ Classic Advanced Power Armor  | The Prydwen - Proctor Teagan, Atom Cats Garage |
 * If using Some Assembly Required, the Atom Cats mostly carry T-45 instead of the items in the table above
 * Horse Power Armor is not available from The Collector by default, but this can be enabled in MCM
 
+# The Collector
+
+The Collector is a traveling vendor who is always on the lookout for rare and valuable items. He moves between the following locations:
+
+* Big John's Salvage (nearby Red Rocket)
+* Fort Hagen (power armor repair bay down the hill to the south)
+* Robotics Disposal Ground
+
 # Settler Vendor-O-Tronic 2000
 
 If you have Local Leader Rank 2 and the Settler Vigilante Power Armor mod installed, you can build a Settler Vendor-O-Tronic 2000 in your workshop under the Power -> Miscellaneous category. This vending machine is stocked by local settlers, selling Settler Vigilante power armor for 200 caps each. There is a chance for any of this power armor to be [legendary](Legendary%20Power%20Armor).
