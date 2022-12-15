@@ -39,6 +39,10 @@ The Collector is a traveling vendor who is always on the lookout for rare and va
 * Fort Hagen (power armor repair bay down the hill to the south)
 * Robotics Disposal Ground
 
+He typically only sells exotic power armor, like Liberty Power Armor and Red Shift Power Armor - the pieces you won't get as legendary drops. There is a small chance for other legendary items to be available, however.
+
+If none of the exotic power armor sets are installed or have all been turned off using MCM, he will instead have Enclave or vanilla power armor available as legendary items.
+
 # Settler Vendor-O-Tronic 2000
 
 If you have Local Leader Rank 2 and the Settler Vigilante Power Armor mod installed, you can build a Settler Vendor-O-Tronic 2000 in your workshop under the Power -> Miscellaneous category. This vending machine is stocked by local settlers, selling Settler Vigilante power armor for 200 caps each. There is a chance for any of this power armor to be [legendary](Legendary%20Power%20Armor).
