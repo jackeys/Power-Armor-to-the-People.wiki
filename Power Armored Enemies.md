@@ -66,12 +66,13 @@ Level | Power Armor Set                                                | Rank
 --    | Tesla T-60*                                                    | Paladin and higher*
 --    | Classic Advanced Power Armor                                   | Elder
 --    | Enclave X-02*                                                  | Knight and higher*
-25    | SE-01                                                          | Knight and higher*
-29    | Midwest Power Armor Evolution                                  | Knight and higher*
-32    | X-01*, Hellfire (CC), Hellfire X-03*, Enclave Power Armor      | Paladin and higher*
-39    | T-65                                                           | Paladin and higher*
-46    | Ultracite Power Armor, X-02 (Black Devil)                      | Paladin and higher*
+25*   | SE-01                                                          | Knight and higher*
+29*   | Midwest Power Armor Evolution                                  | Knight and higher*
+32*   | X-01*, Hellfire (CC), Hellfire X-03*, Enclave Power Armor      | Paladin and higher*
+39*   | T-65                                                           | Paladin and higher*
+46*   | Ultracite Power Armor, X-02 (Black Devil)                      | Paladin and higher*
 
+* By default, the Brotherhood of Steel can use all power armor sets regardless of level - this can be configured in MCM
 * With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies
 * Elder Maxson will only use one of these power armor sets if a new game is started due to how his power armor works
 * By default, T-60 (or the ranked equivalent from Brotherhood Power Armor Overhaul) is much more likely than any of the newly added sets, but this can be adjusted if you are using Mod Configuration Menu
