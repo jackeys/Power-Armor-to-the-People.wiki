@@ -25,6 +25,7 @@ Power Armor Set                                                                 
 [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                      | 1.0                                                 |
 [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                      | 1.0                                                 |
 [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                        | 1.0.2 (ESP or ESL)                                  | ESL Lite
+[Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)                      | 2.2                                                 |
 
 ## Creation Club
 
