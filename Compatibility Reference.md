@@ -47,3 +47,8 @@ The follow list includes mods that have been specifically checked against Power 
 **Compatibility Overview:** Compatible, but some power armor from enemies may not work for crafting Deathclaw power armor
 
 * The recipes to create Deathclaw power armor require the power armor from the base game, but some power armor sets, such as the painted power armor for Gunners and Minutemen and some of the Overboss sets, are actually a different set
+
+## Gunner Outfit Extreme Overhaul (Version 1.3)
+**Compatibility Overview:** Compatible
+
+Gunner Outfit Extreme Overhaul changes the outfits worn by Gunners and nothing else. As such, it does not modify the same records as Power Armor to the People and there are no conflicts.

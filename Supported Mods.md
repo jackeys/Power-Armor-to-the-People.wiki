@@ -19,7 +19,7 @@ Power Armor Set                                                                 
 [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)            | 1.2                                                 |
 [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                    | 1.1                                                 |
 [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1                                                 | 1.0, 1.2
-[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21                                                |
+[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21, 1.3                                           |
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                                 |
 [Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                    | 1.0 (ESP or ESL)                                    |
 [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                      | 1.0                                                 |
@@ -49,7 +49,7 @@ Mod                                                                             
 [X-02 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/34949) | Adds paint jobs for Gunners and the Brotherhood of Steel, allows the Brotherhood of Steel to use X-02 | 1.3.0 | 
 [X-03 Power Armor - All Factions Paintjob](https://www.nexusmods.com/fallout4/mods/33891) | Adds paint jobs for Gunners and the Brotherhood of Steel, allows the Brotherhood of Steel to use X-03 | 1.3.0 | 
 [Consistent Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11234)          | Adds rusty T-51 for Raiders and Scavengers, Brotherhood of Steel paint jobs for T-45, T-51, and X-01 so that they can use the power armor, and more | 1.1, AWKCR 8.6.0 Replacer if used with [Consistent Power Armor Overhaul Replacer Fixes](https://www.nexusmods.com/fallout4/mods/50798?tab=files) |
-[Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686)                       | Adds the power armor paint jobs from the Gunner Outfit Pack | 3.0                              |
+[Gunner Outfit Pack](https://www.nexusmods.com/fallout4/mods/43686)                       | Adds the power armor paint jobs from the Gunner Outfit Pack | 3.0, 4.8.1 (all 4.x versions should work)                              |
 Gunners vs Minutemen (Creation Club)                                                      | Gives the three Gunner and Minutemen paint jobs to Gunners and Minutemen based on the lining level of their power armor, which also allows Minutemen to wear T-51, T-60, and X-01 | N/A | 
 [X02 Raider Power Armor](https://www.nexusmods.com/fallout4/mods/40918)                   | If you want to replace the X-02 Creation Club power armor with a Raider version instead, you can use this and change a setting in MCM to give it to Raiders instead of Gunners | 1.0 |
 [Overboss Power Armor - Constructible No Chain Mesh](https://www.nexusmods.com/fallout4/mods/18012) | Provides an option for Overboss power armor to not use the chain-link wrap, making some of the Raider sets look better if Overboss power armor is turned on in MCM | 1.8 (Standard or MPAM version), [No AWKCR version 1.0](https://www.nexusmods.com/fallout4/mods/40752) |
