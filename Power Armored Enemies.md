@@ -141,11 +141,13 @@ A small number of Vault-Tec Power Armor suits were available within the Vault 81
 
 # Settler Vigilantes
 
-A small number of settlers have decided to take it upon themselves to help protect the countryside of the Commonwealth. They can be found in random encounters along the roads in non-urban areas.
+A small number of settlers have decided to take it upon themselves to help protect the settlements of the Commonwealth. They require some inspiration, but will begin to show up after the player has successfully defended enough settlements. The chance that they show up to help defend a settlement during an attack is configurable in MCM.
 
 Level | Power Armor Set
 ----- | -----------------------------
 1     | Settler Vigilante Power Armor
+
+* If Settler Vigilante Power Armor is not installed, the vigilantes will wear the same power armor sets as scavengers
 
 # Unique Enemies
 In addition to the standard enemies who can wear power armor, there are some unique enemies wearing special sets. These enemies can only be encountered once, and they usually only show up once the player has reached a certain level.
