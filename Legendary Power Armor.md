@@ -69,6 +69,8 @@ By default, normal power armored enemies have a 5% chance of having a legendary 
 
 Because of a bug with the Institute Power Armor, legendary versions cannot be equipped by enemies. Turning them into legendary items causes them to temporarily be unequipped, and when this happens, parts of the power armor turn invisible.
 
+**If the Stuff of Legend patch is being used, this feature is disabled and will be removed from the configuration menu.** Stuff of Legend does similar things, but for all equipped items.
+
 # Legendary Power Armor at Vendors
 Some power armor sets have a chance to be sold as legendary items from vendors. By default, there is a 15% chance that every 48 hours an eligible power armor piece will be made legendary at the corresponding vendor. If you are using Mod Configuration Menu, you can adjust this chance.
 
