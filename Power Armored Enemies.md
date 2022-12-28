@@ -156,7 +156,10 @@ Name               | Power Armor Set               | Location                   
 ------------------ | ----------------------------- | -------------------------------- | -----------------------
 Scavenger          | CC-00 (Creation Club)         | Hubris TV Studios                | 1
 Feral Specialist   | Red Shift                     | Yangtze                          | 1
+The Winter Soldier | Enclave X-02 with Cryo Coils  | Vault 111                        | 32*
 Feral Knight       | Commonwealth Knight (Midwest) | Glowing Sea Near Red Rocket Cave | 33
 Sojourner          | Chosen One Classic APA        | Libertalia                       | 50
+
+* The Winter Soldier requires a quest to be triggered to appear - look for a note on the bodies of Gunner Shock Troopers
 
 All of these unique enemy locations, as well as the unique power armored enemies added by Automatron and Creation Club content, can be viewed on the [Power Armor Location Map](Map).
