@@ -18,6 +18,7 @@ Director's Mantle            | Institute Power Armor (X-01) | Torso+Helm | There
 Electromagnetic Recycler     | Midwest Power Armor (T-60)   | Torso      | 1% chance of preventing damage from an attack, and a 3% chance of adding ballistic ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Paladin
 Energy Condenser             | Ultracite (T-60)             | Torso      | Fusion core does not drain for 5 seconds after taking energy damage, and there is a 3% chance of adding energy ammo from attacks to your inventory | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 _Exemplar's T-60c_           | T-60                         | Torso      | 10% reduction in Action Point costs in V.A.T.S.                                            | Reward for completing Duty or Dishonor quest by persuading Clarke to turn himself in
+Cryogenerator Power Armor*   | Enclave X-02                 | Torso      | Regenerates cryo cells if you have a Cryolator in your inventory, up to a limit of 100     | Obtain from The Winter Soldier in Vault 111 (complete quest that can only start at level 32)
 Persistent Patriot           | Liberty (T-51)               | Torso      | Increases damage dealt by up to 5% for each piece of equipped power armor, the closer each is to breaking | Purchase from [The Collector](Vendors)
 Ashur's Arm*                 | Tribal Power Armour (T-45)   | Left Arm   | +1 Luck, +1 Charisma, +15 AP                                                               | On Rivet, a Pitt raider on an overpass north of Poseidon Reservoir
 Lucky Deflector              | T-65 (T-51)                  | Left Arm   | If you have the Ricochet perk, increases the chance of a ricochet                          | In an Expert locked box at the Vertibird Wreckage (Glowing Sea)
@@ -43,6 +44,7 @@ Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Incre
 * If you have more than one X-02 power armor mod installed, Fleetfoot will be whichever patch is lower in your load order
 * If you have more than one Hellfire power armor mod installed, Heavy Metal will be whichever patch is lower in your load order
 * Unfinished Prototype, Ashur's Arm, and True American are available from [The Collector](Vendors) if the configuration setting to add all unique effects regardless of installed mods is used
+* Cryogenerator can be configured using MCM to remove the need for a Cryolator in your inventory or to change the limit on when it stops generating new cryo cells
 
 # Unique Effects for Legendary Power Armor
 
