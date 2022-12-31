@@ -17,7 +17,7 @@ Durable               | Quadruples durability                                   
 Efficient             | Fusion cores last 10% longer                                                            | All
 Hardening             | Grants increasing energy and damage resistance the closer it is to breaking (up to +45) | All
 Reflecting            | 5% chance to deal 100 damage to ranged attackers                                        | All
-Recharging            | Fusion core energy slowly recharges while standing still                                | All
+Recharging            | Fusion core energy slowly recharges while standing still                                | Torso only
 Heavy Gunner's        | Reload heavy guns 20% faster                                                            | Arms only
 Overpowering          | Power attacks and gun bashing do 25% more damage                                        | Arms only
 Amphibious            | Increases underwater movement speed by 30%                                              | Legs only
