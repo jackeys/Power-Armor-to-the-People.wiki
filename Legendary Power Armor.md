@@ -16,7 +16,7 @@ Custom                | Can be upgraded with an additional miscellaneous mod    
 Durable               | Quadruples durability                                                                   | All
 Efficient             | Fusion cores last 10% longer                                                            | All
 Hardening             | Grants increasing energy and damage resistance the closer it is to breaking (up to +45) | All
-Overclocked           | Increases agility the higher your fusion core charge (up to +3)                         | All
+Overclocked           | Increases AP and Action Point refresh speed the higher your fusion core charge          | All
 Conserving            | Reduces damage taken and fusion core drain by 10% when fusion core charge is below 25%  | All
 Reflecting            | 5% chance to deal 100 damage to ranged attackers                                        | All
 Heavy Gunner's        | Reload heavy guns 20% faster                                                            | Arms only
@@ -33,7 +33,10 @@ Recharging            | Fusion core energy slowly recharges while standing still
   * For example, the jet pack can not be installed in the Custom mod slot
 * The Custom mod slot cannot hold miscellaneous mods that exist for only a single set of power armor, but its mods can be moved from one Custom power armor to another
 * Hardening grants +15 DR/ER at 75% armor health, +30 DR/ER at 50% armor health, and +45 at 25% armor health
-* Overclocked grants +3 Agility above 75% charge, +2 Agility above 50% charge, and +1 Agility above 25% charge
+* Overclocked grants:
+  *  +20 AP and AP regenerates 75% faster above 75% charge, 
+  *  +15 AP and AP regenerates 50% faster above 50% charge
+  *  +5 AP and AP regenerates 25% faster above 25% charge
 * When using the Stuff of Legend patch, the Hardening legendary mod dropped by legendary robots can only be applied to the torso
 * Stacking multiple Reflecting pieces increases the chance of dealing damage
 
