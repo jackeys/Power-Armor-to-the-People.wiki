@@ -137,10 +137,10 @@ Level | Power Armor Set
 Scavengers have a 5% chance of spawning with power armor starting at level 11, which does not scale based on level.
 
 # Trappers
-Far Harbor doesn't have a supply of power armor available for the locals to commandeer, but there were diving suits in use in the area.
+Far Harbor doesn't have a supply of power armor available for the locals to commandeer, but there were diving suits in use in the area. Trappers near the coastal parts of Far Harbor can wear them.
 
 Level | Power Armor Set
------ | ---------------
+----- | -----------------------------
 25    | Submersible Power Armor Redux
 
 ## Spawn Rates
@@ -148,8 +148,8 @@ Level | Power Armor Set
 Enemy               | Spawn Rate | Level Scaling Range
 ------------------- | ---------- | -------------------
 Trappers            | 0%         | 25-39
-Trapper Bosses      | 7%-10%     | 25-39
-Legendary Trappers  | 10%-15%    | 25-39
+Trapper Bosses      | 10%-15%    | 25-39
+Legendary Trappers  | 20%-30%    | 25-39
 
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
