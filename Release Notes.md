@@ -3,7 +3,7 @@
 ## Highlights
 
 * There is now a fully voiced traveling vendor, The Collector, that sells exotic legendary power armor
-* 3 new unique items
+* 4 new unique items
 * 4 new legendary effects
 * Settler Vigilantes will now rarely help to defend settlements from attack
 
@@ -12,6 +12,10 @@
 * Liberty Power Armor is now supported
   * The abandoned set has been moved inside the nuke room and requires hacking to open its cage, making it only available if you side with the Brotherhood of Steel
   * A unique item and a chance of legendary variants are available from The Collector
+* Submersible Power Armor Redux is now supported
+  * Trappers on Far Harbor have a chance to wear them
+  * Available as a legendary drop
+  * A unique item is available in Far Harbor
 * The ESL version of Red Shift Power Armor is now supported
 * Version 1.2 of Hellcat Power Armor is now supported
 
@@ -37,11 +41,12 @@
   * The Overclocked effect increases AP and AP refresh speed the higher the fusion core charge is 
   * The Preserving effect prevents power armor from breaking when the fusion core is below 25%
   * The Conserving effect increases damage resistance and how long fusion cores last when the fusion core is below 25%
-* Added 3 new [unique power armor](Unique%20Power%20Armor) pieces:
+* Added 4 new [unique power armor](Unique%20Power%20Armor) pieces:
   * Cryogenerator (Unoctium's Enclave X-02) produces a limited number of cryo cells when using a cryo weapon
   * Persistent Patriot (Liberty Power Armor) increases damage output as power armor pieces get closer to breaking
   * Hometown Hero (Settler Vigilante Power Armor) increases Charisma based on how many settlements you have defended and increases the changes that a Settler Vigilante will come to help defend settlements
     * Settlements already defended in a game won't count - this was not previously tracked by the game
+  * Rapture (Submersible Power Armor Redux) charges your fusion core while you're in water
 
 ## Gameplay Changes
 
