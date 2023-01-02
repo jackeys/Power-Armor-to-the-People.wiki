@@ -43,6 +43,8 @@ He typically only sells exotic power armor, like Liberty Power Armor and Red Shi
 
 If none of the exotic power armor sets are installed or have all been turned off using MCM, he will instead have Enclave or vanilla power armor available as legendary items.
 
+Horse Power Armor can be configured in MCM to be available from The Collector.
+
 # Settler Vendor-O-Tronic 2000
 
 If you have Local Leader Rank 2 and the Settler Vigilante Power Armor mod installed, you can build a Settler Vendor-O-Tronic 2000 in your workshop under the Power -> Miscellaneous category. This vending machine is stocked by local settlers, selling Settler Vigilante power armor for 200 caps each. There is a chance for any of this power armor to be [legendary](Legendary%20Power%20Armor).

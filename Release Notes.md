@@ -1,3 +1,71 @@
+# 2.5.0
+
+## Highlights
+
+* There is now a fully voiced traveling vendor, The Collector, that sells exotic legendary power armor
+* 3 new unique items
+* 4 new legendary effects
+* Settler Vigilantes will now rarely help to defend settlements from attack
+
+## Power Armor Sets
+
+* Liberty Power Armor is now supported
+  * The abandoned set has been moved inside the nuke room and requires hacking to open its cage, making it only available if you side with the Brotherhood of Steel
+  * A unique item and a chance of legendary variants are available from The Collector
+* The ESL version of Red Shift Power Armor is now supported
+* Version 1.2 of Hellcat Power Armor is now supported
+
+## Traveling Vendor
+
+* A new traveling [vendor](Vendors), The Collector, sells legendary power armor that isn't available as a legendary drop:
+  * Red Shift Power Armor
+  * Liberty Power Armor
+  * Horse Power Armor (disabled by default - must be enabled in MCM)
+* Unique power armor that relies on mod-added content will be added to The Collector's inventory if using the MCM option to place all unique items regardless of installed mods:
+  * True American (Enclave Power Armor)
+  * Ashur's Arm (Tribal Power Armour)
+  * Unfinished Prototype (SE-01 Power Armor)
+* The Collector will wear pieces of armor from a few different sets if they are installed:
+  * Liberty Power Armor
+  * Red Shift Power Armor
+* The Collector's sentry bot sidekick Treadwell will be a custom robot if using the Automatron patch
+
+## Legendary and Unique Power Armor
+
+* Added 4 new [legendary power armor](Legendary%20Power%20Armor) effects:
+  * The Recharging effect slowly recharges the fusion core when standing still
+  * The Overclocked effect increases AP and AP refresh speed the higher the fusion core charge is 
+  * The Preserving effect prevents power armor from breaking when the fusion core is below 25%
+  * The Conserving effect increases damage resistance and how long fusion cores last when the fusion core is below 25%
+* Added 3 new [unique power armor](Unique%20Power%20Armor) pieces:
+  * Cryogenerator (Unoctium's Enclave X-02) produces a limited number of cryo cells when using a cryo weapon
+  * Persistent Patriot (Liberty Power Armor) increases damage output as power armor pieces get closer to breaking
+  * Hometown Hero (Settler Vigilante Power Armor) increases Charisma based on how many settlements you have defended and increases the changes that a Settler Vigilante will come to help defend settlements
+    * Settlements already defended in a game won't count - this was not previously tracked by the game
+
+## Gameplay Changes
+
+* Settler Vigilantes will rarely come to help against settlement attacks
+  * The chance of this happening is configurable
+  * This does not require the Settler Vigilante Power Armor mod, but they will wear that power armor if it's available
+* A configuration option has been added to change how quickly NPC power armor breaks
+* The Brotherhood of Steel now gets all eligible power armor sets available to them as soon as they arrive, regardless of player level
+  * This can be switched back to strict leveling in the configuration menu
+* The Energy Condenser unique item now recharges the fusion core instead of just stopping it from draining for a short time
+
+## New Patches and Integrations
+
+* A patch has been added for Stuff of Legend:
+  * All legendary (and configured unique) effects are available as drops from legendary robots
+  * Power Armor to the People's settings for turning equipped power armor used by enemies into legendary versions are disabled since Stuff of Legend can also do this
+* A patch has been added for players who turn Vault 111 into a settlement (or make other significant changes to its interior), as one of the new unique items involves the interior of Vault 111
+* Institute Heavy Assault Lasers can be configured to be available to power armored synths
+
+## Bug Fixes
+
+* Fixed some missing names for unique effects on X-02 and X-03 when the All Factions patches were installed
+* Fixed an issue that could cause some unique power armor pieces to not be placed
+
 # 2.4.0
 
 ## New Power Armor Sets
