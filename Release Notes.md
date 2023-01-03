@@ -70,6 +70,7 @@
 
 * Fixed some missing names for unique effects on X-02 and X-03 when the All Factions patches were installed
 * Fixed an issue that could cause some unique power armor pieces to not be placed
+* Incorporated the X-01 AWKCR default texture fixes in the X-01 Tesla Upgrade Kit AWKCR patches
 
 # 2.4.0
 
