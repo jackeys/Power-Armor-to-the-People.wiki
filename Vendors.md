@@ -2,6 +2,7 @@ Some power armor sets are available at vendors. A vendor will typically only hav
 
 Power Armor Set               | Location                                       | Conditions                    | Rarity
 ----------------------------- | ---------------------------------------------- | ----------------------------- | ------
+T-49                          | The Collector - Traveling                      | None                          | Single set, guaranteed
 Institute Power Armor         | The Institute - Requisitions                   | Allied with The Institute     | Uncommon - *Can be legendary*
 T-51c                         | Atom Cats Garage                               | Level 14                      | Uncommon
 Hellcat                       | Atom Cats Garage                               | Level 14                      | Uncommon
