@@ -84,11 +84,13 @@ Level | Power Armor Set                                                | Rank
 # Institute
 With power armor in the hands of the raider factions on the surface, the Institute has developed their own power armor to ensure they can continue to accomplish their goals. Legendary synths and synth leaders who don this armor also carry synth relay grenades to overwhelm their enemies.
 
-Level | Power Armor Set       | Enemy Type
------ | --------------------- | ----------
-13    | Institute Power Armor | Synths
+Level | Power Armor Set           | Enemy Type
+----- | ------------------------- | ----------
+13    | Institute Power Armor     | Synths
+25    | Synth Power Armor (Diver) | Synths
+32    | Synth Power Armor         | Synths
 
-A few synth guards within The Institute also wear Institute Power Armor.
+A few synth guards within The Institute also wear power armor.
 
 ## Spawn Rates
 
