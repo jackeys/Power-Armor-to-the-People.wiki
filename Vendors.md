@@ -19,6 +19,7 @@ Hellfire X-03                 | The Prydwen - Proctor Teagan                   |
 Enclave Power Armor           | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Hellfire X-03                 | Atom Cats Garage                               | Level 28                      | Rare
 Enclave Power Armor           | Atom Cats Garage                               | Level 28                      | Rare
+Synth Power Armor             | The Institute - Requisitions                   | Level 28                      | Rare
 T-65                          | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 35 | Uncommon
 T-65                          | Atom Cats Garage                               | Level 35                      | Rare
 X-02 (Black Devil)            | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 35 | Uncommon
