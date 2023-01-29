@@ -27,6 +27,7 @@ Power Armor Set                                                                 
 [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                        | 1.0.2 (ESP or ESL)                                  | ESL Lite
 [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)                      | 2.2                                                 |
 [Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)            | 1.2                                                 |
+[Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)                        | 1.1                                                 |
 
 ## Creation Club
 
