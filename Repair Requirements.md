@@ -28,7 +28,7 @@ T-45, T-49, Tribal Power Armor, Children of Atom Power Armor, Medic Power Armor 
 T-51, T-51c, Hellcat, Settler Vigilante, Red Shift                              | Armorer 2, Science! 1 | 13
 T-60, Institute, Combat Power Armor, CC-00, SE-01                               | Armorer 2, Science! 2 | 17
 Vault-Tec, Midwest, Spartan Battle Suit, TES-51                                 | Armorer 3, Science! 2 | 25
-T-65, Liberty Power Armor                                                       | Armorer 3, Science! 3 | 28
+T-65, Liberty Power Armor, Synth Power Armor                                    | Armorer 3, Science! 3 | 28
 Ultracite Power Armor                                                           | Armorer 4, Science! 4 | 41
 
 # Advanced Power Armor
