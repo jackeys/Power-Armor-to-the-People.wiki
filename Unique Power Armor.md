@@ -6,6 +6,7 @@ The following unique power armor pieces are available. All of these unique power
 
 Name                         | Type of Power Armor          | Armor Slot | Effect                                                                                     | Where to Obtain
 ---------------------------- | ---------------------------- | ---------- | ------------------------------------------------------------------------------------------ | ---------------
+Storyteller                  | T-49 (T-45)                  | Helm       | Gain 10% more experience                                                                   | Purchase from [The Collector](Vendors)
 _Visionary's T-60c Helmet_   | T-60                         | Helm       | Bonus to Action Point refresh speed                                                        | Reward for completing A Loose End quest
 Overseer's Vantage           | Vault-Tec Power Armor (T-45) | Helm       | Deal 20% more damage while indoors                                                         | Purchase in Vault 81 after completing Hole in the Wall
 Hometown Hero                | Settler Vigilante (T-51)     | Helm       | Increases Charisma based on how many settlements you have defended from attackers (up to +3). Increased chance for Settler Vigilantes to help defend settlements.                                                                                | Given to the player after defending 10 settlements from attack
