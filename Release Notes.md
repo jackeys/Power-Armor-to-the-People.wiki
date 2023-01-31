@@ -1,3 +1,30 @@
+# 2.6.0
+
+## Power Armor Sets
+
+* Tumbajamba's Synth Power Armor is now supported
+  * Guards in The Institute can now wear either this or Institute Power Armor
+  * Many of the variations are supported on power armored synths
+  * Legendary synth power armor is available as a legendary drop
+* T-49 - Armor of the Storyteller is now supported
+  * The scattered pieces found near the start of the game are removed by default
+  * A full set can be purchased from The Collector
+  * A unique T-49 Helm can be purchased from The Collector
+  * The Collector has a chance to sell legendary T-49 pieces
+
+## Patches
+
+* Added support for version 2.0 of Mogomra's Power Armor Mods
+* The Corpus Praesidium patch no longer requires Institute Power Armor, as it applies no matter what power armor is being used for synths
+* The Institute Heavy Weapons patch no longer requires Institute Power Armor, as it applies no matter what power armor is being used for synths
+
+*Note that the Corpus Praesidium and Institute Heavy Weapons patches still contain "Institute Power Armor" in their file name for backwards compatibility.*
+
+## Bug Fixes
+
+* Fixed Hellcat naming when using Hellcat version 1.2
+* Fixed some armor properties in the X-01 Tesla Upgrade Kit - CPAO patch
+
 # 2.5.0
 
 ## Highlights
