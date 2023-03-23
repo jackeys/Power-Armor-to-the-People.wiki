@@ -49,7 +49,7 @@ In addition to the exclusive legendary effects above, there are many [unique pow
 The following levels are when each of the power armor sets begin to drop from legendary enemies:
 Level | Power Armor Set
 ----- | ---------------
-1     | Raider Power Armor, Excavator Power Armor
+1     | Raider Power Armor, Excavator Power Armor, Cagebreaker Power Armor
 7     | T-45, Tribal Power Armor
 14    | T-51, T-51c, Hellcat
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution, SE-01, Submersible Power Armor Redux
