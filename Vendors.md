@@ -14,6 +14,7 @@ SE-01                         | The Prydwen - Proctor Teagan*                  |
 SE-01                         | Atom Cats Garage                               | Level 21                      | Rare
 Midwest Power Armor Evolution | The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 25  | Uncommon
 Vault-Tec Power Armor         | Vault 81 - The Depot                           | Level 25                      | Rare - *Can be legendary*
+Soviet Power Armor            | The Collector - Traveling                      | Level 28                      | Uncommon - *Can be legendary*
 X-01                          | The Prydwen - Proctor Teagan*                  | Promoted to Paladin, Level 28 | Uncommon
 Hellfire X-03                 | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Enclave Power Armor           | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon

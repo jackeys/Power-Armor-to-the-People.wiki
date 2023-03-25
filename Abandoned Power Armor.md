@@ -17,12 +17,14 @@ Below Yangtze                                  | Red Shift Power Armor | Partial
 Mass Pike Interchange                          | Gunner Commander Set  | Full                             | None
 Bradburton Overpass                            | Gunner Commander Set  | Full                             | None
 Basement northwest of Nahant Police Department*| SE-01                 | Full                             | Master Locksmith
+Lexington Maintenance Tunnels*                 | Leveled Communist Set | Full*                            | Master Locksmith
 
 * There is a configuration setting to permanently restore the power armor placement from the original mods, in which case the above table does not apply. For power armor sets that were replaced with a unique enemy, this may mean the unique enemy will show up regardless of player level.
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
 * The containment storage corridor in Sentinel Site is added by the Enclave X-02 Black Devil mod, and is only available if that mod is installed
 * The Enclave hideout near the Boston Airport is added by the Enclave Power Armor mod, and is only available if that mod is installed
 * The basement northwest of Nahant Police Department is added by the SE-01 Power Armor mod, and is only available if that mod is installed
+* The Lexington Maintenance Tunnels are added by the Soviet Power Armor mod
 
 All of these power armor locations, as well as the optional changes mentioned below, can be viewed on the [Power Armor Location Map](Map).
 
@@ -107,6 +109,17 @@ X-02 (Black Devil)                                | 35
 Classic Advanced Power Armor                      | 42
 
 * If Enclave X-02 is unavailable, X-01 is used as a fallback
+
+## Leveled Communist Set
+
+A leveled Communist set will include the highest level power armor set that is installed from this list:
+
+Power Armor Set                                   | Level
+------------------------------------------------- | -----
+Red Shift Power Armor                             | 1
+Soviet Power Armor                                | 28
+
+* If Red Shift Power Armor is unavailable, a partial Soviet Power Armor set is used as a fallback
 
 ## Raider Random Set
 
