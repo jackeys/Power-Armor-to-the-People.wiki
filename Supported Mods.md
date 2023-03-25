@@ -30,6 +30,7 @@ Power Armor Set                                                                 
 [Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)           | 1.1                                                 |
 [Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)          | 1.5                                                 |
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)          | 1.1                                                 |
+[Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                       | 1.0                                                 | 
 
 ## Creation Club
 
