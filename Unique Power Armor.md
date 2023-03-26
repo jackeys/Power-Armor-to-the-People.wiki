@@ -36,6 +36,7 @@ Heavy Metal*                 | Hellfire/X-03 (X-01)         | Left Leg   | Incre
 Rad Eater                    | T-45                         | Right Leg  | Radiation exposure makes fusion cores last 50% longer                                      | Purchase in the Crater of Atom
 _Vengeance_                  | T-60                         | Right Leg  | Reflects 10% of melee damage back on attacker                                              | Purchase from Proctor Teagan aboard the Prydwen after becoming a Sentinel
 Fleetfoot                    | X-02 (T-51)                  | Right Leg  | Increases movement speed by 20% when outnumbered                                           | Federal Supply Cache 84NE, in the locked storage room (Expert hacking required)
+Camaraderie                  | Soviet Power Armor (X-01)    | Right Leg  | If your companion is in power armor, both of you deal 5% more damage and receive 5% less damage | Purchase from [The Collector](Vendors)
 
 * Entries marked in _italics_ are from the base game, and are included for convenience
 * Power armor types in parentheses are replacements that are only used if the mod for the standard type of power armor is not installed and the appropriate configuration is set in MCM
