@@ -1,3 +1,32 @@
+# 2.7.0
+
+## Power Armor Sets
+
+* Tumbajamba's Raider Power Armor is now supported
+  * Full sets and mixed pieces are available to raiders
+  * Legendary cagebreaker power armor is available as a legendary drop
+  * A unique helm, Chemhead, is available for purchase from Shelbie Chase in the Nuka-Town Market
+* Bastion - Soviet Power Armor is now supported
+  * The abandoned set in the bunker is now behind a Master lock, and below level 28 will be a Red Shift set (if available) or a partial set
+  * There is a chance for a full set to be available for purchase from The Collector starting at level 28
+  * A unique Soviet Power Armor leg, Camaraderie, can be purchased from The Collector
+  * The Collector has a chance to sell legendary Soviet Power Armor pieces
+
+## Patches
+
+* Added support for Pinedog's East Brotherhood of Steel paint mods for T-65 and Ultracite power armor
+
+## Bug Fixes
+
+* Fixed an issue where the unique piece Flesh Augur would not get placed if the mod was installed before Thicket Excavations was drained
+* Fixed an issue where the T-49 right leg was not removed from the Red Rocket
+* Fixed an issue where rare power armor pieces for raiders were more rare than intended
+* Fixed an issue where scavengers could wear raider armor
+
+## Cosmetic Changes
+
+* Changed The Collector's torso piece to raw metal instead of the military paint job
+
 # 2.6.0
 
 ## Power Armor Sets
