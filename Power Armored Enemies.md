@@ -155,6 +155,20 @@ Trappers            | 0%         | 25-39
 Trapper Bosses      | 10%-15%    | 25-39
 Legendary Trappers  | 20%-30%    | 25-39
 
+# Rust Devils
+The Rust Devils have improvised power armor that they have fashioned out of robot parts.
+
+Level | Power Armor Set
+----- | -----------------------------
+32    | Spartan Battle Suit
+
+## Spawn Rates
+
+Enemy                  | Spawn Rate | Level Scaling Range
+---------------------- | ---------- | -------------------
+Rust Devils            | 5-10%      | 25-39
+Legendary Rust Devils  | 15%-30%    | 25-39
+
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
 
