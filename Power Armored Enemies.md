@@ -166,8 +166,8 @@ Level | Power Armor Set
 
 Enemy                  | Spawn Rate | Level Scaling Range
 ---------------------- | ---------- | -------------------
-Rust Devils            | 5-10%      | 25-39
-Legendary Rust Devils  | 15%-30%    | 25-39
+Rust Devils            | 7-10%      | 32-39
+Legendary Rust Devils  | 22%-30%    | 32-39
 
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.
