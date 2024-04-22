@@ -52,3 +52,10 @@ The follow list includes mods that have been specifically checked against Power 
 **Compatibility Overview:** Compatible
 
 Gunner Outfit Extreme Overhaul changes the outfits worn by Gunners and nothing else. As such, it does not modify the same records as Power Armor to the People and there are no conflicts.
+
+## America Rising 2
+**Compatibility Overview:** Compatible
+
+America Rising 2 handles its own equipment and does not require Power Armor to the People to include additional power armor sets. It also does not conflict.
+
+If you are using the Power Armor to the People Settler Vigilante Power Armor patch, you need the America Rising 2 patch as well to ensure the random encounters from both mods can happen.

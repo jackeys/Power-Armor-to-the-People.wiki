@@ -83,7 +83,8 @@ Mod                                                                             
 [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070) | Allows the enemy types from both mods to spawn | 2.0                                  | 
 [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)                      | Allows the NPCs from both mods to spawn         | 7.6, 7.7                                     |
 [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)  | Allows the enemy types from both mods to spawn  | 1.0.1                                        |
-[America Rising - A Tale of the Enclave](https://www.nexusmods.com/fallout4/mods/23923)   | Fixes issues with Enclave power armor getting the wrong paint jobs, makes sure Settler Vigilante and America Rising random encounters can co-exist | 1.1.2 |
+[America Rising - A Tale of the Enclave](https://www.nexusmods.com/fallout4/mods/23923)   | Fixes issues with Enclave power armor getting the wrong paint jobs, allows  Settler Vigilante and America Rising random encounters to co-exist | 1.1.2 |
+[America Rising 2 - Legacy of the Enclave](https://www.nexusmods.com/fallout4/mods/75767) | Allows Settler Vigilante and America Rising random encounters to co-exist | 1.1.0 |
 [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)| Distributes the newly added power armor to the Brotherhood of Steel based on rank | 1.0, AWKCR 8.6.0 Replacer |
 [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)*                  | Keeps the armor protection and health of power armor consistent with these changes | 1.4, [Merged DLC versions](https://www.nexusmods.com/fallout4/mods/44235?tab=description) (Standard and No Stat Changes, with and without AWKCR) 1.0.0, 1.1.1, Atom Cats CPAO patch 1.0.0, Institute Power Armor Replacer 1.0.1 | Institute Power Armor Replacer 1.0.0
 

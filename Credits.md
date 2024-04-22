@@ -45,7 +45,7 @@ If you enjoy playing with these mods, please endorse them!
 * TheFirstEnD for [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)
 * Scail for [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)
 * Mogomra for [Mogomra's Power Armor Mods](https://www.nexusmods.com/fallout4/mods/26052)
-* Otellino for [America Rising - A Tale of the Enclave](https://www.nexusmods.com/fallout4/mods/23923)
+* Otellino for [America Rising - A Tale of the Enclave](https://www.nexusmods.com/fallout4/mods/23923) and [America Rising 2 - Legacy of the Enclave](https://www.nexusmods.com/fallout4/mods/75767)
 * Pinedog for [T 65 Power Armor - East Brotherhood of Steel Paint](https://www.nexusmods.com/fallout4/mods/69532) and [Ultracite Power Armor - East Brotherhood of Steel Paint](https://www.nexusmods.com/fallout4/mods/69319)
 
 # Tools
