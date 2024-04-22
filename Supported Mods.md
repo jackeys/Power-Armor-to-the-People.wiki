@@ -27,7 +27,7 @@ Power Armor Set                                                                 
 [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                        | 1.0.2 (ESP or ESL)                                  | ESL Lite
 [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)                      | 2.2                                                 |
 [Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)            | 1.2                                                 |
-[Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)           | 1.1                                                 |
+[Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)           | 1.1, 1.2, 1.3                                       | ESPFE-BA2
 [Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)          | 1.5                                                 |
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)          | 1.1                                                 |
 [Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                       | 1.0                                                 | 
