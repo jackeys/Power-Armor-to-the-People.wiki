@@ -29,6 +29,10 @@ If the game crashes right when loading a game, or consistently with a certain ar
 
 Note that there are many potential issues that can cause crashes in both mods and the base game. If you are using all known compatible versions from the Supported Mods page, chances are that the issue is not with Power Armor to the People. There are other mods that can help with the stability of your game, such as [Buffout 4](https://www.nexusmods.com/fallout4/mods/47359) and [Unofficial Fallout 4 Patch](https://www.nexusmods.com/fallout4/mods/4598).
 
+# Mod Configuration Menu (MCM) Settings Won't Save
+
+You need to enable loose files in Fallout4Custom.ini for the MCM settings to save. You can see instructions on how to do that on the [NexusMods wiki page for installing Fallout 4 mods](https://wiki.nexusmods.com/index.php/Fallout_4_Mod_Installation#How_To_Enable_Fallout_4_Mods).
+
 # Reporting Issues
 
 If you are still experiencing an issue that could not be solved using the steps on this page, feel free to [open a bug](https://www.nexusmods.com/fallout4/mods/50819?tab=bugs). The following information can be very helpful in aiding the investigation:
