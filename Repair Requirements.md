@@ -12,11 +12,11 @@ Civilian applications of power armor are less sophisticated and do not require a
 
 Power armor that has been improvised, with scrap metal used as armor plating, requires skill as an armorer but is crude enough to not require any scientific knowledge.
 
-Power Armor Set         | Perks Required | First Level Repair is Possible
------------------------ | -------------- | ------------------------------
-Raider Power Armor      | Armorer 1      | 2
-Horse Power Armor       | Armorer 2      | 13
-Overboss Power Armor    | Armorer 3      | 25
+Power Armor Set                                 | Perks Required | First Level Repair is Possible
+----------------------------------------------- | -------------- | ------------------------------
+Raider Power Armor                              | Armorer 1      | 2
+Horse Power Armor, Cagebreaker Power Armor      | Armorer 2      | 13
+Overboss Power Armor                            | Armorer 3      | 25
 
 # Standard Power Armor
 
@@ -26,8 +26,8 @@ Power Armor Set                                                                 
 ------------------------------------------------------------------------------- | --------------------- | ------------------------------
 T-45, T-49, Tribal Power Armor, Children of Atom Power Armor, Medic Power Armor | Armorer 1, Science! 1 | 3
 T-51, T-51c, Hellcat, Settler Vigilante, Red Shift                              | Armorer 2, Science! 1 | 13
-T-60, Institute, Combat Power Armor, CC-00, SE-01                               | Armorer 2, Science! 2 | 17
-Vault-Tec, Midwest, Spartan Battle Suit, TES-51                                 | Armorer 3, Science! 2 | 25
+T-60, Institute, Combat Power Armor, CC-00, SE-01, T-53                         | Armorer 2, Science! 2 | 17
+Vault-Tec, Midwest, Spartan Battle Suit, TES-51, Soviet Power Armor             | Armorer 3, Science! 2 | 25
 T-65, Liberty Power Armor, Synth Power Armor                                    | Armorer 3, Science! 3 | 28
 Ultracite Power Armor                                                           | Armorer 4, Science! 4 | 41
 
