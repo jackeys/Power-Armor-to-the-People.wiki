@@ -64,6 +64,7 @@ Gunners vs Minutemen (Creation Club)                                            
 [Stuff of Legend - Legendary Drop Overhaul](https://www.nexusmods.com/fallout4/mods/66551)| Adds legendary power armor mods to the possible drops from legendary robots and makes Stuff of Legend responsible for making power armor equipped by enemies legendary  | 1.0.0                     |
 [T 65 Power Armor - East Brotherhood of Steel Paint](https://www.nexusmods.com/fallout4/mods/69532) | Gives the Brotherhood of Steel the East Coast paint job instead of the Reclaimed paint job from the original mod | 1.1                    |
 [Ultracite Power Armor - East Brotherhood of Steel Paint](https://www.nexusmods.com/fallout4/mods/69319) | Gives the Brotherhood of Steel the East Coast paint job instead of the green paint job from the original mod | 1.1                    |
+[T-65 Power Armor - Gunner Paint](https://www.nexusmods.com/fallout4/mods/76117) | Gives Gunners a custom paint job instead of the default paint from the original mod | 1.0
 
 * Raider Power Armor Chop Shop is a standalone mod that only includes the power armor changes from Raider Overhaul, which has much broader changes to raiders. Choose only one of these mods to install.
 
