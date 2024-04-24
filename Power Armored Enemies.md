@@ -10,7 +10,7 @@ Raiders use scavenged sets of mismatched power armor that they have modified for
 Level | Power Armor Set
 ----- | ---------------
 11    | Raider Power Armor, Excavator Power Armor, T-45, Tribal Power Armor, Cagebreaker Power Armor
-18    | T-51*
+18    | T-51*, T-47R (rare)
 25    | T-60*, Horse Power Armor (very rare)
 32    | X-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor*
 39    | T-65 (rare)
@@ -36,8 +36,8 @@ Gunners have access to an array of military power armor sets (including some fro
 
 Level | Power Armor Set                                                               | Enemy Type
 ----- | ----------------------------------------------------------------------------- | ----------
-18    | T-45, T-51, T-51c, Hellcat                                                    | All Gunners
-25    | T-60,  Enclave X-02, SE-01                                                    | All Gunners
+18    | T-45, T-51, T-51c, Hellcat, T-47R                                             | All Gunners
+25    | T-60, Enclave X-02, SE-01                                                     | All Gunners
 29    | Vault-Tec Power Armor                                                         | Gunners in/around Vaults 75 and 95
 32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03, Enclave Power Armor           | Legendary Gunners and Gunner Commanders
 39    | T-65, Tesla T-60*                                                             | Legendary Gunners and Gunner Commanders
@@ -66,6 +66,7 @@ Level | Power Armor Set                                                | Rank
 --    | Tesla T-60*                                                    | Paladin and higher*
 --    | Classic Advanced Power Armor                                   | Elder
 --    | Enclave X-02*                                                  | Knight and higher*
+18*   | T-47R                                                          | Knight and higher*
 25*   | SE-01                                                          | Knight and higher*
 29*   | Midwest Power Armor Evolution                                  | Knight and higher*
 32*   | X-01*, Hellfire (CC), Hellfire X-03*, Enclave Power Armor      | Paladin and higher*
@@ -108,7 +109,7 @@ As the Minutemen grow in size and power, they are able to reclaim a few power ar
 Level | Power Armor Set      
 ----- | ---------------------
 11    | T-45                 
-18    | T-51*                
+18    | T-51*, T-47R (Rare)               
 25    | T-60*                
 32    | X-01* (Rare)
 39    | T-65 (Rare)
