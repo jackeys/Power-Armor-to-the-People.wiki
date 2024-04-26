@@ -25,6 +25,7 @@ If you enjoy playing with these mods, please endorse them!
 * VISaberToothIV for [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)
 * tumbajamba and RedLeviathan for [Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969) and [Cagebreaker Power Armor](https://www.nexusmods.com/fallout4/mods/68602)
 * tumbajamba and azrael_wtf for the [Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)
+* pinedog for [T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)
 * ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)
 
 # Other Patches

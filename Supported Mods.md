@@ -32,6 +32,7 @@ Power Armor Set                                                                 
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)          | 1.1                                                 |
 [Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                       | 1.0                                                 | 
 [Tumbajamba's Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)          | 1.1                                                 |
+[T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)                        | 1.1                                                 |
 
 ## Creation Club
 
