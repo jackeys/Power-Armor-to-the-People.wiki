@@ -4,6 +4,8 @@ Power Armor Set               | Location                                       |
 ----------------------------- | ---------------------------------------------- | ----------------------------- | ------
 T-49                          | The Collector - Traveling                      | None                          | Single set, guaranteed
 Institute Power Armor         | The Institute - Requisitions                   | Allied with The Institute     | Uncommon - *Can be legendary*
+T-47R                         | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 14  | Uncommon
+T-47R                         | Atom Cats Garage                               | Level 14                      | Rare
 T-51c                         | Atom Cats Garage                               | Level 14                      | Uncommon
 Hellcat                       | Atom Cats Garage                               | Level 14                      | Uncommon
 Enclave X-02                  | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
