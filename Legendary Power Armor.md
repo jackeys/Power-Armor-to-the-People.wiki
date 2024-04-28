@@ -85,14 +85,14 @@ Some power armor sets have a chance to be sold as legendary items from vendors. 
 
 Legendary items from the following power armor sets can be found for purchase:
 
-Level | Power Armor Set                              | Vendor Location
------ | -------------------------------------------- | ---------------
-1     | Institute Power Armor                        | The Institute - Requisitions
-1     | T-49                                         | The Collector - Traveling
-21    | Red Shift Power Armor, Horse Power Armor*    | The Collector - Traveling
-25    | Vault-Tec Power Armor                        | Vault 81 - The Depot
-28    | Soviet Power Armor                           | The Collector - Traveling
-35    | Liberty Power Armor                          | The Collector - Traveling
+Level | Power Armor Set                                                   | Vendor Location
+----- | ----------------------------------------------------------------- | ---------------
+1     | Institute Power Armor                                             | The Institute - Requisitions
+1     | T-49                                                              | The Collector - Traveling
+21    | Red Shift Power Armor, T-47R Quantum Steel, Horse Power Armor*    | The Collector - Traveling
+25    | Vault-Tec Power Armor                                             | Vault 81 - The Depot
+28    | Soviet Power Armor                                                | The Collector - Traveling
+35    | Liberty Power Armor                                               | The Collector - Traveling
 
 See the [Vendors](Vendors) section for more details.
 
