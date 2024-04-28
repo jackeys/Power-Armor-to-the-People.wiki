@@ -20,7 +20,6 @@
 ## Bug Fixes
 
 * Fixed an issue where the Unfinished Prototype unique torso would be both found in the world and available to purchase if the setting to enable all uniques regardless of installed mods was used while Select Power Armor was installed
-* 
 
 ## Cosmetic Changes
 
