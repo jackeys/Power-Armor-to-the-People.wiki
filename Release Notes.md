@@ -1,3 +1,31 @@
+# 2.8.0
+
+## Power Armor Sets
+
+* Tumbajamba's Spartan Battle Suit is now supported
+  * Sets can be worn by Rust Devils, who now have configurable power armor spawn rates in the Mod Configuration Menu
+  * Legendary T-47R is available as a legendary drop, and unique pieces of the set can rarely be found for sale with legendary effects from The Collector
+  * A unique torso, Oppenheimer's Elegy, can be found inside the Fort Hagen Satellite Array (Automatron required)
+* pinedog's T-47R is now supported
+  * Sets with appropriate paint jobs can be worn by Raiders, Gunners, and the Brotherhood of Steel
+  * Legendary T-47R is available as a legendary drop, and unique pieces of the set can rarely be found for sale with legendary effects from The Collector
+  * Rarely available to purchase from the Atom Cats and Brotherhood of Steel
+  * A unique arm, Sustenance, can be found at the Mass Fusion Containment Shed
+
+## Patches
+
+* Added support for Pinedog's T-65 Gunner paint mod
+* Added a patch to resolve a minor conflict between America Rising 2 and the Settler Vigilante patch
+
+## Bug Fixes
+
+* Fixed an issue where the Unfinished Prototype unique torso would be both found in the world and available to purchase if the setting to enable all uniques regardless of installed mods was used while Select Power Armor was installed
+* 
+
+## Cosmetic Changes
+
+* Gunners who wear Classic Advanced Power Armor now use a military paint job
+
 # 2.7.0
 
 ## Power Armor Sets
