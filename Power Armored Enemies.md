@@ -168,15 +168,15 @@ Level | Power Armor Set
 36    | X-01 Tesla*
 
 * Tesla T-60 from Automatron is not included by default, keeping it as a unique set, but this can be configured using MCM
-* Tesla T-45, T-51, and X-01 are only available if a patch that adds tesla coils for them is available
+* Tesla T-45, T-51, and X-01 are only available if a patch that adds tesla coils for them is used
 * If a patch adds an alternative style of tesla coils for the Tesla T-60, it will be included by default
 
 ## Spawn Rates
 
 Enemy                  | Spawn Rate | Level Scaling Range
 ---------------------- | ---------- | -------------------
-Rust Devils            | 7-10%      | 32-39
-Legendary Rust Devils  | 22%-30%    | 32-39
+Rust Devils            | 5-10%      | 11-39
+Legendary Rust Devils  | 15%-30%    | 11-39
 
 # Vault 81
 A small number of Vault-Tec Power Armor suits were available within the Vault 81 armory and are worn by Vault 81 guards.

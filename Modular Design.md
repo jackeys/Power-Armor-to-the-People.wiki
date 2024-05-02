@@ -8,15 +8,26 @@ The scripts that come with Power Armor to the People should be used for injectio
 
 # Power Armor Sets
 
-The changes required to give power armor to enemies are included in the core, with leveled lists set up to include power armor sets from the base game. Each patch then uses script injection (`PAttP:InjectItemIntoPAttPLeveledList`) to add items to these lists.
+The changes required to give power armor to enemies are included in the core, with leveled lists set up to include power armor sets from the base game. Each patch then uses script injection (`PAttP:InjectItemsIntoPAttPLeveledLists`) to add items to these lists.
 
 ## Excavator Power Armor Mixed Sets
 
-The Raider enhancement for Excavator Power Armor only works with [certain types of power armor without clipping](Excavator%20Raider%20Compatible%20Pieces). To allow for sets of mixed power armor to be used by Raiders, the leveled lists for every piece that can go with the Raider version of the Excavator Power Armor are in the core module. Each patch then uses script injection (`PAttP:InjectItemIntoPAttPLeveledList`) to add items to these lists. If a user does not have the Excavator Power Armor patch installed, these lists won't get used, but this method means that none of the other patches have to care whether the Excavator Power Armor patch is installed or not.
+The Raider enhancement for Excavator Power Armor only works with [certain types of power armor without clipping](Excavator%20Raider%20Compatible%20Pieces). To allow for sets of mixed power armor to be used by Raiders, the leveled lists for every piece that can go with the Raider version of the Excavator Power Armor are in the core module. Each patch then uses script injection (`PAttP:InjectItemsIntoPAttPLeveledLists`) to add items to these lists. If a user does not have the Excavator Power Armor patch installed, these lists won't get used, but this method means that none of the other patches have to care whether the Excavator Power Armor patch is installed or not.
+
+## Sets for Factions That Only Use Power Armor from Mods
+Some factions, like the Rust Devils, don't have any power armor by default. Since all of their power armor is added by configuration or the addition of other mods, the level that power armored enemies should be available isn't known.
+
+To handle this, the leveled actors are injected only at the level of a power armor set being added for the faction. This is managed in `Power Armor to the People.esp`, which must have three forms registered in `PAttP:InjectionManager` to support it:
+
+1. A leveled actor that contains the tiers of possible power armored enemies (`ActorToInject`)
+2. A leveled actor that is left empty and will be injected into, which should be used by the actor templates that will spawn power armored enemies (`Destination`)
+3. The leveled item that should act as a trigger to inject `ActorToInject` into `Destination` (`InjectionTrigger`)
+
+The `InjectionTrigger` is expected to be a power armor set that is used by the actors in `ActorToInject`, as the purpose of this is to make an actor available at the same level their power armor is so they don't end up with a power armor frame and no armor pieces.
 
 # Vendors
 
-The core Power Armor to the People module injects a few leveled lists into appropriate vendor inventories (using `PAttP:InjectItemIntoExternalLeveledList`). These injections are never automatically reverted. Other patches can then inject into these leveled lists (using `PAttP:InjectItemIntoPAttPLeveledList`), enabling re-injection after an update or configuration change without reverting the vendor lists in the base game. This provides flexibility without causing issues for other mods that inject items into vendor inventories.
+The core Power Armor to the People module injects a few leveled lists into appropriate vendor inventories (using `PAttP:InjectItemIntoExternalLeveledList`). These injections are never automatically reverted. Other patches can then inject into these leveled lists (using `PAttP:InjectItemsIntoPAttPLeveledLists`), enabling re-injection after an update or configuration change without reverting the vendor lists in the base game. This provides flexibility without causing issues for other mods that inject items into vendor inventories.
 
 # Legendary Power Armor Tiers
 
