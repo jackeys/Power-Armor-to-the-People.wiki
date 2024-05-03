@@ -15,7 +15,7 @@ Power Armor Set                                                                 
 [T-65](https://www.nexusmods.com/fallout4/mods/49922)                                     | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
 [T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                    | 1.1                                                 |
 [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                    | 3.3.0                                               |
-[Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)             | 1.6 (ESP or ESL)                                    |
+[Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)             | 1.6 (ESP or ESL), Overhaul 1.1                      |
 [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)            | 1.2                                                 |
 [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                    | 1.1                                                 |
 [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1, 1.2                                            | 1.0
@@ -92,6 +92,7 @@ Mod                                                                             
 [America Rising 2 - Legacy of the Enclave](https://www.nexusmods.com/fallout4/mods/75767) | Allows Settler Vigilante and America Rising random encounters to co-exist | 1.1.0 |
 [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)| Distributes the newly added power armor to the Brotherhood of Steel based on rank | 1.0, AWKCR 8.6.0 Replacer |
 [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)*                  | Keeps the armor protection and health of power armor consistent with these changes | 1.4, [Merged DLC versions](https://www.nexusmods.com/fallout4/mods/44235?tab=description) (Standard and No Stat Changes, with and without AWKCR) 1.0.0, 1.1.1, Atom Cats CPAO patch 1.0.0, Institute Power Armor Replacer 1.0.1 | Institute Power Armor Replacer 1.0.0
+[Classic Advance Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/50586)     | Fixes missing forms when using the overhaul, adjusts the levels the power armor is available to match the rebalance changes | 1.1
 
 ## Some Assembly Required
 
