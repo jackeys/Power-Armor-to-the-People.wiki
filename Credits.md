@@ -23,7 +23,7 @@ If you enjoy playing with these mods, please endorse them!
 * EdibleGrenade12 for [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437) and [Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)
 * neeher for [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)
 * VISaberToothIV for [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)
-* tumbajamba and RedLeviathan for [Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969) and [Cagebreaker Power Armor](https://www.nexusmods.com/fallout4/mods/68602)
+* tumbajamba and RedLeviathan for [Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969), [Cagebreaker Power Armor](https://www.nexusmods.com/fallout4/mods/68602), and [NightHawk Power Armor (Combat Power Armor Redux)](https://www.nexusmods.com/fallout4/mods/66961)
 * tumbajamba and azrael_wtf for the [Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)
 * pinedog for [T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)
 * ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)

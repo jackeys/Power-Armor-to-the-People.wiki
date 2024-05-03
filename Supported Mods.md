@@ -8,32 +8,33 @@ A **known compatible version** is one that has been tested and is known to be co
 
 Power Armor Set                                                                           | Known Compatible Versions                           | Known Incompatible Versions
 ----------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------
-[Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                             | 0.401 (ESP)                                         |
-[Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                            | 0.126, 0.2 (ESP), 0.21 (ESP)                        | ESL
-[Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                    | Original mod, Some Assembly Required Replacer 1.0.1 | Some Assembly Required Replacer 1.0, Institute Power Armor Redistributed Replacer
-[Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                    | 1.3.0 (ESP or ESL)                                  |
-[T-65](https://www.nexusmods.com/fallout4/mods/49922)                                     | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
-[T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                    | 1.1                                                 |
-[Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                    | 3.3.0                                               |
-[Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)             | 1.6 (ESP or ESL), Overhaul 1.1                      |
-[Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)            | 1.2                                                 |
-[Midwest Power Armor Revolution](https://www.nexusmods.com/fallout4/mods/79341)           | 1.0 (ESP or ESL)                                    | 
-[Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                    | 1.1                                                 |
-[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                      | 1.1, 1.2                                            | 1.0
-[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)     | 1.21, 1.3                                           |
-[Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)            | 1.0                                                 |
-[Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                    | 1.0 (ESP or ESL)                                    |
-[Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                      | 1.0                                                 |
-[Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                      | 1.0                                                 |
-[SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                        | 1.0.2 (ESP or ESL)                                  | ESL Lite
-[Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)                      | 2.2                                                 |
-[Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)            | 1.2                                                 |
-[Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)           | 1.1, 1.2, 1.3                                       | ESPFE-BA2
-[Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)          | 1.5                                                 |
-[T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)          | 1.1                                                 |
-[Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                       | 1.0                                                 | 
-[Tumbajamba's Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)          | 1.1                                                 |
-[T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)                        | 1.1                                                 |
+[Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                                       | 0.401 (ESP)                                         |
+[Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                                      | 0.126, 0.2 (ESP), 0.21 (ESP)                        | ESL
+[Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                              | Original mod, Some Assembly Required Replacer 1.0.1 | Some Assembly Required Replacer 1.0, Institute Power Armor Redistributed Replacer
+[Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                              | 1.3.0 (ESP or ESL)                                  |
+[T-65](https://www.nexusmods.com/fallout4/mods/49922)                                               | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
+[T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                              | 1.1                                                 |
+[Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                              | 3.3.0                                               |
+[Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)                       | 1.6 (ESP or ESL), Overhaul 1.1                      |
+[Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121)                      | 1.2                                                 |
+[Midwest Power Armor Revolution](https://www.nexusmods.com/fallout4/mods/79341)                     | 1.0 (ESP or ESL)                                    | 
+[Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                              | 1.1                                                 |
+[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                                | 1.1, 1.2                                            | 1.0
+[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)               | 1.21, 1.3                                           |
+[Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)                      | 1.0                                                 |
+[Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                              | 1.0 (ESP or ESL)                                    |
+[Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                                | 1.0                                                 |
+[Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                                | 1.0                                                 |
+[SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                                  | 1.0.2 (ESP or ESL)                                  | ESL Lite
+[Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)                                | 2.2                                                 |
+[Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)                      | 1.2                                                 |
+[Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)                     | 1.1, 1.2, 1.3                                       | ESPFE-BA2
+[Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)                    | 1.5                                                 |
+[Tumbajamba's Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)                    | 1.1                                                 |
+[NightHawk Power Armor (Combat Power Armor Redux)](https://www.nexusmods.com/fallout4/mods/66961)   | 1.0                                                 |
+[T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)                    | 1.1                                                 |
+[Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                                 | 1.0                                                 | 
+[T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)                                  | 1.1                                                 |
 
 ## Creation Club
 
