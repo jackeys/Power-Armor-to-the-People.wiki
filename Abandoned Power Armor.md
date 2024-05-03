@@ -2,22 +2,27 @@ Most power armor mods add a way to get a full set of the power armor right from 
 
 **Note:** This feature does not affect Creation Club power armor, since they come with a quest to retrieve them and cost real money. I personally use [Creation Club Delayed](https://www.nexusmods.com/fallout4/mods/42753) to offset this (thanks to jsalex for pointing this out).
 
-Location                                       | Power Armor Set       | Condition                        | Requirements
----------------------------------------------- | ------------------    | -------------------------------- | ------------
-Thicket Excavations                            | Excavator Power Armor | Partial                          | None
-Quincy Quarries                                | Excavator Power Armor | Partial                          | None
-National Guard Training Yard - Armory          | T-51C                 | Partial or Full Set              | Master Locksmith, Expert Hacking, or finding terminal
-Bunker West of Glowing Sea Vertibird Wreckage* | Leveled Enclave Set   | Full Set                         | Master Hacking
-Containment Storage Corridor in Sentinel Site* | Leveled Enclave Set   | Full Set                         | Master Locksmith
-Bomb Room in Sentinel Site                     | Liberty Power Armor   | Full Set                         | Master Hacking, side with Brotherhood of Steel
-Enclave Hideout near Boston Airport*           | Leveled Enclave Set   | Two partial sets and spare parts | Master Locksmith
-Vault 75                                       | Vault-Tec Power Armor | Arm Only                         | None
-Vault 95                                       | Vault-Tec Power Armor | Leg Only                         | None
-Below Yangtze                                  | Red Shift Power Armor | Partial, No Frame                | None
-Mass Pike Interchange                          | Gunner Commander Set  | Full                             | None
-Bradburton Overpass                            | Gunner Commander Set  | Full                             | None
-Basement northwest of Nahant Police Department*| SE-01                 | Full                             | Master Locksmith
-Lexington Maintenance Tunnels*                 | Leveled Communist Set | Full*                            | Master Locksmith
+Location                                       | Power Armor Set                 | Condition                        | Requirements
+---------------------------------------------- | ------------------------------- | -------------------------------- | ------------
+Thicket Excavations                            | Excavator Power Armor           | Partial                          | None
+Quincy Quarries                                | Excavator Power Armor           | Partial                          | None
+National Guard Training Yard - Armory          | T-51C                           | Partial or Full Set              | Master Locksmith, Expert Hacking, or finding terminal
+Bunker West of Glowing Sea Vertibird Wreckage* | Leveled Enclave Set             | Full Set                         | Master Hacking
+Containment Storage Corridor in Sentinel Site* | Leveled Enclave Set             | Full Set                         | Master Locksmith
+Bomb Room in Sentinel Site                     | Liberty Power Armor             | Full Set                         | Master Hacking, side with Brotherhood of Steel
+Enclave Hideout near Boston Airport*           | Leveled Enclave Set             | Two partial sets and spare parts | Master Locksmith
+Vault 75                                       | Vault-Tec Power Armor           | Arm Only                         | None
+Vault 95                                       | Vault-Tec Power Armor           | Leg Only                         | None
+Below Yangtze                                  | Red Shift Power Armor           | Partial, No Frame                | None
+Mass Pike Interchange                          | Gunner Commander Set            | Full                             | None
+Bradburton Overpass                            | Gunner Commander Set            | Full                             | None
+Basement northwest of Nahant Police Department*| SE-01                           | Full                             | Master Locksmith
+Lexington Maintenance Tunnels*                 | Leveled Communist Set           | Full*                            | Master Locksmith
+Airport Warehouse at Boston Airport*           | Midwest Power Armor Revolution  | Full, alternate helm             | Master Locksmith
+Abandoned Shack                                | T-47R Quantum Steel             | Helm Only                        | None
+Church in the Quincy Ruins                     | T-47R Quantum Steel             | Arms Only                        | None
+Sentinel Site                                  | T-47R Quantum Steel             | Torso Only                       | None
+FEV Lab                                        | T-47R Quantum Steel             | Legs Only                        | None
 
 * There is a configuration setting to permanently restore the power armor placement from the original mods, in which case the above table does not apply. For power armor sets that were replaced with a unique enemy, this may mean the unique enemy will show up regardless of player level.
 * The bunker west of the Glowing Sea Vertibird Wreckage is added by the Hellfire X-03 mod, and is only available if that mod is installed
@@ -25,6 +30,7 @@ Lexington Maintenance Tunnels*                 | Leveled Communist Set | Full*  
 * The Enclave hideout near the Boston Airport is added by the Enclave Power Armor mod, and is only available if that mod is installed
 * The basement northwest of Nahant Police Department is added by the SE-01 Power Armor mod, and is only available if that mod is installed
 * The Lexington Maintenance Tunnels are added by the Soviet Power Armor mod
+* The Airport Warehouse is added by the Midwest Power Armor Revolution mod
 
 All of these power armor locations, as well as the optional changes mentioned below, can be viewed on the [Power Armor Location Map](Map).
 
