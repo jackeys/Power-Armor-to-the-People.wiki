@@ -53,7 +53,7 @@ Level | Power Armor Set
 7     | T-45, Tribal Power Armor
 14    | T-51, T-51c, Hellcat, T-47R
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution, SE-01, Submersible Power Armor Redux
-28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*, Enclave Power Armor, Synth Power Armor, Spartan Battle Suit
+28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*, Enclave Power Armor, Synth Power Armor, Spartan Battle Suit, Midwest Power Armor Revolution
 35    | T-65, X-02 (Black Devil)
 42    | Classic Advanced Power Armor, Ultracite
 

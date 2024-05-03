@@ -58,20 +58,21 @@ Legendary Gunners | 30%-60%    | 18-39
 # Brotherhood of Steel
 The Brotherhood of Steel have made it their mission to reclaim and repair pre-war technology. They have also reclaimed technology created by the Enclave from the Capitol Wasteland. All power armor sets reclaimed by the Brotherhood of Steel are painted to allow for immediate recognition.
 
-Level | Power Armor Set                                                | Rank
------ | -------------------------------------------------------------- | ------------
---    | T-45                                                           | Knight*
---    | T-51                                                           | Knight Captain*
---    | T-60                                                           | Paladin and higher*
---    | Tesla T-60*                                                    | Paladin and higher*
---    | Classic Advanced Power Armor                                   | Elder
---    | Enclave X-02*                                                  | Knight and higher*
-18*   | T-47R                                                          | Knight and higher*
-25*   | SE-01                                                          | Knight and higher*
-29*   | Midwest Power Armor Evolution                                  | Knight and higher*
-32*   | X-01*, Hellfire (CC), Hellfire X-03*, Enclave Power Armor      | Paladin and higher*
-39*   | T-65                                                           | Paladin and higher*
-46*   | Ultracite Power Armor, X-02 (Black Devil)                      | Paladin and higher*
+Level | Power Armor Set                                                                                | Rank
+----- | ---------------------------------------------------------------------------------------------- | ------------
+--    | T-45                                                                                           | Knight*
+--    | T-51                                                                                           | Knight Captain*
+--    | T-60                                                                                           | Paladin and higher*
+--    | Tesla T-60*                                                                                    | Paladin and higher*
+--    | Classic Advanced Power Armor                                                                   | Elder
+--    | Enclave X-02*                                                                                  | Knight and higher*
+18*   | T-47R                                                                                          | Knight and higher*
+25*   | SE-01                                                                                          | Knight and higher*
+29*   | Midwest Power Armor Evolution                                                                  | Knight and higher*
+32*   | Midwest Power Armor Revolution                                                                 | Knight and higher*
+32*   | X-01*, Hellfire (CC), Hellfire X-03*, Enclave Power Armor                                      | Paladin and higher*
+39*   | T-65                                                                                           | Paladin and higher*
+46*   | Ultracite Power Armor, X-02 (Black Devil)                                                      | Paladin and higher*
 
 * By default, the Brotherhood of Steel can use all power armor sets regardless of level - this can be configured in MCM
 * With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies

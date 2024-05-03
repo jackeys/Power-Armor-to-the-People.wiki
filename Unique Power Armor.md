@@ -49,6 +49,7 @@ Camaraderie                  | Soviet Power Armor (X-01)    | Right Leg  | If yo
 * Heavy Metal will also compensate for half the weight of the first 5 mini-nukes and 10 missiles in Survival Mode by default - this can be configured using MCM if you use a mod that disables ammo weight in Survival Mode
 * If you have more than one X-02 power armor mod installed, Fleetfoot will be whichever patch is lower in your load order
 * If you have more than one Hellfire power armor mod installed, Heavy Metal will be whichever patch is lower in your load order
+* If you have more than one Midwest power armor mod installed, Electromagnetic Recycler will be whichever patch is lower in your load order
 * Unfinished Prototype, Ashur's Arm, and True American are available from [The Collector](Vendors) if the configuration setting to add all unique effects regardless of installed mods is used
 * Cryogenerator can be configured using MCM to remove the need for an equipped cryo weapon (any weapon that uses cryo cells for ammo) or to change the limit on when it stops generating new cryo cells
 
