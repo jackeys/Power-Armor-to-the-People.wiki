@@ -14,7 +14,9 @@ Horse Power Armor*            | The Collector - Traveling                      |
 Red Shift Power Armor         | The Collector - Traveling                      | Level 21                      | Uncommon - *Can be legendary*
 SE-01                         | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
 SE-01                         | Atom Cats Garage                               | Level 21                      | Rare
+Combat/Nighthawk Power Armor  | Atom Cats Garage                               | Level 21                      | Uncommon
 Midwest Power Armor Evolution | The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 25  | Uncommon
+Midwest Power Armor Revolution| The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 28  | Uncommon
 Vault-Tec Power Armor         | Vault 81 - The Depot                           | Level 25                      | Rare - *Can be legendary*
 Soviet Power Armor            | The Collector - Traveling                      | Level 28                      | Uncommon - *Can be legendary*
 X-01                          | The Prydwen - Proctor Teagan*                  | Promoted to Paladin, Level 28 | Uncommon
