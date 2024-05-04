@@ -24,7 +24,7 @@ If you enjoy playing with these mods, please endorse them!
 * neeher for [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)
 * VISaberToothIV for [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)
 * tumbajamba and RedLeviathan for [Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969), [Cagebreaker Power Armor](https://www.nexusmods.com/fallout4/mods/68602), and [NightHawk Power Armor (Combat Power Armor Redux)](https://www.nexusmods.com/fallout4/mods/66961)
-* tumbajamba and azrael_wtf for the [Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)
+* tumbajamba and azrael_wtf for the [Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912) and [Combat Power Armor](https://www.nexusmods.com/fallout4/mods/7841)
 * pinedog for [T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)
 * ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)
 
