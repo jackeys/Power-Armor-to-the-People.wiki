@@ -52,6 +52,7 @@ If you enjoy playing with these mods, please endorse them!
 * EmeraldReign for [SuperAlloys](https://www.nexusmods.com/fallout4/mods/72925)
 * HonorableVista for [Visual Tesla Coils](https://www.nexusmods.com/fallout4/mods/58399)
 * SabutaiKhan for [Classic Advance Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/50586)
+* EdmondNoir for [Edmond's Power Armor Backpacks 2024](https://www.nexusmods.com/fallout4/mods/75900)
 
 # Tools
 
