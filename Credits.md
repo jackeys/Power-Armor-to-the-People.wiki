@@ -53,6 +53,7 @@ If you enjoy playing with these mods, please endorse them!
 * HonorableVista for [Visual Tesla Coils](https://www.nexusmods.com/fallout4/mods/58399)
 * SabutaiKhan for [Classic Advance Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/50586)
 * EdmondNoir for [Edmond's Power Armor Backpacks 2024](https://www.nexusmods.com/fallout4/mods/75900)
+* TheSymianPhysicist for [Power Armor Paints](https://www.nexusmods.com/fallout4/mods/69735)
 
 # Tools
 
