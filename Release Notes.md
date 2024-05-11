@@ -1,10 +1,49 @@
+# 2.9.0
+
+## Power Armor Sets
+
+* Tumbajamba's Combat Power Armor / RedLeviathan's Nighthawk Power Armor (Combat Power Armor Redux) are now supported
+  * Sets can be worn by Gunners
+  * Legendary Combat Power Armor is available as a legendary drop
+  * Occasionally available to purchase from the Atom Cats
+  * A unique arm, No Respite, can be found in the Gunner Plaza basement
+* NewerMind43's Midwest Power Armor Revolution is now supported
+  * Sets  can be worn by the Brotherhood of Steel
+  * Legendary Midwest Power Armor 
+  * Occasionally available to purchase from the Brotherhood of Steel
+  * A unique torso, Electromagnetic Recycler, can be found for sale by Proctor Teagan (only this or Midwest Power Armor Evolution will spawn, whichever is lower in your load order)
+
+## Power Armor Backpacks
+
+* With one of the supported power armor backpack mods, Gunners in power armor will rarely wear a backpack or side pouches
+* Added support for nutulator's T-60 Equipment
+* Added support for Edmond's Power Armor Backpacks 2024
+* Added support for UnclePips' Power Armor Pouches
+
+## Patches
+
+* Added support for TheSymianPhysicist's Power Armor Paints, providing another alternative to get paint jobs to unlock T-45, T-51, T-60, and X-01 for the Minutemen and the Brotherhood of Steel
+* Added support for Visual Tesla Coils, allowing Rust Devils to wear rusted power armor with tesla coils
+* Added a patch for the next-gen update that carries forward the new naming rules
+* Added support for Classic Advanced Power Armor Overhaul, addressing compatibility and adjusting the levels it's available to match X-01/X-02/X-03
+
+## User Interface Changes
+
+* Reorganized the mod installer to better categorize the patches available
+* Reorganized the mod configuration menu to better explain and group some of the options available
+* LL_FourPlay is no longer available in the installer if the next-gen update is chosen - it does not work with the next-gen version of F4SE
+
+## Bug Fixes
+
+* Fixed an issue where some legendary naming rules were missing from the Overboss No Chains MPAM patch
+
 # 2.8.0
 
 ## Power Armor Sets
 
 * Tumbajamba's Spartan Battle Suit is now supported
   * Sets can be worn by Rust Devils, who now have configurable power armor spawn rates in the Mod Configuration Menu
-  * Legendary T-47R is available as a legendary drop, and unique pieces of the set can rarely be found for sale with legendary effects from The Collector
+  * Legendary Spartan power armor is available as a legendary drop
   * A unique torso, Oppenheimer's Elegy, can be found inside the Fort Hagen Satellite Array (Automatron required)
 * pinedog's T-47R is now supported
   * Sets with appropriate paint jobs can be worn by Raiders, Gunners, and the Brotherhood of Steel
