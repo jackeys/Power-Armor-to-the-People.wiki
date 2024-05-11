@@ -72,7 +72,6 @@ Gunners vs Minutemen (Creation Club)                                            
 [T-60 Equipment](https://www.nexusmods.com/fallout4/mods/46546) | Addresses some compatibility issues and rarely gives Gunners in T-60 a backpack or grenade belt | 1.0
 [Edmond's Power Armor Backpacks 2024](https://www.nexusmods.com/fallout4/mods/75900) | Rarely gives Gunners in T-45, T-51, T-60, and X-01 backpacks and side pouches | 1.2
 [Power Armor Pouches](https://www.nexusmods.com/fallout4/mods/77562) | Rarely gives Gunners in T-45, T-51, T-60, and X-01 side pouches | 1.0
-[SuperAlloys](https://www.nexusmods.com/fallout4/mods/72925) (Cohesion) | Adds paint jobs for Minutemen and the Brotherhood of Steel and Tesla coils for the Rust Devils to make T-45, T-51, T-60, and X-01 available to all of them | 1.0 (Backpacks only, not abilities)
 [Visual Tesla Coils](https://www.nexusmods.com/fallout4/mods/58399) | Adds Tesla coils for the Rust Devils to make T-45, T-51, and X-01 available to them | 1.0
 [Power Armor Paints](https://www.nexusmods.com/fallout4/mods/69735) | Adds paint jobs for the Brotherhood of Steel and Minutemen so that both have access to T-45, T-51, T-60, and X-01 | 1.0
 
