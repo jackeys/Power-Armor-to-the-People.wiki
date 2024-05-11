@@ -9,7 +9,7 @@
   * A unique arm, No Respite, can be found in the Gunner Plaza basement
 * NewerMind43's Midwest Power Armor Revolution is now supported
   * Sets  can be worn by the Brotherhood of Steel
-  * Legendary Midwest Power Armor 
+  * Legendary Midwest Power Armor is available as a legendary drop
   * Occasionally available to purchase from the Brotherhood of Steel
   * A unique torso, Electromagnetic Recycler, can be found for sale by Proctor Teagan (only this or Midwest Power Armor Evolution will spawn, whichever is lower in your load order)
 
