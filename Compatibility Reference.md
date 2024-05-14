@@ -53,9 +53,19 @@ The follow list includes mods that have been specifically checked against Power 
 
 Gunner Outfit Extreme Overhaul changes the outfits worn by Gunners and nothing else. As such, it does not modify the same records as Power Armor to the People and there are no conflicts.
 
+## 4estGimp - Gunner Outfit Pack NPC LL Integration Update (Version .93)
+**Compatibility Overview:** Compatible
+
+No changes are made to NPCs, so no special accommodation is needed. It does rely on Gunner Outfit Pack - NPC Leveled List Integration, so make sure to use the Power Armor to the People patch for that.
+
 ## America Rising 2
 **Compatibility Overview:** Compatible
 
 America Rising 2 handles its own equipment and does not require Power Armor to the People to include additional power armor sets. It also does not conflict.
 
 If you are using the Power Armor to the People Settler Vigilante Power Armor patch, you need the America Rising 2 patch as well to ensure the random encounters from both mods can happen.
+
+## Power Armor Materials and Paints
+**Compatibility Overview:** Compatible
+
+Power Armor to the People does not alter the linings that Power Armor Materials and Paints does, and therefore they will work together. However, patches are not offered to make Power Armor Materials and Paints compatible with other mods that Power Armor to the People provides support for, such as T-60 Equipment, Edmond's Power Armor Backpacks, etc. If you need a patch to get Power Armor Materials and Paints to work with a mod that Power Armor to the People also has a patch for, these may not be compatible.
