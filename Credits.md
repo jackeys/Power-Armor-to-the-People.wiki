@@ -49,6 +49,7 @@ If you enjoy playing with these mods, please endorse them!
 * Otellino for [America Rising - A Tale of the Enclave](https://www.nexusmods.com/fallout4/mods/23923) and [America Rising 2 - Legacy of the Enclave](https://www.nexusmods.com/fallout4/mods/75767)
 * Pinedog for [T 65 Power Armor - East Brotherhood of Steel Paint](https://www.nexusmods.com/fallout4/mods/69532), [Ultracite Power Armor - East Brotherhood of Steel Paint](https://www.nexusmods.com/fallout4/mods/69319), and [T 65 Power Armor - Gunner Paint](https://www.nexusmods.com/fallout4/mods/76117)
 * Nutulator for [T-60 Equipment](https://www.nexusmods.com/fallout4/mods/46546)
+* EmeraldReign for [SuperAlloys](https://www.nexusmods.com/fallout4/mods/72925)
 * HonorableVista for [Visual Tesla Coils](https://www.nexusmods.com/fallout4/mods/58399)
 * SabutaiKhan for [Classic Advance Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/50586)
 * EdmondNoir for [Edmond's Power Armor Backpacks 2024](https://www.nexusmods.com/fallout4/mods/75900)
