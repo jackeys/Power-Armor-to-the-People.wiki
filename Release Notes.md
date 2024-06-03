@@ -1,3 +1,11 @@
+# 2.10.0
+
+## Patches
+
+* Added support for SuperAlloys Cohesion
+  * The Minutemen and Brotherhood of Steel can wear all base types of power armor using the provided paint jobs
+  * Rust Devils can wear rusty power armor with Tesla coils
+
 # 2.9.0
 
 ## Power Armor Sets
