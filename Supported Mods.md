@@ -10,7 +10,7 @@ Power Armor Set                                                                 
 ----------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------
 [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                                       | 0.401 (ESP)                                         |
 [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                                      | 0.126, 0.2 (ESP), 0.21 (ESP)                        | ESL
-[Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                              | Original mod, Some Assembly Required Replacer 1.0.1 | Some Assembly Required Replacer 1.0, Institute Power Armor Redistributed Replacer
+[Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                              | Original mod, Some Assembly Required Replacer 1.0.1, [HD Reboot](https://www.nexusmods.com/fallout4/mods/85947) Version 1 | Some Assembly Required Replacer 1.0, Institute Power Armor Redistributed Replacer
 [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                              | 1.3.0 (ESP or ESL)                                  |
 [T-65](https://www.nexusmods.com/fallout4/mods/49922)                                               | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
 [T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                              | 1.1                                                 |
@@ -99,6 +99,7 @@ Mod                                                                             
 [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)| Distributes the newly added power armor to the Brotherhood of Steel based on rank | 1.0, AWKCR 8.6.0 Replacer |
 [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)*                  | Keeps the armor protection and health of power armor consistent with these changes | 1.4, [Merged DLC versions](https://www.nexusmods.com/fallout4/mods/44235?tab=description) (Standard and No Stat Changes, with and without AWKCR) 1.0.0, 1.1.1, Atom Cats CPAO patch 1.0.0, Institute Power Armor Replacer 1.0.1 | Institute Power Armor Replacer 1.0.0
 [Classic Advance Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/50586)     | Fixes missing forms when using the overhaul, adjusts the levels the power armor is available to match the rebalance changes | 1.1
+[ITO institute Technology Overhaul Full - Version 2](https://www.nexusmods.com/fallout4/mods/86958) | Only needed if using the NPC Spawn changes. Allows NPCs from both mods to spawn and gives Synth Bulwarks the ability to wear any power armor available to the Institute in Power Armor to the People | 2.18
 
 ## Some Assembly Required
 
