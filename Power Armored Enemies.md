@@ -158,19 +158,21 @@ Trapper Bosses      | 10%-15%    | 25-39
 Legendary Trappers  | 20%-30%    | 25-39
 
 # Rust Devils
-The Rust Devils have improvised power armor that they have fashioned out of robot parts.
+The Rust Devils have improvised power armor that they have fashioned out of robot parts and anything they can electrify. They can also be found with construction power armor, used to assist in tearing apart and repurposing robots.
 
 Level | Power Armor Set
 ----- | -----------------------------
-15    | T-45 Tesla*
-22    | T-51 Tesla*
+15    | T-45 Tesla
+22    | T-51 Tesla
+25    | Construction Power Armor
 29    | T-60 Tesla*
 32    | Spartan Battle Suit
 36    | X-01 Tesla*
 
 * Tesla T-60 from Automatron is not included by default, keeping it as a unique set, but this can be configured using MCM
+  * If a patch adds an alternative style of tesla coils for the Tesla T-60, that alternative style will be included by default
+* X-01 Tesla is not included by default, but can be configured using MCM
 * Tesla T-45, T-51, and X-01 are only available if a patch that adds tesla coils for them is used
-* If a patch adds an alternative style of tesla coils for the Tesla T-60, it will be included by default
 
 ## Spawn Rates
 
