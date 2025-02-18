@@ -27,7 +27,7 @@ Power Armor Set                                                                 
 [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                                | 1.0                                                 |
 [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                                  | 1.0.2 (ESP or ESL)                                  | ESL Lite
 [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)                                | 2.2                                                 |
-[Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)                      | 1.2                                                 |
+[Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)                      | 1.2, [Vanillified] (https://www.nexusmods.com/fallout4/mods/88768) |
 [Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)                     | 1.1, 1.2, 1.3                                       | ESPFE-BA2
 [Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)                    | 1.5                                                 |
 [Tumbajamba's Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)                    | 1.1                                                 |
@@ -105,6 +105,14 @@ Mod                                                                             
 
 * Power Armor to the People has features that change [abandoned power armor](Abandoned%20Power%20Armor) and can add [perk requirements for repairing power armor](Repair%20Requirements) that perform similar functions, but there are no changes to durability or armor rating. If you want to use Some Assembly Required instead, it is recommended that you don't select the Abandoned Power Armor Changes patch from the Power Armor to the People installer.
 * Not all of the power armor sets currently patched in the Merged DLC version of Some Assembly Required have corresponding patches in Power Armor to the People and vice versa. The No Stat Change version is recommended to maintain balance between the sets.
+
+## Community Patches
+
+The following patches have been made by other members of the community and are not officially supported or included in the installer. Check those mod pages or ask those mod authors if there are concerns about compatibility with particular versions/mods or if support is required.
+
+* [Legendary Effect Overhaul (LEO)](https://www.nexusmods.com/fallout4/mods/91485)
+* [New Equipment Overhaul (NEO)](https://www.nexusmods.com/fallout4/mods/83120)
+* [Lunar Fallout Overhaul](https://www.nexusmods.com/fallout4/mods/88349)
 
 # No Patch Required
 
