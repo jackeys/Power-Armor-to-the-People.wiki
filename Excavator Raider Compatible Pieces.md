@@ -9,7 +9,6 @@ The Excavator Raider upgrade for the torso has very specific additions to each p
 
 # Arms
 * Excavator
-* Construction
 * T-47R (Right only)
 * T-51
 * X-03

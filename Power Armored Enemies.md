@@ -11,7 +11,7 @@ Level | Power Armor Set
 ----- | ---------------
 11    | Raider Power Armor, Excavator Power Armor, T-45, Tribal Power Armor, Cagebreaker Power Armor
 18    | T-51*, T-47R (rare)
-25    | T-60*, Horse Power Armor (very rare)
+25    | T-60*, Construction Power Armor, Horse Power Armor (very rare)
 32    | X-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor*
 39    | T-65 (rare)
 
@@ -131,7 +131,7 @@ Level | Power Armor Set
 ----- | ---------------
 11    | Excavator Power Armor, T-45
 18    | T-51*
-25    | T-60*
+25    | T-60*, Construction Power Armor
 32    | X-01 (rare, individual pieces only), X-03 (rare, individual pieces only)
 39    | T-65 (rare, individual pieces only - only arms and legs)
 
