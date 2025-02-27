@@ -34,15 +34,15 @@ Legendary Raiders | 25%-50%    | 21-39
 # Gunners
 Gunners have access to an array of military power armor sets (including some from Enclave defectors). They maintain and can partially upgrade their power armor for increased defense, and legendary Gunners and Gunner bosses will often have exclusive power armor sets or paint jobs.
 
-Level | Power Armor Set                                                               | Enemy Type
------ | ----------------------------------------------------------------------------- | ----------
-18    | T-45, T-51, T-51c, Hellcat, T-47R                                             | All Gunners
-25    | T-60, Enclave X-02, SE-01, Nighthawk/Combat Power Armor                       | All Gunners
-29    | Vault-Tec Power Armor                                                         | Gunners in/around Vaults 75 and 95
-32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03, Enclave Power Armor           | Legendary Gunners and Gunner Commanders
-39    | T-65, Tesla T-60*                                                             | Legendary Gunners and Gunner Commanders
-46    | Classic Advanced Power Armor, X-02 (Black Devil)                              | Legendary Gunners and Gunner Commanders
-50    | X-01 Tesla, Enclave X-02 Tesla, X-02 Tesla (Black Devil)                      | Legendary Gunners and Gunner Commanders
+Level | Power Armor Set                                                                                      | Enemy Type
+----- | ---------------------------------------------------------------------------------------------------- | ----------
+18    | T-45, T-51, T-51c, Hellcat, T-47R                                                                    | All Gunners
+25    | T-60, Enclave X-02, SE-01, Nighthawk/Combat Power Armor                                              | All Gunners
+29    | Vault-Tec Power Armor                                                                                | Gunners in/around Vaults 75 and 95
+32    | X-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03, Enclave Power Armor, Equalizer Power Armor           | Legendary Gunners and Gunner Commanders
+39    | T-65, Tesla T-60*                                                                                    | Legendary Gunners and Gunner Commanders
+46    | Classic Advanced Power Armor, X-02 (Black Devil)                                                     | Legendary Gunners and Gunner Commanders
+50    | X-01 Tesla, Enclave X-02 Tesla, X-02 Tesla (Black Devil)                                             | Legendary Gunners and Gunner Commanders
 
 * If the setting to give X-02 Creation Club to raiders is used, it will not be available to Gunners - the X02 Raider Power Armor mod replaces the standard set with a Raider version
 * Tesla T-60 requires the Automatron DLC, and is disabled by default
@@ -70,7 +70,7 @@ Level | Power Armor Set                                                         
 25*   | SE-01                                                                                          | Knight and higher*
 29*   | Midwest Power Armor Evolution                                                                  | Knight and higher*
 32*   | Midwest Power Armor Revolution                                                                 | Knight and higher*
-32*   | X-01*, Hellfire (CC), Hellfire X-03*, Enclave Power Armor                                      | Paladin and higher*
+32*   | X-01*, Hellfire (CC), Hellfire X-03*, Enclave Power Armor, Equalizer Power Armor               | Paladin and higher*
 39*   | T-65                                                                                           | Paladin and higher*
 46*   | Ultracite Power Armor, X-02 (Black Devil)                                                      | Paladin and higher*
 
