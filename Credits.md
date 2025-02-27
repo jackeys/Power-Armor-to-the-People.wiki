@@ -15,9 +15,13 @@ If you enjoy playing with these mods, please endorse them!
 
 # Dependencies
 
+* ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)
+
+# Power Armor Sets
+
 * Unoctium and DogtoothCG / Road to Liberty team for the [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017), [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251), and [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581) power armor sets
 * m150 for the [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)
-* newermind43 and Captain-Ultima for the [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804), [T-65](https://www.nexusmods.com/fallout4/mods/49922), [T-51c](https://www.nexusmods.com/fallout4/mods/17941), [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884), [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121), [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263), [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128), [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830), [Red Shift](https://www.nexusmods.com/fallout4/mods/46589), [Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566), [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228), and [Midwest Power Armor Revolution](https://www.nexusmods.com/fallout4/mods/79341) sets
+* newermind43 and Captain-Ultima for the [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804), [T-65](https://www.nexusmods.com/fallout4/mods/49922), [T-51c](https://www.nexusmods.com/fallout4/mods/17941), [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884), [Midwest Power Armor Evolution](https://www.nexusmods.com/fallout4/mods/33121), [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263), [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128), [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830), [Red Shift](https://www.nexusmods.com/fallout4/mods/46589), [Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566), [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228), [Midwest Power Armor Revolution](https://www.nexusmods.com/fallout4/mods/79341), and [Equalizer PA](https://www.nexusmods.com/fallout4/mods/90881) sets
 * 3nikhey for [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)
 * C1ph3rr for [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)
 * EdibleGrenade12 for [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437) and [Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)
@@ -25,8 +29,11 @@ If you enjoy playing with these mods, please endorse them!
 * VISaberToothIV for [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)
 * tumbajamba and RedLeviathan for [Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969), [Cagebreaker Power Armor](https://www.nexusmods.com/fallout4/mods/68602), and [NightHawk Power Armor (Combat Power Armor Redux)](https://www.nexusmods.com/fallout4/mods/66961)
 * tumbajamba and azrael_wtf for the [Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912) and [Combat Power Armor](https://www.nexusmods.com/fallout4/mods/7841)
+* tumbajamba and shreddah4 for [Tumbajamba's Brotherhood Armor Collection](https://www.nexusmods.com/fallout4/mods/86287)
 * pinedog for [T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)
-* ianpatt, behippo, and purplelunchbox for [F4SE](http://f4se.silverlock.org)
+* MarMobius for [Mobius' Legion Power Armor](https://www.nexusmods.com/fallout4/mods/61846)
+* TheProxyGod for [Doom Engine](https://www.nexusmods.com/fallout4/mods/79026)
+* Horus5 for [Standalone Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)
 
 # Other Patches
 
@@ -55,6 +62,7 @@ If you enjoy playing with these mods, please endorse them!
 * EdmondNoir for [Edmond's Power Armor Backpacks 2024](https://www.nexusmods.com/fallout4/mods/75900)
 * TheSymianPhysicist for [Power Armor Paints](https://www.nexusmods.com/fallout4/mods/69735)
 * UnclePips for [Power Armor Pouches](https://www.nexusmods.com/fallout4/mods/77562)
+* Warsaw and micalov for [ITO Institute Technology Overhaul - Version 2](https://www.nexusmods.com/fallout4/mods/86958)
 
 # Tools
 
