@@ -14,7 +14,7 @@ Power Armor Set                                                                 
 [Doom Engine - Heavy Grenade Launcher and Industrialist Power Armor](https://www.nexusmods.com/fallout4/mods/79026) | 1.3.1                               |
 [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                                | 1.0                                                 |
 [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                                       | 0.401 (ESP)                                         |
-[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)               | 1.21, 1.3                                           |
+[Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)               | 1.21, 1.3                                           | 2.0
 [Equalizer PA](https://www.nexusmods.com/fallout4/mods/90881)                                       | 1.0 (Old Gen or Next Gen)                           |
 [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                              | 3.3.0                                               |
 [Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                                | 1.1, 1.2                                            | 1.0
@@ -30,7 +30,7 @@ Power Armor Set                                                                 
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)                      | 1.0                                                 |
 [Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                                 | 1.0                                                 | 
 [Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)                      | 1.2, [Vanillified] (https://www.nexusmods.com/fallout4/mods/88768) |
-[T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)                                  | 1.1                                                 |
+[T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)                                  | 1.1, 1.1-2024-HOTFIX                                |
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)                    | 1.1                                                 |
 [T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                              | 1.1                                                 |
 [T-65](https://www.nexusmods.com/fallout4/mods/49922)                                               | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
