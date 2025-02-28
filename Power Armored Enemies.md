@@ -66,7 +66,7 @@ Level | Power Armor Set                                                         
 --    | Tesla T-60*                                                                                    | Paladin and higher*
 --    | Classic Advanced Power Armor                                                                   | Elder
 --    | Enclave X-02*                                                                                  | Knight and higher*
-18*   | T-47R                                                                                          | Knight and higher*
+18*   | T-47R, Brotherhood Power Armor                                                                 | Knight and higher*
 25*   | SE-01                                                                                          | Knight and higher*
 29*   | Midwest Power Armor Evolution                                                                  | Knight and higher*
 32*   | Midwest Power Armor Revolution                                                                 | Knight and higher*
