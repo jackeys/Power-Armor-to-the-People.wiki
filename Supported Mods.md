@@ -104,6 +104,7 @@ Mod                                                                             
 [Heavy Institute Armor Corpus Praesidium](https://www.nexusmods.com/fallout4/mods/28023)  | Allows the enemy types from both mods to spawn  | 1.0.1                                        |
 [ITO institute Technology Overhaul Full - Version 2](https://www.nexusmods.com/fallout4/mods/86958) | Only needed if using the NPC Spawn changes. Allows NPCs from both mods to spawn and gives Synth Bulwarks the ability to wear any power armor available to the Institute in Power Armor to the People | 2.18
 [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)*                  | Keeps the armor protection and health of power armor consistent with these changes | 1.4, [Merged DLC versions](https://www.nexusmods.com/fallout4/mods/44235?tab=description) (Standard and No Stat Changes, with and without AWKCR) 1.0.0, 1.1.1, Atom Cats CPAO patch 1.0.0, Institute Power Armor Replacer 1.0.1 | Institute Power Armor Replacer 1.0.0
+[Tumbajamba's Brotherhood - eXospanded](https://www.nexusmods.com/fallout4/mods/86934)    | Addresses compatibility issues with naming      | 1.0.3
 [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)                      | Allows the NPCs from both mods to spawn         | 7.6, 7.7                                     |
 
 ## Some Assembly Required

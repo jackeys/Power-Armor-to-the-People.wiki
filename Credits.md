@@ -63,6 +63,7 @@ If you enjoy playing with these mods, please endorse them!
 * TheSymianPhysicist for [Power Armor Paints](https://www.nexusmods.com/fallout4/mods/69735)
 * UnclePips for [Power Armor Pouches](https://www.nexusmods.com/fallout4/mods/77562)
 * Warsaw and micalov for [ITO Institute Technology Overhaul - Version 2](https://www.nexusmods.com/fallout4/mods/86958)
+* Exoclyps for [Tumbajamba's Brotherhood - eXospanded](https://www.nexusmods.com/fallout4/mods/86934)
 
 # Tools
 
