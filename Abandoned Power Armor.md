@@ -107,14 +107,15 @@ T-65                         | 35 (partial), 40 (full)
 
 A leveled Enclave set will include the highest level power armor set that is installed from this list:
 
-Power Armor Set                                   | Level
-------------------------------------------------- | -----
-Enclave X-02                                      | 21
-Hellfire X-03, Enclave Power Armor                | 28
-X-02 (Black Devil)                                | 35
-Classic Advanced Power Armor                      | 42
+Power Armor Set                                            | Level
+---------------------------------------------------------- | -----
+Enclave X-02                                               | 21
+Hellfire X-03, Enclave Power Armor, Equalizer Power Armor* | 28
+X-02 (Black Devil)                                         | 35
+Classic Advanced Power Armor                               | 42
 
 * If Enclave X-02 is unavailable, X-01 is used as a fallback
+* Equalizer Power Armor is not available by default, but can be enabled in MCM
 
 ## Leveled Communist Set
 
