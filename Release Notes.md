@@ -1,3 +1,38 @@
+# 2.11.0
+
+## Power Armor Sets
+
+* Horus5's Standalone Construction Power Armor
+  * Sets and pieces can be worn by Raiders, Scavengers, and Rust Devils
+  * Construction Power Armor is available as a legendary drop
+  * A unique arm, Hammerfist, can be found in the Cambridge Construction Site basement
+* Newermind43's Equalizer Power Armor
+  * Sets can be worn by Gunners and the Brotherhood of Steel
+  * Equalizer Power Armor is available as a legendary drop
+  * A unique torso, Ride's Over, can be purchased from The Collector
+  * Rarely available for purchase from the Atom Cats
+  * Occasionally available for purchase from the Brotherhood of Steel at a high enough rank
+* TheProxyGod's Doom Engine - Heavy Grenade Launcher and Industrialist Power Armor
+  * Sets can be worn by The Forged
+  * Pieces can be worn by Raiders
+  * Industrialist Power Armor is available as a legendary drop
+  * The Doom Engine grenade launcher can be made available to Raiders in MCM
+* Mobius' Legion Power Armor
+  * Sets can rarely be worn by Raiders
+  * Legion Power Armor is available as a legendary drop
+  * A unique helm, Legate's Gaze, can be purchased from The Collector
+  * Added naming rules so the armor is called Legion T-45
+* Tumbajamba's Brotherhood Armor Collection
+  * Sets can be worn by the Brotherhood of Steel (works with or without the Soldier Replacer from the mod)
+  * Brotherhood Power Armor is available as a legendary drop
+  * Available for purchase from the Brotherhood of Steel
+  * Added naming rules
+  * Includes support for the eXospanded patch
+
+## Patches
+
+* Add compatibility patch for ITO Institute Technology Overhaul Version 2
+
 # 2.10.0
 
 ## Patches
