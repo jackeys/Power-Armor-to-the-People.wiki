@@ -1,3 +1,11 @@
+# 2.11.1
+
+## Bug Fixes
+
+* Removed an unused master in the Construction Power Armor patch
+* Removed an unused master in the Doom Engine patch
+* Clarified in the installer that the Hellcat 1.2 option should be used for the FIX version
+
 # 2.11.0
 
 ## Power Armor Sets
