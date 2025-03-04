@@ -17,7 +17,7 @@ Power Armor Set                                                                 
 [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)               | 1.21, 1.3                                           | 2.0
 [Equalizer PA](https://www.nexusmods.com/fallout4/mods/90881)                                       | 1.0 (Old Gen or Next Gen)                           |
 [Excavator Power Armor](https://www.nexusmods.com/fallout4/mods/41884)                              | 3.3.0                                               |
-[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                                | 1.1, 1.2                                            | 1.0
+[Hellcat Power Armor](https://www.nexusmods.com/fallout4/mods/55128)                                | 1.1, 1.2 (with or without FIX)                      | 1.0
 [Hellfire X-03](https://www.nexusmods.com/fallout4/mods/26251)                                      | 0.126, 0.2 (ESP), 0.21 (ESP)                        | ESL
 [Institute Power Armor](https://www.nexusmods.com/fallout4/mods/18315)                              | Original mod, Some Assembly Required Replacer 1.0.1, [HD Reboot](https://www.nexusmods.com/fallout4/mods/85947) Version 1 | Some Assembly Required Replacer 1.0, Institute Power Armor Redistributed Replacer
 [Liberty Power Armor](https://www.nexusmods.com/fallout4/mods/16305)                                | 2.2                                                 |
