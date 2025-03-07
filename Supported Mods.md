@@ -13,6 +13,7 @@ Power Armor Set                                                                 
 [Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)                           | 3.0                                                 |
 [Doom Engine - Heavy Grenade Launcher and Industrialist Power Armor](https://www.nexusmods.com/fallout4/mods/79026) | 1.3.1                               |
 [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                                | 1.0                                                 |
+[Enclave Recon Corps Armors](https://www.nexusmods.com/fallout4/mods/91851)                         | 1.2                                                 |
 [Enclave X-02](https://www.nexusmods.com/fallout4/mods/11017)                                       | 0.401 (ESP)                                         |
 [Enclave X-02 Black Devil Power Armor](https://www.nexusmods.com/fallout4/mods/53545)               | 1.21, 1.3                                           | 2.0
 [Equalizer PA](https://www.nexusmods.com/fallout4/mods/90881)                                       | 1.0 (Old Gen or Next Gen)                           |

@@ -34,6 +34,7 @@ If you enjoy playing with these mods, please endorse them!
 * MarMobius for [Mobius' Legion Power Armor](https://www.nexusmods.com/fallout4/mods/61846)
 * TheProxyGod for [Doom Engine](https://www.nexusmods.com/fallout4/mods/79026)
 * Horus5 for [Standalone Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)
+* PrincessAries for [Enclave Recon Corps Armors](https://www.nexusmods.com/fallout4/mods/91851)
 
 # Other Patches
 

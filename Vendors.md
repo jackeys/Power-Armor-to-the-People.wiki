@@ -21,9 +21,11 @@ Midwest Power Armor Revolution| The Prydwen - Proctor Teagan                   |
 Vault-Tec Power Armor         | Vault 81 - The Depot                           | Level 25                      | Rare - *Can be legendary*
 Soviet Power Armor            | The Collector - Traveling                      | Level 28                      | Uncommon - *Can be legendary*
 X-01                          | The Prydwen - Proctor Teagan*                  | Promoted to Paladin, Level 28 | Uncommon
+XR-01                         | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Hellfire X-03                 | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Enclave Power Armor           | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Equalizer Power Armor         | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
+XR-01                         | Atom Cats Garage                               | Level 28                      | Rare
 Hellfire X-03                 | Atom Cats Garage                               | Level 28                      | Rare
 Enclave Power Armor           | Atom Cats Garage                               | Level 28                      | Rare
 Equalizer Power Armor         | Atom Cats Garage                               | Level 28                      | Rare
