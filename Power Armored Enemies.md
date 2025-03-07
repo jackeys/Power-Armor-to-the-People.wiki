@@ -12,7 +12,7 @@ Level | Power Armor Set
 11    | Raider Power Armor, Excavator Power Armor, T-45, Tribal Power Armor, Cagebreaker Power Armor, Industrialist Power Armor, Legion Power Armor (rare)
 18    | T-51*, T-47R (rare)
 25    | T-60*, Construction Power Armor, Horse Power Armor (very rare)
-32    | X-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor*
+32    | X-01 (rare), XR-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor*
 39    | T-65 (rare)
 
 * Raiders always have a raider-style torso (Raider Power Armor, Overboss Power Armor, Excavator Power Armor with the raider enhancement, etc)

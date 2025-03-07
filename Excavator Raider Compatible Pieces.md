@@ -3,6 +3,7 @@ The Excavator Raider upgrade for the torso has very specific additions to each p
 # Helmets
 * Excavator
 * T-47R
+* XR-01
 * X-02 CC
 * X-03
 * T-65
@@ -21,6 +22,7 @@ The Excavator Raider upgrade for the torso has very specific additions to each p
 * T-51
 * T-60
 * X-01
+* XR-01
 * X-02 CC
 * X-03
 * T-65
