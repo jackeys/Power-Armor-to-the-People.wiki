@@ -11,6 +11,7 @@ Power Armor Set                                                                 
 [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)                       | 1.6 (ESP or ESL), [Overhaul](https://www.nexusmods.com/fallout4/mods/50586) 1.1 |
 [Combat Power Armor](https://www.nexusmods.com/fallout4/mods/7841)                                  | 1.6.1                                               |
 [Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)                           | 3.0                                                 |
+[Diving Power Armor](https://www.nexusmods.com/fallout4/mods/91493)                                 | 1.2.2.4                                             | 1.1, 1.1.1, 1.2
 [Doom Engine - Heavy Grenade Launcher and Industrialist Power Armor](https://www.nexusmods.com/fallout4/mods/79026) | 1.3.1                               |
 [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                                | 1.0                                                 |
 [Enclave Recon Corps Armors](https://www.nexusmods.com/fallout4/mods/91851)                         | 1.2                                                 |
@@ -35,6 +36,7 @@ Power Armor Set                                                                 
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)                    | 1.1                                                 |
 [T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                              | 1.1                                                 |
 [T-65](https://www.nexusmods.com/fallout4/mods/49922)                                               | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
+[Trapper Power Armor](https://www.nexusmods.com/fallout4/mods/75321)                                | 1.1                                                 | 
 [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                                | 1.0                                                 |
 [Tumbajamba's Brotherhood Armor Collection](https://www.nexusmods.com/fallout4/mods/86287)          | 1.0.1                                               |
 [Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)                    | 1.5                                                 |
