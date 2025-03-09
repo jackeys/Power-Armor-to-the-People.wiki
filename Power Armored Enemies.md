@@ -147,7 +147,9 @@ Far Harbor doesn't have a supply of power armor available for the locals to comm
 
 Level | Power Armor Set
 ----- | -----------------------------
-25    | Submersible Power Armor Redux
+18    | Trapper Power Armor
+25    | Submersible Power Armor Redux, Hermit Power Armor
+32    | Diving Power Armor
 
 ## Spawn Rates
 
