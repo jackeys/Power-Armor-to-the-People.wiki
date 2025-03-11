@@ -109,7 +109,7 @@ As the Minutemen grow in size and power, they are able to reclaim a few power ar
 
 Level | Power Armor Set      
 ----- | ---------------------
-11    | T-45                 
+11    | T-45, Minutemen Power Armor                 
 18    | T-51*, T-47R (Rare)               
 25    | T-60*                
 32    | X-01* (Rare)
