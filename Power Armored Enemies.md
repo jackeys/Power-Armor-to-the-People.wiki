@@ -206,9 +206,13 @@ Feral Specialist   | Red Shift                     | Yangtze                    
 The Winter Soldier | Enclave X-02 with Cryo Coils  | Vault 111                        | 32*
 Feral Knight       | Commonwealth Knight (Midwest) | Glowing Sea Near Red Rocket Cave | 33
 Squad Theta        | XR-01                         | South Boston Military Checkpoint | 35*
+Jay Walker         | EEL Diving Power Armor        | Nahant Oceanological Society     | 35*
+Havel the Turtle   | Heavy Diving Power Armor      | Lynn Woods                       | 35*
 Sojourner          | Chosen One Classic APA        | Libertalia                       | 50
 
 * The Winter Soldier requires a quest to be triggered to appear - look for a note on the bodies of Gunner Shock Troopers
-* Squad Theta is the default location of the XR-01 from Enclave Recon Corps Armors - if you use MCM to add all abandoned power armor sets back into the game, Squad Theta will appear regardless of your level
+* The following encounters are in their default locations for their respective mods and will show up regardless of level if you add all abandoned power armor sets back into the game using MCM:
+  * Squad Theta (Enclave Recon Corps Armors)
+  * Jay Walker and Havel the Turtle (Diving Power Armor)
 
 All of these unique enemy locations, as well as the unique power armored enemies added by Automatron and Creation Club content, can be viewed on the [Power Armor Location Map](Map).
