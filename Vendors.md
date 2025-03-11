@@ -17,6 +17,8 @@ Red Shift Power Armor         | The Collector - Traveling                      |
 SE-01                         | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 21  | Uncommon
 SE-01                         | Atom Cats Garage                               | Level 21                      | Rare
 Combat/Nighthawk Power Armor  | Atom Cats Garage                               | Level 21                      | Uncommon
+Bobcat Power Armor            | Atom Cats Garage                               | Level 21                      | Uncommon
+Lynx Power Armor              | Atom Cats Garage                               | Level 21                      | Rare
 Midwest Power Armor Evolution | The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 25  | Uncommon
 Midwest Power Armor Revolution| The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 28  | Uncommon
 Vault-Tec Power Armor         | Vault 81 - The Depot                           | Level 25                      | Rare - *Can be legendary*
