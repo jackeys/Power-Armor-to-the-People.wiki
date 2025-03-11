@@ -39,6 +39,7 @@ Power Armor Set                                                                 
 [Trapper Power Armor](https://www.nexusmods.com/fallout4/mods/75321)                                | 1.1                                                 | 
 [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                                | 1.0                                                 |
 [Tumbajamba's Brotherhood Armor Collection](https://www.nexusmods.com/fallout4/mods/86287)          | 1.0.1                                               |
+[Tumbajamba's Gunner Armor Collection](https://www.nexusmods.com/fallout4/mods/87501)               | 1.01.1                                              |
 [Tumbajamba's Gunner Power Armor](https://www.nexusmods.com/fallout4/mods/84959)                    | 1.4                                                 |
 [Tumbajamba's Minutemen Armor Collection](https://www.nexusmods.com/fallout4/mods/86697)            | 1.0                                                 |
 [Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)                    | 1.5                                                 |
