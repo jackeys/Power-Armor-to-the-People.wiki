@@ -2,7 +2,7 @@ Some power armor sets are available at vendors. A vendor will typically only hav
 
 Power Armor Set               | Location                                       | Conditions                    | Rarity
 ----------------------------- | ---------------------------------------------- | ----------------------------- | ------
-Minutemen Power Armor         | The Castle - Ronnie Shaw                       | Minutemen Armory unlocked     | Uncommon
+Minutemen Power Armor         | The Castle - Ronnie Shaw                       | Minutemen Armory unlocked     | Uncommon - *Can be legendary*
 T-49                          | The Collector - Traveling                      | None                          | Single set, guaranteed
 Institute Power Armor         | The Institute - Requisitions                   | Allied with The Institute     | Uncommon - *Can be legendary*
 Brotherhood Power Armor       | The Prydwen - Proctor Teagan*                  | Promoted to Knight, Level 14  | Full set guaranteed

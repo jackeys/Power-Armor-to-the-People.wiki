@@ -50,7 +50,7 @@ The following levels are when each of the power armor sets begin to drop from le
 Level | Power Armor Set
 ----- | ---------------
 1     | Raider Power Armor, Excavator Power Armor, Cagebreaker Power Armor, Industrialist Power Armor
-7     | T-45, Tribal Power Armor, Legion Power Armor, Minutemen Power Armor
+7     | T-45, Tribal Power Armor, Legion Power Armor, Minutemen Power Armor*
 14    | T-51, T-51c, Hellcat, T-47R, Brotherhood Power Armor, Trapper Power Armor
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution, SE-01, Submersible Power Armor Redux, Combat/Nighthawk Power Armor, Construction Power Armor, Hermit Power Armor, Bobcat Power Armor
 28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*, Enclave Power Armor, Synth Power Armor, Spartan Battle Suit, Midwest Power Armor Revolution, Equalizer Power Armor, XR-01, Diving Power Armor
@@ -62,6 +62,7 @@ Level | Power Armor Set
   * These levels are based on encounter zones, not player level, so legendary T-45 can still be found at a high level by going to a low level area
 * The levels indicated above show when the weakest lining for each piece of armor begins to drop. A stronger lining unlocks every 4 levels afterwards for as long as the power armor can drop
 * Overboss Power Armor from Nuka-World does not drop by default, keeping it a unique set, but this can be configured using MCM
+* Minutemen Power Armor does not drop by default, and is instead available from Ronnie Shaw once you've progressed the Minutemen far enough, but this can be configured using MCM
 
 ## Drop Rates
 By default, each legendary item has a 50% chance of being a weapon, a 40% chance of being armor, and a 10% chance of being power armor. If you are using Mod Configuration Menu, you can adjust the split between armor and power armor, but weapons will always make up 50% of the legendary drops.
