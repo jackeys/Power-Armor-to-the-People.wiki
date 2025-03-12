@@ -143,7 +143,7 @@ Level | Power Armor Set
 Scavengers have a 5% chance of spawning with power armor starting at level 11, which does not scale based on level.
 
 # Trappers
-Far Harbor doesn't have a supply of power armor available for the locals to commandeer, but there were diving suits in use in the area. Trappers near the coastal parts of Far Harbor can wear them.
+Far Harbor had very little power armor available for the locals to commandeer, but there were diving suits in use in the area that the Trappers make use of.
 
 Level | Power Armor Set
 ----- | -----------------------------
