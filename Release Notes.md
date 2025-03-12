@@ -1,3 +1,44 @@
+# 2.12.0
+
+## Power Armor Sets
+
+* PrincessAries' Enclave Recon Corps Armors (XR-01)
+  * Sets can be worn by the Gunners and BoS
+    * NPCs will use X-01 paint jobs from mods like SuperAlloys Cohesion and Gunners vs Minutemen
+  * Available as a legendary drop
+  * Rarely available for purchase from the Atom Cats
+  * Occasionally available for purchase from the Brotherhood of Steel at a high enough rank
+  * Squad Theta will not appear at the South Boston Military Checkpoint until level 35
+* Selakii's Diving Power Armor
+  * Sets can be worn by Trappers
+  * Available as a legendary drop (configurable)
+  * The two NPCs wearing unique versions of the armor will not appear until level 35
+* Selakii's Trapper Power Armor
+  * Sets can be worn by Trappers
+  * Available as a legendary drop (configurable)
+  * Removed the additional power armored Trappers in Far Harbor so the configurable spawn rates will be respected
+* Tumbajamba's Minutemen Armor Collection
+  * Sets can be worn by the Minutemen
+  * Available as a legendary drop (configurable, defaults to disabled)
+  * Occasionally available for sale from Ronnie Shaw after opening the Castle Armory
+    * Rarely, this can be a legendary version
+  * Added naming rules for the power armor set
+* Tumbajamba's Gunner Power Armor / Gunner Armor Collection
+  * Sets can be worn by the Gunners
+    * Default paint job has been switched to the green and red Hot Rod paint
+  * Available as a legendary drop
+  * Rarely available for sale at the Atom Cats
+
+## Improvements
+
+* Bilge in Far Harbor will wear one of the available Trapper power armor sets instead of Raider power armor, provided the player is high enough level
+* Trappers in the inland of Far Harbor can now wear power armor
+* Legion Power Armor legendary drops can be disabled in MCM
+
+## Bug Fixes
+
+* Fixed a bug where legendary Rust Devils never wore power armor
+
 # 2.11.1
 
 ## Bug Fixes

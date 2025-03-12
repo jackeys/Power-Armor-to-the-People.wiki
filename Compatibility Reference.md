@@ -2,6 +2,7 @@ Many of the changes made for Power Armor to the People are new records, not chan
 * Changes to the armor records for X-01 in the base game or any of the power armor sets that are added through mods, such as changing durability / armor, or possibly even adding new paint jobs if they add a new combination to the armor for spawning the set
   * Changes to other power armor sets in the base game may result in differences between the base game power armor worn by power armored enemies and those found in the world / at vendors, but they shouldn't directly conflict
 * Changes to NPCs (Gunners, Synths, Brotherhood of Steel, Raiders, and Minutemen)
+* Changes to the Institute Requisitions or Ronnie Shaw vendor inventory (though these are easily patched)
 
 # Jet Pack Mods
 
