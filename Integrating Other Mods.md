@@ -1,5 +1,83 @@
 A core goal of Power Armor to the People is to make its systems as compatible with other mods as possible, since bringing together other power armor mods coherently is central to what Power Armor to the People is trying to accomplish. This page outlines how to integrate with various aspects of Power Armor to the People, either as an external mod author or when adding another patch to Power Armor to the People.
 
+FO4Edit is typically the best tool to use for integrating other mods since it allows you to view all of the overrides and conflicts between mods.
+
+# Faction Overhauls and NPC Changes
+
+Power Armor to the People changes the templates used by many NPCs. If another mod overhauls a faction significantly, there may be a conflict in the NPC records due to changes in templates.
+
+## How Power Armor to the People Handles Templates
+
+To make the spawn rate of power armored enemies configurable in MCM, NPC templates provided by Power Armor to the People follow a special pattern. Each template is an LVLN (Leveled Actor) that uses the Calculate All flag. The first entry, at level 0, is a leveled actor from Power Armor to the People with a name like `PATTP_LCharRaiderPowerArmor_ChanceNone_GATED`. The second entry, at level 1, is the template that should be chosen if Power Armor to the People's configurable spawn rate determines that this enemy will NOT wear power armor (e.g. `LCharRaider`).
+
+Here is an example:
+
+![LVLN with configurable power armor](Images/Integrating%20NPC%20Templates%20-%20Gated%20LVLN.png)
+
+This template will then be used as an Inventory, Spell List, and Base Data template in NPC records where `LCharRaider` was previously used to make those NPCs eligible to wear power armor.
+
+For more information of how this system is used within Power Armor to the People, see the [Configuration System](Configuration%20System#Configurable%20Chance%20in%20Leveled%20Lists).
+
+## Applying the Template
+
+### An NPC that is touched by only one mod
+
+If you are making an NPC that is only touched by one plugin (e.g. there are no other mods overriding it) eligible for power armor, you just need to make the LVLN (Leveled Actor) discussed above to replace the template currently being used. For example, since the LVLN shown above chooses `LCharRaider` if the power armored variant isn't chosen, we can replace the templates for an NPC that previously used `LCharRaider` as a template:
+
+![Replacing LCharRaider template with a power armor eligible equivalent](Images/Integrating%20NPC%20Templates%20-%20Simple%20NPC%20Template.png)
+
+The following diagram illustrates the relationship between the templates:
+
+![Template relationship with only one mod](Images/Integrating%20NPC%20Templates%20-%20Simple%20Template%20Diagram.png)
+
+### An NPC where a single override changes the templates
+
+If you are trying to patch an NPC where a single mod on top of Power Armor to the People changes the templates, you can follow the same guidance above for the template added by the override. If the template only applies to one of the relevant template types (Inventory, Base Data, or Spell List), make sure that all three of these use the same template in your patch.
+
+For example, here we see that CorpusPraesidium.esp changes templates that Power Armor to the People changed:
+
+![One override that conflicts with Power Armor to the People](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template.png)
+
+In this situation, we can create an LVLN with the Calculate All flag, `PATTP_LCharSynthBossPowerArmor_ChanceNone_GATED` at level 0 for deciding if we will give the NPC synth power armor, and `LCharSynthBoss02` at level 1 to use the template from the conflicting mod if the NPC doesn't get power armor.
+
+![LVLN with configurable power armor for the new mod](Images/Integrating%20NPC%20Templates%20-%20Gated%20LVLN%20SynthBoss02.png)
+
+Then, we can use that template to replace the templates for Inventory, Base Data, and Spell List in our patch for the original NPC record.
+
+![Patched NPC record](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template%20-%20Patched.png)
+
+The following diagram illustrates the relationship between the templates:
+
+![Template relationship with single override](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20Diagram.png)
+
+### An NPC where multiple overrides change the templates
+
+In a more complex scenario where more than one other mod changes the templates, the same general rules apply, but an additional LVLN is needed to provide all of the possibilities added by other mods instead of directly referencing one of their templates.
+
+For example, here we see a conflict where both CorpusPraesidium.esp and ImprovedInstitute.esp change templates that Power Armor to the People changed:
+
+![Multiple overrides that conflict with Power Armor to the People](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template.png)
+
+First, we want to make a new LVLN that does NOT use the Calculate All flag that contains the two new templates, `imp_LCharSynthBoss` and `LCharSynthBoss02`. This will be used to choose between the two if the NPC does not get power armor.
+
+![LVLN with the templates from the two overrides](Images/Integrating%20NPC%20Templates%20-%20LVLN%20for%20multiple%20overrides.png)
+
+Then, we use this in a new LVLN with the Calculate All flag that has `PATTP_LCharSynthBossPowerArmor_ChanceNone_GATED` at level 0 for deciding if we will give the NPC synth power armor, and our new LVLN at level 1.
+
+![LVLN with configurable power armor for both new mods](Images/Integrating%20NPC%20Templates%20-%20Gated%20LVLN%20Multiple%20Overrides.png)
+
+Finally, we can use this as the template in the NPC record.
+
+![Patched NPC Record](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template%20-%20Patched.png)
+
+The following diagram illustrates the relationship between the templates:
+
+![Template relationship with multiple overrides](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Overrides%20Diagram.png)
+
+## Other Considerations
+
+If you are adding an Inventory template to an NPC that did not have one before, it is often a good idea to make a copy of the original NPC to preserve its inventory and use it as the level 1 entry in the Calculate All LVLN so that the original inventory is used if the NPC is not power armored. As always, make sure the Inventory, Base Data, and Spell List point to the same template. The new copy that is now being used as an Inventory template should also use an NPC, not an LVLN, for its templates.
+
 # Adding Legendary Effects
 
 ## Making Effects Available or Unavailable to Power Armor
