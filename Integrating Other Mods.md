@@ -28,7 +28,7 @@ If you are making an NPC that is only touched by one plugin (e.g. there are no o
 
 The following diagram illustrates the relationship between the templates:
 
-![Template relationship with only one mod](Images/Integrating%20NPC%20Templates%20-%20Simple%20Template%20Diagram.png)
+[![Template relationship with only one mod](Images/Integrating%20NPC%20Templates%20-%20Simple%20Template%20Diagram.png)](Images/Integrating%20NPC%20Templates%20-%20Simple%20Template%20Diagram.png)
 
 ### An NPC where a single override changes the templates
 
@@ -36,7 +36,7 @@ If you are trying to patch an NPC where a single mod on top of Power Armor to th
 
 For example, here we see that CorpusPraesidium.esp changes templates that Power Armor to the People changed:
 
-![One override that conflicts with Power Armor to the People](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template.png)
+[![One override that conflicts with Power Armor to the People](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template.png)](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template.png)
 
 In this situation, we can create an LVLN with the Calculate All flag, `PATTP_LCharSynthBossPowerArmor_ChanceNone_GATED` at level 0 for deciding if we will give the NPC synth power armor, and `LCharSynthBoss02` at level 1 to use the template from the conflicting mod if the NPC doesn't get power armor.
 
@@ -44,11 +44,11 @@ In this situation, we can create an LVLN with the Calculate All flag, `PATTP_LCh
 
 Then, we can use that template to replace the templates for Inventory, Base Data, and Spell List in our patch for the original NPC record.
 
-![Patched NPC record](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template%20-%20Patched.png)
+[![Patched NPC record](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template%20-%20Patched.png)](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20NPC%20Template%20-%20Patched.png)
 
 The following diagram illustrates the relationship between the templates:
 
-![Template relationship with single override](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20Diagram.png)
+[![Template relationship with single override](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20Diagram.png)](Images/Integrating%20NPC%20Templates%20-%20Single%20Override%20Diagram.png)
 
 ### An NPC where multiple overrides change the templates
 
@@ -56,7 +56,7 @@ In a more complex scenario where more than one other mod changes the templates, 
 
 For example, here we see a conflict where both CorpusPraesidium.esp and ImprovedInstitute.esp change templates that Power Armor to the People changed:
 
-![Multiple overrides that conflict with Power Armor to the People](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template.png)
+[![Multiple overrides that conflict with Power Armor to the People](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template.png)](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template.png)
 
 First, we want to make a new LVLN that does NOT use the Calculate All flag that contains the two new templates, `imp_LCharSynthBoss` and `LCharSynthBoss02`. This will be used to choose between the two if the NPC does not get power armor.
 
@@ -68,11 +68,11 @@ Then, we use this in a new LVLN with the Calculate All flag that has `PATTP_LCha
 
 Finally, we can use this as the template in the NPC record.
 
-![Patched NPC Record](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template%20-%20Patched.png)
+[![Patched NPC Record](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template%20-%20Patched.png)](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Override%20NPC%20Template%20-%20Patched.png)
 
 The following diagram illustrates the relationship between the templates:
 
-![Template relationship with multiple overrides](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Overrides%20Diagram.png)
+[![Template relationship with multiple overrides](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Overrides%20Diagram.png)](Images/Integrating%20NPC%20Templates%20-%20Multiple%20Overrides%20Diagram.png)
 
 ## Other Considerations
 
