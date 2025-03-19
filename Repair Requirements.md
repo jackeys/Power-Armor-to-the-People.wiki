@@ -36,12 +36,12 @@ Ultracite Power Armor                                                           
 
 The most advanced sets of power armor, primarily those developed by the Enclave after the war, require advanced scientific knowledge and skill as an armorer to repair.
 
-Power Armor Set                                                                   | Perks Required                             | First Level Repair is Possible
---------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------
-Enclave X-02                                                                      | Armorer 2, Science! 2, Nuclear Physicist 1 | 17
-X-01, X-02 (CC), Hellfire (CC), X-03, Enclave Power Armor, Equalizer Power Armor  | Armorer 3, Science! 2, Nuclear Physicist 2 | 25
-X-02 (Black Devil)                                                                | Armorer 3, Science! 3, Nuclear Physicist 2 | 28
-Classic Advanced                                                                  | Armorer 4, Science! 4, Nuclear Physicist 3 | 41
+Power Armor Set                                                                                                 | Perks Required                             | First Level Repair is Possible
+--------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------
+Enclave X-02                                                                                                    | Armorer 2, Science! 2, Nuclear Physicist 1 | 17
+X-01, X-02 (CC), Hellfire (CC), X-03, Enclave Power Armor, Equalizer Power Armor, Classic Remnants Power Armor  | Armorer 3, Science! 2, Nuclear Physicist 2 | 25
+X-02 (Black Devil)                                                                                              | Armorer 3, Science! 3, Nuclear Physicist 2 | 28
+Classic Advanced                                                                                                | Armorer 4, Science! 4, Nuclear Physicist 3 | 41
 
 # Alternatives
 
