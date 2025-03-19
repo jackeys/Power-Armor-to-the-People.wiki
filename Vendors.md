@@ -26,10 +26,12 @@ X-01                          | The Prydwen - Proctor Teagan*                  |
 XR-01                         | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Hellfire X-03                 | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Enclave Power Armor           | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
+Classic Remnants Power Armor  | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Equalizer Power Armor         | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 XR-01                         | Atom Cats Garage                               | Level 28                      | Rare
 Hellfire X-03                 | Atom Cats Garage                               | Level 28                      | Rare
 Enclave Power Armor           | Atom Cats Garage                               | Level 28                      | Rare
+Classic Remnants Power Armor  | Atom Cats Garage                               | Level 28                      | Rare
 Equalizer Power Armor         | Atom Cats Garage                               | Level 28                      | Rare
 Synth Power Armor             | The Institute - Requisitions                   | Level 28                      | Rare
 T-65                          | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 35 | Uncommon
