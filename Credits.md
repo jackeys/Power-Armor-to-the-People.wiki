@@ -69,6 +69,7 @@ If you enjoy playing with these mods, please endorse them!
 * UnclePips for [Power Armor Pouches](https://www.nexusmods.com/fallout4/mods/77562)
 * Warsaw and micalov for [ITO Institute Technology Overhaul - Version 2](https://www.nexusmods.com/fallout4/mods/86958)
 * Exoclyps for [Tumbajamba's Brotherhood - eXospanded](https://www.nexusmods.com/fallout4/mods/86934)
+* cyanide4suicide for [RobCo Patcher - Brotherhood of Steel Overrides - Power Armor and Weapon Redistribution](https://www.nexusmods.com/fallout4/mods/82858)
 
 # Tools
 
