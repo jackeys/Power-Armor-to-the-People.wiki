@@ -104,7 +104,7 @@ Synth Leaders     | 25%-50%    | 13-39
 Legendary Synths  | 25%-50%    | 18-40
 
 # Minutemen
-As the Minutemen grow in size and power, they are able to reclaim a few power armor sets. They always paint them with their own colours, and they will take their helmets off outside of combat to be less intimidating when interacting with their fellow countrymen.
+As the Minutemen grow in size and power, they are able to reclaim a few power armor sets and will paint them with their own colours. Minutemen Cavalry will take their helmets off outside of combat to be less intimidating when interacting with their fellow countrymen (requires F4SE).
 
 Level | Power Armor Set      
 ----- | ---------------------

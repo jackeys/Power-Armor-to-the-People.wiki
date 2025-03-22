@@ -7,7 +7,7 @@
   * Maxson will only wear his helmet during combat and important missions
 * The power armor set Elder Maxson wears can now be selected in the installer
   * Midwest Power Armor (Evolution and Revolution) and Ultracite Power Armor can now be toggled for the Brotherhood of Steel in the Faction Distribution section of MCM to make these sets unique for Maxson
-* Minutemen Cavalry now all have a helmet, but will only wear it in combat
+* Minutemen Cavalry now all have a helmet, but will only wear it in combat (requires F4SE)
 
 ## Power Armor Sets
 
