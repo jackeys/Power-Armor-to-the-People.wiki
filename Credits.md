@@ -1,4 +1,4 @@
-Since this mod has patches for so many other mods, it is really built on the shoulders of giants. Thank you to all of the mod authors who gave me permission to make patches for your work, and a special nod to AtomicTEM for uploading the No Stat Change version of Some Assembly Required at my request.
+Since this mod has patches for so many other mods, it is really built on the shoulders of giants. Thank you to all of the mod authors who gave me permission to make patches for your work.
 
 Permissions were obtained for all mods that were included or that a patch is offered for, either through direct message or by the permissions set on the corresponding mod page at the time the patch was created. If you are a mod author that feels you have not been appropriately credited, please feel free to contact me so that I can make it right.
 
@@ -76,6 +76,12 @@ If you enjoy playing with these mods, please endorse them!
 * Elminster for [xEdit](http://tes5edit.github.io), without which this mod would not have been possible
 * Wenderer for [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), which helped greatly in building the installer
 * Perchik71 for [F4 Creation Kit Fixes](https://www.nexusmods.com/fallout4/mods/51165), which allows these plugins to be edited in the Creation Kit
+
+# Special Thanks
+
+* ImmortalAbsol for the Creation Club power armor sets
+* AtomicTEM for uploading the No Stat Change version of Some Assembly Required at my request
+* GlennCroft and Heatedsun for mod-free saved games that made testing easier
 
 # Images
 
