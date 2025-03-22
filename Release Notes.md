@@ -1,3 +1,30 @@
+# 2.13.0
+
+## Features
+
+* Elder Maxson can wear power armor all of the time
+  * Not enabled by default - an option was added to the installer
+  * Maxson will only wear his helmet during combat and important missions
+* The power armor set Elder Maxson wears can now be selected in the installer
+  * Midwest Power Armor (Evolution and Revolution) and Ultracite Power Armor can now be toggled for the Brotherhood of Steel in the Faction Distribution section of MCM to make these sets unique for Maxson
+* Minutemen Cavalry now all have a helmet, but will only wear it in combat
+
+## Power Armor Sets
+
+* TEMMIS' Classic Remnants Power Armor
+  * Sets can be worn by the Brotherhood of Steel
+  * Available as a legendary drop
+  * Rarely available for purchase from the Atom Cats
+  * Occasionally available for purchase from the Brotherhood of Steel at a high enough rank
+
+## Patches
+
+* Incompatibility fix added for RobCo Patcher - Brotherhood of Steel Overrides, where the T-60 locked core ESP would cause all BoS members to only wear T-60
+
+## Improvements
+
+* Abandoned Equalizer Power Armor is now degraded and can come in partial sets like other Enclave power armor
+
 # 2.12.0
 
 ## Power Armor Sets
