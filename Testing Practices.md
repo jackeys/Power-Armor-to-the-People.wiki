@@ -18,8 +18,11 @@ These mods make testing easier:
 
 * [Better Console](https://www.nexusmods.com/fallout4/mods/26582) - Shows additional information when you select an object with the console open, making it easier to tell if your mod made changes to that object, the level of its associated encounter zone (which is very important to know, as you will see), etc
 * [Console Name Fix](https://www.nexusmods.com/fallout4/mods/25568) - Shows the proper name of each selected object when the console is open
-* [Fallout 4 Vanilla 99-Percent Completed Savegame](https://www.nexusmods.com/fallout4/mods/11065) - A high-level saved game without any mods that is far into the story
 * [Unlimited Survival Mode](https://www.nexusmods.com/fallout4/mods/26163) - If you want to test in Survival Mode, this can be used to enable use of the console, enable fast travel, etc
+* Mod-free saved games
+  * [Fallout 4 Vanilla 99-Percent Completed Savegame](https://www.nexusmods.com/fallout4/mods/11065) - High-level and right where the story forces a choice of faction
+  * [Progressive Playthroughs](https://www.nexusmods.com/fallout4/mods/44704) - For testing throughout the story
+  * [Brotherhood of Steel Playthrough](https://www.nexusmods.com/fallout4/mods/47125)
 
 # Testing Legendary Spawns
 
