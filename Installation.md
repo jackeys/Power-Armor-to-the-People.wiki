@@ -36,3 +36,21 @@ Power Armor to the People is intended to work with a new game, with each set of 
 * You may have already gotten a power armor set that wouldn't normally be available until a later level
 
 It is recommended that you back up your saved game before adding new mods.
+
+## Elder Maxson in power armor
+
+If you choose the installer option to have Elder Maxson wear power armor at all times but you are installing mid-game, you will need to do the following to see the changes:
+
+1. Travel to where Elder Maxson is
+2. Save your game
+3. Open the console and click on Elder Maxson
+4. Enter these commands:
+
+```
+resurrect
+disable
+enable
+```
+
+Elder Maxson should reappear nearby wearing power armor.
+

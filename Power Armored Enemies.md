@@ -76,7 +76,6 @@ Level | Power Armor Set                                                         
 
 * By default, the Brotherhood of Steel can use all power armor sets regardless of level - this can be configured in MCM
 * With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies
-* Elder Maxson will only use one of these power armor sets if a new game is started due to how his power armor works
 * By default, T-60 (or the ranked equivalent from Brotherhood Power Armor Overhaul) is much more likely than any of the newly added sets, but this can be adjusted if you are using Mod Configuration Menu
 * Tesla T-60 requires the Automatron DLC, and is disabled by default
 * T-45, T-51, and X-01 are only available if using Consistent Power Armor Overhaul (recommended) or AWKCR
@@ -105,7 +104,7 @@ Synth Leaders     | 25%-50%    | 13-39
 Legendary Synths  | 25%-50%    | 18-40
 
 # Minutemen
-As the Minutemen grow in size and power, they are able to reclaim a few power armor sets. They always paint them with their own colours, and many Minutemen who wear power armor won't wear a helmet to be less intimidating when interacting with their fellow countrymen.
+As the Minutemen grow in size and power, they are able to reclaim a few power armor sets. They always paint them with their own colours, and they will take their helmets off outside of combat to be less intimidating when interacting with their fellow countrymen.
 
 Level | Power Armor Set      
 ----- | ---------------------
@@ -115,7 +114,7 @@ Level | Power Armor Set
 32    | X-01* (Rare)
 39    | T-65 (Rare)
 
-* T-51, T-60, X-01 are only available if Gunners vs Minutemen or Minutemen Paint Job is in use, since they otherwise do not have a Minutemen paint job
+* T-51, T-60, X-01 are only available if a supported mod that adds a Minutemen paint job and its patch are installed
 * T-60 can be turned off in the configuration, since Some Assembly Required makes T-60 exclusive to the Brotherhood of Steel
 
 ## Spawn Rates
