@@ -1,3 +1,22 @@
+# 2.14.0
+
+## Features
+
+* An optional patch is now available to give Pyro Hellfire X-03 with a special paint job instead of Creation Club Hellfire power armor
+  * Requires a new game or resurrecting Pyro in the console
+
+## Patches
+
+* A compatibility patch for Brotherhood Equipment Overhaul has been added
+* A compatibility patch for Tumbajamba's Gunners - eXospanded has been added
+
+## Improvements
+
+* Enclave X-02 Black Devil Power Armor 2.0 is now supported
+  * Levels have been adjusted to match the rebalanced stats
+  * Legendary drops and Gunner sets now use different lining levels
+* Configuration is now available to choose if Enclave X-02 Black Devil power armor should be available as a legendary drop or abandoned Enclave set
+
 # 2.13.0
 
 ## Features
