@@ -105,6 +105,7 @@ Mod                                                                             
 [America Rising - A Tale of the Enclave](https://www.nexusmods.com/fallout4/mods/23923)   | Fixes issues with Enclave power armor getting the wrong paint jobs, allows  Settler Vigilante and America Rising random encounters to co-exist | 1.1.2 |
 [America Rising 2 - Legacy of the Enclave](https://www.nexusmods.com/fallout4/mods/75767) | Allows Settler Vigilante and America Rising random encounters to co-exist | 1.1.0 |
 [AWKCR](https://www.nexusmods.com/fallout4/mods/6091)                                     | Makes sure that all of the keyword and naming changes are consistent with these changes | 8.6.0 |
+[Brotherhood Equipment Overhaul](https://www.nexusmods.com/fallout4/mods/70243)           | Distributes the newly added power armor to the Brotherhood of Steel based on rank | 1.0 |
 [Brotherhood of Steel Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/11978)| Distributes the newly added power armor to the Brotherhood of Steel based on rank | 1.0, AWKCR 8.6.0 Replacer |
 [Classic Advance Power Armor Overhaul](https://www.nexusmods.com/fallout4/mods/50586)     | Fixes missing forms when using the overhaul, adjusts the levels the power armor is available to match the rebalance changes | 1.1
 [Gunner Outfit Pack - NPC Leveled List Integration](https://www.nexusmods.com/fallout4/mods/45070) | Allows the enemy types from both mods to spawn | 2.0                                  | 

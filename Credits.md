@@ -70,6 +70,7 @@ If you enjoy playing with these mods, please endorse them!
 * Warsaw and micalov for [ITO Institute Technology Overhaul - Version 2](https://www.nexusmods.com/fallout4/mods/86958)
 * Exoclyps for [Tumbajamba's Brotherhood - eXospanded](https://www.nexusmods.com/fallout4/mods/86934) and [Tumbajamba's Gunners - eXospanded](https://www.nexusmods.com/fallout4/mods/86009)
 * cyanide4suicide for [RobCo Patcher - Brotherhood of Steel Overrides - Power Armor and Weapon Redistribution](https://www.nexusmods.com/fallout4/mods/82858)
+* ossumpossum for [Brotherhood Equipment Overhaul](https://www.nexusmods.com/fallout4/mods/70243)
 
 # Tools
 
