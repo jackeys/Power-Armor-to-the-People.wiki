@@ -34,18 +34,19 @@ Legendary Raiders | 25%-50%    | 21-39
 # Gunners
 Gunners have access to an array of military power armor sets (including some from Enclave defectors). They maintain and can partially upgrade their power armor for increased defense, and legendary Gunners and Gunner bosses will often have exclusive power armor sets or paint jobs.
 
-Level | Power Armor Set                                                                                      | Enemy Type
------ | ---------------------------------------------------------------------------------------------------- | ----------
-18    | T-45, T-51, T-51c, Hellcat, T-47R                                                                    | All Gunners
-25    | T-60, Enclave X-02, SE-01, Nighthawk/Combat Power Armor, Lynx Power Armor                            | All Gunners
-29    | Vault-Tec Power Armor                                                                                | Gunners in/around Vaults 75 and 95
-32    | X-01, XR-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03, Enclave Power Armor, Equalizer Power Armor    | Legendary Gunners and Gunner Commanders
-39    | T-65, Tesla T-60*                                                                                    | Legendary Gunners and Gunner Commanders
-46    | Classic Advanced Power Armor, X-02 (Black Devil)                                                     | Legendary Gunners and Gunner Commanders
-50    | X-01 Tesla, Enclave X-02 Tesla, X-02 Tesla (Black Devil)                                             | Legendary Gunners and Gunner Commanders
+Level | Power Armor Set                                                                                                          | Enemy Type
+----- | ------------------------------------------------------------------------------------------------------------------------ | ----------
+18    | T-45, T-51, T-51c, Hellcat, T-47R                                                                                        | All Gunners
+25    | T-60, Enclave X-02, SE-01, Nighthawk/Combat Power Armor, Lynx Power Armor                                                | All Gunners
+29    | Vault-Tec Power Armor                                                                                                    | Gunners in/around Vaults 75 and 95
+32    | X-01, XR-01, X-02 (CC)*, Hellfire (CC), Hellfire X-03, Enclave Power Armor, Equalizer Power Armor, X-02 (Black Devil)    | Legendary Gunners and Gunner Commanders
+39    | T-65, Tesla T-60*                                                                                                        | Legendary Gunners and Gunner Commanders
+46    | Classic Advanced Power Armor, X-02 Tesla (Black Devil)                                                                   | Legendary Gunners and Gunner Commanders
+50    | X-01 Tesla, Enclave X-02 Tesla                                                                                           | Legendary Gunners and Gunner Commanders
 
 * If the setting to give X-02 Creation Club to raiders is used, it will not be available to Gunners - the X02 Raider Power Armor mod replaces the standard set with a Raider version
 * Tesla T-60 requires the Automatron DLC, and is disabled by default
+* X-02 (Black Devil) will show up at higher levels if version 1.21 is used
 
 ## Spawn Rates
 
@@ -58,21 +59,21 @@ Legendary Gunners | 30%-60%    | 18-39
 # Brotherhood of Steel
 The Brotherhood of Steel have made it their mission to reclaim and repair pre-war technology. They have also reclaimed technology created by the Enclave from the Capitol Wasteland. All power armor sets reclaimed by the Brotherhood of Steel are painted to allow for immediate recognition.
 
-Level | Power Armor Set                                                                                                              | Rank
------ | ---------------------------------------------------------------------------------------------------------------------------- | ------------
---    | T-45                                                                                                                         | Knight*
---    | T-51                                                                                                                         | Knight Captain*
---    | T-60                                                                                                                         | Paladin and higher*
---    | Tesla T-60*                                                                                                                  | Paladin and higher*
---    | Classic Advanced Power Armor                                                                                                 | Elder
---    | Enclave X-02*                                                                                                                | Knight and higher*
-18*   | T-47R, Brotherhood Power Armor                                                                                               | Knight and higher*
-25*   | SE-01                                                                                                                        | Knight and higher*
-29*   | Midwest Power Armor Evolution                                                                                                | Knight and higher*
-32*   | Midwest Power Armor Revolution                                                                                               | Knight and higher*
-32*   | X-01*, XR-01, Hellfire (CC), Hellfire X-03*, Enclave Power Armor, Equalizer Power Armor, Classic Remnants Power Armor        | Paladin and higher*
-39*   | T-65                                                                                                                         | Paladin and higher*
-46*   | Ultracite Power Armor, X-02 (Black Devil)                                                                                    | Paladin and higher*
+Level | Power Armor Set                                                                                                                                  | Rank
+----- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------
+--    | T-45                                                                                                                                             | Knight*
+--    | T-51                                                                                                                                             | Knight Captain*
+--    | T-60                                                                                                                                             | Paladin and higher*
+--    | Tesla T-60*                                                                                                                                      | Paladin and higher*
+--    | Classic Advanced Power Armor                                                                                                                     | Elder
+--    | Enclave X-02*                                                                                                                                    | Knight and higher*
+18*   | T-47R, Brotherhood Power Armor                                                                                                                   | Knight and higher*
+25*   | SE-01                                                                                                                                            | Knight and higher*
+29*   | Midwest Power Armor Evolution                                                                                                                    | Knight and higher*
+32*   | Midwest Power Armor Revolution                                                                                                                   | Knight and higher*
+32*   | X-01*, XR-01, Hellfire (CC), Hellfire X-03*, Enclave Power Armor, Equalizer Power Armor, Classic Remnants Power Armor, X-02 (Black Devil)        | Paladin and higher*
+39*   | T-65                                                                                                                                             | Paladin and higher*
+46*   | Ultracite Power Armor                                                                                                                            | Paladin and higher*
 
 * By default, the Brotherhood of Steel can use all power armor sets regardless of level - this can be configured in MCM
 * With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies
@@ -81,6 +82,7 @@ Level | Power Armor Set                                                         
 * T-45, T-51, and X-01 are only available if using Consistent Power Armor Overhaul (recommended) or AWKCR
 * Enclave X-02 is only available if using the X-02 All Factions Paintjob patch
 * Hellfire X-03 is only available if using the X-03 All Factions Paintjob patch
+* X-02 (Black Devil) will show up at higher levels if version 1.21 is used
 
 # Institute
 With power armor in the hands of the raider factions on the surface, the Institute has developed their own power armor to ensure they can continue to accomplish their goals. Legendary synths and synth leaders who don this armor also carry synth relay grenades to overwhelm their enemies.

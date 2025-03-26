@@ -53,8 +53,8 @@ Level | Power Armor Set
 7     | T-45, Tribal Power Armor, Legion Power Armor, Minutemen Power Armor*
 14    | T-51, T-51c, Hellcat, T-47R, Brotherhood Power Armor, Trapper Power Armor
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution, SE-01, Submersible Power Armor Redux, Combat/Nighthawk Power Armor, Construction Power Armor, Hermit Power Armor, Bobcat Power Armor
-28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*, Enclave Power Armor, Synth Power Armor, Spartan Battle Suit, Midwest Power Armor Revolution, Equalizer Power Armor, XR-01, Diving Power Armor, Classic Remnants Power Armor
-35    | T-65, X-02 (Black Devil)
+28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*, Enclave Power Armor, Synth Power Armor, Spartan Battle Suit, Midwest Power Armor Revolution, Equalizer Power Armor, XR-01, Diving Power Armor, Classic Remnants Power Armor, X-02 (Black Devil)
+35    | T-65
 42    | Classic Advanced Power Armor, Ultracite
 
 * Each power armor set is only available as a legendary drop for 14 levels, with a lower drop chance 7 levels above when it was introduced

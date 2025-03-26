@@ -34,10 +34,10 @@ Enclave Power Armor           | Atom Cats Garage                               |
 Classic Remnants Power Armor  | Atom Cats Garage                               | Level 28                      | Rare
 Equalizer Power Armor         | Atom Cats Garage                               | Level 28                      | Rare
 Synth Power Armor             | The Institute - Requisitions                   | Level 28                      | Rare
+X-02 (Black Devil)            | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
+X-02 (Black Devil)            | Atom Cats Garage                               | Level 28                      | Rare
 T-65                          | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 35 | Uncommon
 T-65                          | Atom Cats Garage                               | Level 35                      | Rare
-X-02 (Black Devil)            | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 35 | Uncommon
-X-02 (Black Devil)            | Atom Cats Garage                               | Level 35                      | Rare
 Liberty Power Armor           | The Collector - Traveling                      | Level 35                      | Uncommon - *Can be legendary*
 Ultracite Power Armor         | The Prydwen - Proctor Teagan                   | Promoted to Sentinel          | Uncommon
 Classic Advanced Power Armor  | The Prydwen - Proctor Teagan, Atom Cats Garage | Level 42                      | Rare
