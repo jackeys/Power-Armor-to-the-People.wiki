@@ -113,6 +113,7 @@ Mod                                                                             
 [RobCo Patcher - Brotherhood of Steel Overrides - Power Armor and Weapon Redistribution](https://www.nexusmods.com/fallout4/mods/82858) | Only needed if using one of the T-60 options. Fixes an issue where only T-60 would spawn for the Brotherhood of Steel. Note that this is a replacer, so your mod manager will say that there is a conflict and you must indicate that Power Armor to the People should be loaded after Brotherhood of Steel Overrides | 2.6
 [Some Assembly Required](https://www.nexusmods.com/fallout4/mods/12050)*                  | Keeps the armor protection and health of power armor consistent with these changes | 1.4, [Merged DLC versions](https://www.nexusmods.com/fallout4/mods/44235?tab=description) (Standard and No Stat Changes, with and without AWKCR) 1.0.0, 1.1.1, Atom Cats CPAO patch 1.0.0, Institute Power Armor Replacer 1.0.1 | Institute Power Armor Replacer 1.0.0
 [Tumbajamba's Brotherhood - eXospanded](https://www.nexusmods.com/fallout4/mods/86934)    | Addresses compatibility issues with naming      | 1.0.3
+[Tumbajamba's Gunners - eXospanded](https://www.nexusmods.com/fallout4/mods/86009)        | Addresses compatibility issues with the Gunner paint job      | 1.0.1
 [We Are The Minutemen](https://www.nexusmods.com/fallout4/mods/6443)                      | Allows the NPCs from both mods to spawn         | 7.6, 7.7                                     |
 
 ## Some Assembly Required
