@@ -31,7 +31,7 @@ Power Armor Set                                                                 
 [Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                              | 1.0 (ESP or ESL)                                    |
 [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                                  | 1.0.2 (ESP or ESL)                                  | ESL Lite
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)                      | 1.0                                                 |
-[Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                                 | 1.0                                                 | 
+[Soviet Power Armor](https://www.nexusmods.com/fallout4/mods/69566)                                 | 1.0, [4estGimp's ESL version](https://www.nexusmods.com/fallout4/mods/84930) 0.95                                                 | 
 [Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)                      | 1.2, [Vanillified] (https://www.nexusmods.com/fallout4/mods/88768) |
 [T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)                                  | 1.1, 1.1-2024-HOTFIX                                |
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)                    | 1.1                                                 |
