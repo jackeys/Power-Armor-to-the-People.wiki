@@ -9,9 +9,9 @@ A **known compatible version** is one that has been tested and is known to be co
 Power Armor Set                                                                                     | Known Compatible Versions                           | Known Incompatible Versions
 --------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------
 [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)                       | 1.6 (ESP or ESL), [Overhaul](https://www.nexusmods.com/fallout4/mods/50586) 1.1 |
-[Classic Remnants Power Armor](https://www.nexusmods.com/fallout4/mods/92160)                       | 1.2                                                 |
+[Classic Remnants Power Armor](https://www.nexusmods.com/fallout4/mods/92160)                       | 2.2.1                                               | 1.x
 [Combat Power Armor](https://www.nexusmods.com/fallout4/mods/7841)                                  | 1.6.1                                               |
-[Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)                           | 3.0                                                 |
+[Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)                           | 3.0                                                 | 2.0
 [Diving Power Armor](https://www.nexusmods.com/fallout4/mods/91493)                                 | 1.2.2.4                                             | 1.1, 1.1.1, 1.2
 [Doom Engine - Heavy Grenade Launcher and Industrialist Power Armor](https://www.nexusmods.com/fallout4/mods/79026) | 1.3.1                               |
 [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                                | 1.0                                                 |
