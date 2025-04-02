@@ -45,7 +45,7 @@ Power Armor Set                                                                 
 [Tumbajamba's Minutemen Armor Collection](https://www.nexusmods.com/fallout4/mods/86697)            | 1.0                                                 |
 [Tumbajamba's Raider Power Armor](https://www.nexusmods.com/fallout4/mods/68602)                    | 1.5                                                 |
 [Tumbajamba's Spartan Battle Suit](https://www.nexusmods.com/fallout4/mods/9912)                    | 1.1                                                 |
-[Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)                     | 1.1, 1.2, 1.3                                       | ESPFE-BA2
+[Tumbajamba's Synth Power Armor](https://www.nexusmods.com/fallout4/mods/67969)                     | 1.1, 1.2, 1.3, ESPFE-BA2 1.3                        |
 [Ultracite Power Armor](https://www.nexusmods.com/fallout4/mods/44804)                              | 1.3.0 (ESP or ESL)                                  |
 [Vault-Tec Power Armor](https://www.nexusmods.com/fallout4/mods/25263)                              | 1.1                                                 |
 
