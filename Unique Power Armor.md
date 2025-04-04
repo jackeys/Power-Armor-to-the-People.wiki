@@ -34,6 +34,7 @@ Sustenance                   | T-47R (T-45)                 | Left Arm   | Grant
 Lucky Deflector              | T-65 (T-51)                  | Left Arm   | If you have the Ricochet perk, increases the chance of a ricochet                          | In an Expert locked box at the Vertibird Wreckage (Glowing Sea)
 No Respite                   | Nighthawk/Combat Power Armor (T-60) | Left Arm   | Reload all guns 20% faster                                                                 | In the basement of Gunner Plaza
 Battering Ram                | Classic Advanced (X-01)      | Left Arm   | Doubles Pain Train damage and stagger                                                      | In a Master locked box near the Murkwater vertibird crash
+Surefire                     | XR-01 (X-01)                 | Left Arm   | Greatly reduces weapon spread and makes scoped aiming more steady.                         | Worn by Sgt. Durham at the South Boston Military Checkpoint (added by the Enclave Recon Corps mod)
 _Tessa's Fist_               | Raider Power Armor           | Right Arm  | Quadruples durability                                                                      | Found on Tessa in Quincy Ruins
 Flesh Augur                  | Excavator (Raider)           | Right Arm  | Unarmed attacks ignore 30% of target's armor                                               | Thicket Excavations, on the steamer trunk
 Adaptation                   | T-51                         | Right Arm  | If you have at least 250 rads, radiation exposure makes power armor indestructible         | Purchase from Brother Kane after completing Cleansing the Land (Far Harbor) by siding with the Children of Atom
@@ -56,7 +57,7 @@ Camaraderie                  | Soviet Power Armor (X-01)    | Right Leg  | If yo
 * If you have more than one X-02 power armor mod installed, Fleetfoot will be whichever patch is lower in your load order
 * If you have more than one Hellfire power armor mod installed, Heavy Metal will be whichever patch is lower in your load order
 * If you have more than one Midwest power armor mod installed, Electromagnetic Recycler will be whichever patch is lower in your load order
-* Unfinished Prototype, Ashur's Arm, and True American are available from [The Collector](Vendors) if the configuration setting to add all unique effects regardless of installed mods is used
+* Unfinished Prototype, Ashur's Arm, True American, and Surefire are available from [The Collector](Vendors) if the configuration setting to add all unique effects regardless of installed mods is used
 * Cryogenerator can be configured using MCM to remove the need for an equipped cryo weapon (any weapon that uses cryo cells for ammo) or to change the limit on when it stops generating new cryo cells
 
 # Unique Effects for Legendary Power Armor
