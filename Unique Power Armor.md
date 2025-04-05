@@ -16,6 +16,7 @@ People's Power Armor Helmet  | Red Shift (T-51)             | Helm       | +1 to
 Legate's Gaze                | Legion Power Armor (T-45)    | Helm       | Bonus to pacification chance and distance, and pacification now works on enemies that are higher level than you | Purchase from [The Collector](Vendors)
 Terrifying Presence          | X-01                         | Helm       | Bonus to pacification chance and distance, and pacification now works on enemies that are higher level than you | Inside the locked stowage depot with Proctor Teagan, aboard the Prydwen (Master hacking or Master locksmith required)
 _Piezonucleic Power Armor_*  | T-45 or T-51                 | Torso      | Radiation exposure increases Action Point refresh speed                                    | Cambridge Polymer Labs
+General's Regalia            | Minutemen Power Armor (T-45) | Torso      | Periodically calls the Minutemen for assistance in combat                                  | Purchase from Ronnie Shaw in The Castle after opening the armory
 Rocketeer*                   | T-51c (T-51)                 | Torso      | Fly higher and faster when using a jet pack                                                | Purchase from Atom Cats Garage
 Unfinished Prototype*        | SE-01 (T-60)                 | Torso      | There is a 5% chance to deal radiation damage to nearby enemies when hit, once every 60 seconds | In the basement in Nahant added by the mod
 Rapture                      | Submersible Power Armor (T-60)| Torso+Helm | Fusion core energy recharges while in water                                               | In the locked underwater trunk at Brooke's Head Lighthouse in Far Harbor
@@ -50,22 +51,44 @@ Camaraderie                  | Soviet Power Armor (X-01)    | Right Leg  | If yo
 
 * Entries marked in _italics_ are from the base game, and are included for convenience
 * Power armor types in parentheses are replacements that are only used if the mod for the standard type of power armor is not installed and the appropriate configuration is set in MCM
-* Piezonucleic Power Armor in the base game does not actually do what the item description says - this has been fixed, increasing AP regen by 50% more than the Powered legendary effect but only when exposed to radiation
-* Rocketeer requires F4SE to decrease jetpack AP drain and increase jetpack thrust
-* Lucky Deflector multiplies the Ricochet chance by 1.5 (e.g. 7.5% chance with perk rank 1, 10.5% chance with perk rank 2)
-* The Juggernaut won't increase movement speed above 100% faster than normal
-* Heavy Metal will also compensate for half the weight of the first 5 mini-nukes and 10 missiles in Survival Mode by default - this can be configured using MCM if you use a mod that disables ammo weight in Survival Mode
 * If you have more than one X-02 power armor mod installed, Fleetfoot will be whichever patch is lower in your load order
 * If you have more than one Hellfire power armor mod installed, Heavy Metal will be whichever patch is lower in your load order
 * If you have more than one Midwest power armor mod installed, Electromagnetic Recycler will be whichever patch is lower in your load order
 * Unfinished Prototype, Ashur's Arm, True American, and Surefire are available from [The Collector](Vendors) if the configuration setting to add all unique effects regardless of installed mods is used
-* Cryogenerator can be configured using MCM to remove the need for an equipped cryo weapon (any weapon that uses cryo cells for ammo) or to change the limit on when it stops generating new cryo cells
 
 # Unique Effects for Legendary Power Armor
 
 In Mod Configuration Menu, there is a configuration option to allow these unique effects to be added to the list of possible [legendary power armor](Legendary%20Power%20Armor) effects. Each effect can be toggled individually. This is intended to allow the unique effects to apply to any type of power armor so you can get all of the unique effects for your favourite power armor set, but these settings should be used at your own discretion. Using them means that you may get a powerful effect early in the game, so you may want to consider when you add a particular effect in. For arms and legs, the effect is allowed for either left or right to allow for any combination, but using two of the same effect is not advised as one of them could either do nothing, or the effect could be too strong.
 
 # Specific Effect Details
+
+## Cryogenerator
+
+Cryogenerator can be configured using MCM to remove the need for an equipped cryo weapon (any weapon that uses cryo cells for ammo) or to change the limit on when it stops generating new cryo cells.
+
+## General's Regalia
+
+General's Regalia uses the same effect as the standard flare gun and abides by the same cooldown timer and conditions for whether Minutemen will respond. It will be affected by any mods that change the Flare Gun weapon. 
+
+General's Regalia can call for Minutemen back-up at the start of combat when the following condition are met:
+
+* You are outside
+* You are in the Commonwealth
+* You are a member of the Minutemen
+* There are at least 3 combat targets
+* The Flare Gun is not on cooldown
+
+## Heavy Metal
+
+Heavy Metal will also compensate for half the weight of the first 5 mini-nukes and 10 missiles in Survival Mode by default - this can be configured using MCM if you use a mod that disables ammo weight in Survival Mode.
+
+## The Juggernaut
+
+The Juggernaut won't increase movement speed above 100% faster than normal.
+
+## Lucky Deflector
+
+Lucky Deflector multiplies the Ricochet chance by 1.5 (e.g. 7.5% chance with perk rank 1, 10.5% chance with perk rank 2).
 
 ## Persistent Patriot
 
@@ -82,3 +105,11 @@ Power Armor Condition | Damage Increase
 The total damage increase is the sum of these increases for each piece of worn power armor. For example, if every piece of power armor is below 25% but none are broken, the total increase in attack damage will be 30%.
 
 Note that 25% is when the power armor HUD shows the condition as red. When this is shown, the maximum damage increase is available.
+
+## Piezonucleic Power Armor
+
+Piezonucleic Power Armor in the base game does not actually do what the item description says - this has been fixed, increasing AP regen by 50% more than the Powered legendary effect but only when exposed to radiation.
+
+## Rocketeer
+
+Rocketeer requires F4SE to decrease jetpack AP drain and increase jetpack thrust.

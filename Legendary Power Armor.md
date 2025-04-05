@@ -90,6 +90,7 @@ Level | Power Armor Set                                                   | Vend
 ----- | ----------------------------------------------------------------- | ---------------
 1     | Institute Power Armor                                             | The Institute - Requisitions
 1     | T-49                                                              | The Collector - Traveling
+1     | Minutemen Power Armor                                             | The Castle - Ronnie Shaw
 21    | Red Shift Power Armor, T-47R Quantum Steel, Horse Power Armor*    | The Collector - Traveling
 25    | Vault-Tec Power Armor                                             | Vault 81 - The Depot
 28    | Soviet Power Armor                                                | The Collector - Traveling
