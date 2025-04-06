@@ -12,7 +12,7 @@ Level | Power Armor Set
 11    | Raider Power Armor, Excavator Power Armor, T-45, Tribal Power Armor, Cagebreaker Power Armor, Industrialist Power Armor, Legion Power Armor (rare)
 18    | T-51*, T-47R (rare)
 25    | T-60*, Construction Power Armor, Horse Power Armor (very rare)
-32    | X-01 (rare), XR-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor*
+32    | X-01 (rare), XR-01 (rare), X-02 CC* (rare), X-03 (rare), Overboss Power Armor* (rare), TES-51* (rare)
 39    | T-65 (rare)
 
 * Raiders always have a raider-style torso (Raider Power Armor, Overboss Power Armor, Excavator Power Armor with the raider enhancement, etc)
@@ -22,6 +22,7 @@ Level | Power Armor Set
 * If using either the Raider Overhaul or Raider Chop-Shop patch, these raiders will use the new paint jobs and upgrades as well
 * Excavator power armor adds several sets with a raider attachment and mixed pieces of [compatible power armor](Excavator%20Raider%20Compatible%20Pieces)
 * Overboss Power Armor from Nuka-World is not included by default, keeping it as a unique set, but this can be configured using MCM
+* TES-51 is not included by default, but this can be configured using MCM
 
 ## Spawn Rates
 
@@ -153,15 +154,15 @@ Level | Power Armor Set
 ----- | -----------------------------
 18    | Trapper Power Armor
 25    | Submersible Power Armor Redux, Hermit Power Armor
-32    | Diving Power Armor
+32    | Diving Power Armor, TES-51
 
 ## Spawn Rates
 
 Enemy               | Spawn Rate | Level Scaling Range
 ------------------- | ---------- | -------------------
-Trappers            | 0%         | 25-39
-Trapper Bosses      | 10%-15%    | 25-39
-Legendary Trappers  | 20%-30%    | 25-39
+Trappers            | 0%         | 11-39
+Trapper Bosses      | 7.5%-15%   | 11-39
+Legendary Trappers  | 15%-30%    | 11-39
 
 # Rust Devils
 The Rust Devils have improvised power armor that they have fashioned out of robot parts and anything they can electrify. They can also be found with construction power armor, used to assist in tearing apart and repurposing robots.

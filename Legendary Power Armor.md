@@ -53,7 +53,7 @@ Level | Power Armor Set
 7     | T-45, Tribal Power Armor, Legion Power Armor, Minutemen Power Armor*
 14    | T-51, T-51c, Hellcat, T-47R, Brotherhood Power Armor, Trapper Power Armor
 21    | T-60, Institute Power Armor, Enclave X-02, Midwest Power Armor Evolution, SE-01, Submersible Power Armor Redux, Combat/Nighthawk Power Armor, Construction Power Armor, Hermit Power Armor, Bobcat Power Armor
-28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*, Enclave Power Armor, Synth Power Armor, Spartan Battle Suit, Midwest Power Armor Revolution, Equalizer Power Armor, XR-01, Diving Power Armor, Classic Remnants Power Armor, X-02 (Black Devil)
+28    | X-01, X-02 (CC), Hellfire (CC), Hellfire X-03, Overboss Power Armor*, Enclave Power Armor, Synth Power Armor, Spartan Battle Suit, Midwest Power Armor Revolution, Equalizer Power Armor, XR-01, Diving Power Armor, Classic Remnants Power Armor, X-02 (Black Devil), TES-51
 35    | T-65
 42    | Classic Advanced Power Armor, Ultracite
 
@@ -94,12 +94,13 @@ Level | Power Armor Set                                                   | Vend
 21    | Red Shift Power Armor, T-47R Quantum Steel, Horse Power Armor*    | The Collector - Traveling
 25    | Porshet-5 Power Armor                                             | The Collector - Traveling
 25    | Vault-Tec Power Armor                                             | Vault 81 - The Depot
-28    | Soviet Power Armor                                                | The Collector - Traveling
+28    | Soviet Power Armor, TES-51*                                       | The Collector - Traveling
 35    | Liberty Power Armor                                               | The Collector - Traveling
 
 See the [Vendors](Vendors) section for more details.
 
 * Horse Power Armor is not available from The Collector by default, but this can be enabled in MCM
+* TES-51 is not available from The Collector by default, but this can be enabled in MCM
 
 ## Captain Cosmos Redemption Machine
 If you own the Captain Cosmos Creation Club content, the redemption machines have a chance to provide legendary CC-00 power armor and Cosmic Cannons. By default, there is a 10% chance of getting a legendary with each redemption. If you are using Mod Configuration Menu, you can adjust this chance.
