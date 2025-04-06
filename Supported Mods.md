@@ -28,6 +28,7 @@ Power Armor Set                                                                 
 [Midwest Power Armor Revolution](https://www.nexusmods.com/fallout4/mods/79341)                     | 1.0 (ESP or ESL)                                    | 
 [Mobius' Legion Power Armor](https://www.nexusmods.com/fallout4/mods/61846)                         | 001                                                 |
 [NightHawk Power Armor (Combat Power Armor Redux)](https://www.nexusmods.com/fallout4/mods/66961)   | 1.0                                                 |
+[Porshet-5 Power Armor](https://www.nexusmods.com/fallout4/mods/79727)                              | 1.1                                                 |
 [Red Shift Power Armor](https://www.nexusmods.com/fallout4/mods/46589)                              | 1.0 (ESP or ESL)                                    |
 [SE-01 Power Armor](https://www.nexusmods.com/fallout4/mods/66456)                                  | 1.0.2 (ESP or ESL)                                  | ESL Lite
 [Settler Vigilante Power Armor](https://www.nexusmods.com/fallout4/mods/53830)                      | 1.0                                                 |

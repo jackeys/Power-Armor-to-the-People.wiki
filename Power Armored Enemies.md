@@ -71,7 +71,7 @@ Level | Power Armor Set                                                         
 --    | Enclave X-02*                                                                                                                                    | Knight and higher*
 18*   | T-47R, Brotherhood Power Armor                                                                                                                   | Knight and higher*
 25*   | SE-01                                                                                                                                            | Knight and higher*
-29*   | Midwest Power Armor Evolution                                                                                                                    | Knight and higher*
+29*   | Midwest Power Armor Evolution, Porshet-5 Power Armor*                                                                                            | Knight and higher*
 32*   | Midwest Power Armor Revolution                                                                                                                   | Knight and higher*
 32*   | X-01*, XR-01, Hellfire (CC), Hellfire X-03*, Enclave Power Armor, Equalizer Power Armor, Classic Remnants Power Armor, X-02 (Black Devil)        | Paladin and higher*
 39*   | T-65                                                                                                                                             | Paladin and higher*
@@ -81,7 +81,8 @@ Level | Power Armor Set                                                         
 * With the exception of the Elder, sets are only constrained to specific ranks if you use Brotherhood Power Armor Overhaul and the BPAO patch for Power Armored Enemies
 * By default, T-60 (or the ranked equivalent from Brotherhood Power Armor Overhaul) is much more likely than any of the newly added sets, but this can be adjusted if you are using Mod Configuration Menu
 * Tesla T-60 requires the Automatron DLC, and is disabled by default
-* T-45, T-51, and X-01 are only available if using Consistent Power Armor Overhaul (recommended) or AWKCR
+* Porshet-5 Power ARmor is disabled by default
+* T-45, T-51, and X-01 are only available if using a mod that adds BoS paint jobs such as SuperAlloys Coherence, Power Armor Paints, Consistent Power Armor Overhaul, or AWKCR
 * Enclave X-02 is only available if using the X-02 All Factions Paintjob patch
 * Hellfire X-03 is only available if using the X-03 All Factions Paintjob patch
 * X-02 (Black Devil) will show up at higher levels if version 1.21 is used

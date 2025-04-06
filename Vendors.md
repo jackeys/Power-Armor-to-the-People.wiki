@@ -22,6 +22,7 @@ Midwest Power Armor Evolution | The Prydwen - Proctor Teagan                   |
 Midwest Power Armor Revolution| The Prydwen - Proctor Teagan                   | Promoted to Knight, Level 28  | Uncommon
 Vault-Tec Power Armor         | Vault 81 - The Depot                           | Level 25                      | Rare - *Can be legendary*
 Soviet Power Armor            | The Collector - Traveling                      | Level 28                      | Uncommon - *Can be legendary*
+Porshet-5 Power Armor         | The Prydwen - Proctor Teagan*                  | Promoted to Paladin, Level 25 | Uncommon
 X-01                          | The Prydwen - Proctor Teagan*                  | Promoted to Paladin, Level 28 | Uncommon
 XR-01                         | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
 Hellfire X-03                 | The Prydwen - Proctor Teagan                   | Promoted to Paladin, Level 28 | Uncommon
@@ -46,6 +47,7 @@ Classic Advanced Power Armor  | The Prydwen - Proctor Teagan, Atom Cats Garage |
 * Enclave X-02 is only available at the Brotherhood of Steel if using the All Factions Paintjob patch that gives the Brotherhood painted sets for their Knights and Paladins
 * If using Some Assembly Required, the Atom Cats mostly carry T-45 instead of the items in the table above
 * Horse Power Armor is not available from The Collector by default, but this can be enabled in MCM
+* Porshet-5 Power Armor is not available from Proctor Teagan by default, but this can be enabled in MCM
 
 # The Collector
 
