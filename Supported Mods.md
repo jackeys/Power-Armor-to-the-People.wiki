@@ -38,7 +38,7 @@ Power Armor Set                                                                 
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)                    | 1.1                                                 |
 [T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                              | 1.1                                                 |
 [T-65](https://www.nexusmods.com/fallout4/mods/49922)                                               | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
-[TES-51 Power Armor](https://www.nexusmods.com/fallout4/mods/17956)                                 | 1.2 + Hotfix                                        | 
+[TES-51 Power Armor](https://www.nexusmods.com/fallout4/mods/17956)                                 | 1.2 + Hotfix, [4estGimp's ESL version](https://www.nexusmods.com/fallout4/mods/85030) 0.97                                        | 
 [Trapper Power Armor](https://www.nexusmods.com/fallout4/mods/75321)                                | 1.1                                                 | 
 [Tribal Power Armour](https://www.nexusmods.com/fallout4/mods/22437)                                | 1.0                                                 |
 [Tumbajamba's Brotherhood Armor Collection](https://www.nexusmods.com/fallout4/mods/86287)          | 1.0.1                                               |
