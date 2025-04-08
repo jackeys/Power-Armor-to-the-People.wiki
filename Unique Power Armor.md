@@ -36,7 +36,7 @@ Sustenance                   | T-47R (T-45)                 | Left Arm   | Grant
 Lucky Deflector              | T-65 (T-51)                  | Left Arm   | If you have the Ricochet perk, increases the chance of a ricochet                          | In an Expert locked box at the Vertibird Wreckage (Glowing Sea)
 No Respite                   | Nighthawk/Combat Power Armor (T-60) | Left Arm   | Reload all guns 20% faster                                                                 | In the basement of Gunner Plaza
 Battering Ram                | Classic Advanced (X-01)      | Left Arm   | Doubles Pain Train damage and stagger                                                      | In a Master locked box near the Murkwater vertibird crash
-Surefire                     | XR-01 (X-01)                 | Left Arm   | Greatly reduces weapon spread and makes scoped aiming more steady.                         | Worn by Sgt. Durham at the South Boston Military Checkpoint (added by the Enclave Recon Corps mod)
+Surefire                     | XR-01 (X-01)                 | Left Arm   | Greatly reduces weapon spread and makes scoped aiming more steady                          | Worn by Sgt. Durham at the South Boston Military Checkpoint (added by the Enclave Recon Corps mod)
 _Tessa's Fist_               | Raider Power Armor           | Right Arm  | Quadruples durability                                                                      | Found on Tessa in Quincy Ruins
 Flesh Augur                  | Excavator (Raider)           | Right Arm  | Unarmed attacks ignore 30% of target's armor                                               | Thicket Excavations, on the steamer trunk
 Adaptation                   | T-51                         | Right Arm  | If you have at least 250 rads, radiation exposure makes power armor indestructible         | Purchase from Brother Kane after completing Cleansing the Land (Far Harbor) by siding with the Children of Atom
@@ -63,6 +63,12 @@ Camaraderie                  | Soviet Power Armor (X-01)    | Right Leg  | If yo
 In Mod Configuration Menu, there is a configuration option to allow these unique effects to be added to the list of possible [legendary power armor](Legendary%20Power%20Armor) effects. Each effect can be toggled individually. This is intended to allow the unique effects to apply to any type of power armor so you can get all of the unique effects for your favourite power armor set, but these settings should be used at your own discretion. Using them means that you may get a powerful effect early in the game, so you may want to consider when you add a particular effect in. For arms and legs, the effect is allowed for either left or right to allow for any combination, but using two of the same effect is not advised as one of them could either do nothing, or the effect could be too strong.
 
 # Specific Effect Details
+
+## Wasteland Alpha
+
+When wearing Wasteland Alpha, animals and creatures of the wasteland that are lower level than you have a chance to become your allies. When they are your allies, they will automatically attack other enemies and can be given commands. 
+
+There is a cooldown period of around 5 in-game hours after a creature joins you.
 
 ## Cryogenerator
 
