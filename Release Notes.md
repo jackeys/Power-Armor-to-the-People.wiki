@@ -1,3 +1,55 @@
+# 2.15.0
+
+## Unique Power Armor
+
+The following previously supported power armor sets now have a unique version available:
+
+* Added a unique Minutemen Power Armor torso, General's Regalia, available for sale from Ronnie Shaw
+* Added a unique Hermit Power Armor leg, Fog Walker, available in Pine Crest Caverns in Far Harbor
+* Added a unique Industrialist Power Armor helmet, Razorface, available on the highest point of Saugus Ironworks' roof
+* Added a unique Brotherhood Power Armor torso, Perseverance, available for sale from Proctor Teagan
+* Added a unique XR-01 arm, Surefire, available on the Squad Theta Vanguard at the South Boston Military Checkpoint starting at level 30
+
+## Power Armor Sets
+
+* TES-51 Power Armor is now supported
+  * A unique helmet, Wasteland Alpha, can be found in the deathclaw nest east of the Ruined Church in Far Harbor
+  * Can be worn by Trappers in Far Harbor
+  * Can be a standard legendary drop
+  * Can be worn by Raiders as a rare set (disabled by default - enable using MCM)
+  * Can be sold as a possible legendary variant by The Collector (disabled by default - enable using MCM)
+* Porshet-5 Power Armor is now supported
+  * A unique arm, Ironfist, is available for sale from The Collector
+  * Available for purchase, including as a possible legendary variant, from The Collector
+  * Can be worn by the Brotherhood of Steel (disabled by default - enable using MCM)
+  * Can be a standard legendary drop (disabled by default - enable using MCM)
+* Classic Remnants Power Armor Tesla update is supported and Gunners can wear both a standard and Tesla version of the armor - version 2.0 or higher is now required
+
+### Patches for alternate versions
+
+* Added support for the ESPFE-BA2 version of Tumbajamba's Synth Power Armor
+* Added support for 4estGimp's compacted power armor plugins, including:
+  * Bastion - Soviet Power Armor
+  * Construction Power Armor
+  * T-51c Power Armor
+  * Excavator Power Armor
+  * Institute Power Armor
+* Added support for Construction Power Armor 2.0 (the No AWKCR version on the original mod page)
+* Added support for KoRuTaKu's Institute Power Armor Redux
+
+## Enhancements
+
+* Gunners can now wear a Tesla version of Classic Advanced Power Armor starting at level 60
+* Unique effects are now sorted alphabetically in MCM
+* The Anti-contamination unique effect can now apply to any power armor piece if enabled as a legendary effect using MCM
+
+## Bug Fixes
+
+* Addressed an issue where The Collector could walk away mid-conversation
+* Addressed an issue in the Stuff of Legend patch where Chemhead was not available as a legendary drop from robots
+* Addressed an issue where Trapper power armor didn't reappear when the abandoned power armor setting was turned off
+* Updated naming rules for Synth Power Armor, which was missing "The Conductor"
+
 # 2.14.0
 
 ## Features
