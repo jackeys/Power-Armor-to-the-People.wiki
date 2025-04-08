@@ -11,7 +11,7 @@ Power Armor Set                                                                 
 [Classic Advanced Power Armor](https://www.nexusmods.com/fallout4/mods/43164)                       | 1.6 (ESP or ESL), [Overhaul](https://www.nexusmods.com/fallout4/mods/50586) 1.1 |
 [Classic Remnants Power Armor](https://www.nexusmods.com/fallout4/mods/92160)                       | 2.2.1                                               | 1.x
 [Combat Power Armor](https://www.nexusmods.com/fallout4/mods/7841)                                  | 1.6.1                                               |
-[Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)                           | 2.0, 3.0, [4estGimp's ESL version](https://www.nexusmods.com/fallout4/mods/85031) |
+[Construction Power Armor](https://www.nexusmods.com/fallout4/mods/12096)                           | 2.0, 3.0, [4estGimp's ESL version](https://www.nexusmods.com/fallout4/mods/85031) 0.96 |
 [Diving Power Armor](https://www.nexusmods.com/fallout4/mods/91493)                                 | 1.2.2.4                                             | 1.1, 1.1.1, 1.2
 [Doom Engine - Heavy Grenade Launcher and Industrialist Power Armor](https://www.nexusmods.com/fallout4/mods/79026) | 1.3.1                               |
 [Enclave Power Armor](https://www.nexusmods.com/fallout4/mods/59228)                                | 1.0                                                 |
@@ -36,7 +36,7 @@ Power Armor Set                                                                 
 [Submersible Power Armor Redux](https://www.nexusmods.com/fallout4/mods/25591)                      | 1.2, [Vanillified] (https://www.nexusmods.com/fallout4/mods/88768) |
 [T-47R Power Armor](https://www.nexusmods.com/fallout4/mods/71103)                                  | 1.1, 1.1-2024-HOTFIX                                |
 [T-49 - Armor of the Storyteller](https://www.nexusmods.com/fallout4/mods/14581)                    | 1.1                                                 |
-[T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                              | 1.1                                                 |
+[T-51c](https://www.nexusmods.com/fallout4/mods/17941)                                              | 1.1, [4estGimp's Compacted version](https://www.nexusmods.com/fallout4/mods/84731) 0.95                                                |
 [T-65](https://www.nexusmods.com/fallout4/mods/49922)                                               | 1.0 (ESP 2K Textures, ESL 2K or 4K Textures)        | 1.0 (ESP 4K Textures)
 [TES-51 Power Armor](https://www.nexusmods.com/fallout4/mods/17956)                                 | 1.2 + Hotfix, [4estGimp's ESL version](https://www.nexusmods.com/fallout4/mods/85030) 0.97                                        | 
 [Trapper Power Armor](https://www.nexusmods.com/fallout4/mods/75321)                                | 1.1                                                 | 
