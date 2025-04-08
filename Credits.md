@@ -72,7 +72,7 @@ If you enjoy playing with these mods, please endorse them!
 * Exoclyps for [Tumbajamba's Brotherhood - eXospanded](https://www.nexusmods.com/fallout4/mods/86934) and [Tumbajamba's Gunners - eXospanded](https://www.nexusmods.com/fallout4/mods/86009)
 * cyanide4suicide for [RobCo Patcher - Brotherhood of Steel Overrides - Power Armor and Weapon Redistribution](https://www.nexusmods.com/fallout4/mods/82858)
 * ossumpossum for [Brotherhood Equipment Overhaul](https://www.nexusmods.com/fallout4/mods/70243)
-* 4estGimp for [4estGimp - Bastion - Soviet PA Edit - ESL](https://www.nexusmods.com/fallout4/mods/84930), [4estGimp - Standalone Construction PA - ESL](https://www.nexusmods.com/fallout4/mods/85031), [4estGimp - T51C Power Armor Compacted](https://www.nexusmods.com/fallout4/mods/84731), and [4estGimp - TES-51 Power Armor - ESL](https://www.nexusmods.com/fallout4/mods/85030)
+* 4estGimp for [4estGimp - Bastion - Soviet PA Edit - ESL](https://www.nexusmods.com/fallout4/mods/84930), [4estGimp - Standalone Construction PA - ESL](https://www.nexusmods.com/fallout4/mods/85031), [4estGimp - T51C Power Armor Compacted](https://www.nexusmods.com/fallout4/mods/84731), [4estGimp - Excavator Power Armor Compacted for ESL](https://www.nexusmods.com/fallout4/mods/84729), and [4estGimp - TES-51 Power Armor - ESL](https://www.nexusmods.com/fallout4/mods/85030)
 
 # Tools
 
