@@ -1,3 +1,9 @@
+# 2.15.1
+
+## Bug Fixes
+
+* Remove an unused master file in the Doom Engine plugin
+
 # 2.15.0
 
 ## Unique Power Armor
